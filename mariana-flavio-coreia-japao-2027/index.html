@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>mariana e flavio, coreia e japão</title>
+<meta name="description" content="Uma primeira ideia de roteiro para Mariana e Flavio, de 25 de dezembro de 2026 a 23 de janeiro de 2027.">
+<style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+
+:root{
+  --cacau:#643517; --creme:#EFE6DA; --creme-50:#FBF8F2; --limao:#CBCC00; --coral:#FD963A; --salva:#B7E0DE; --magenta:#FF2E86; --sol:#FAFA68;
+  --bg:var(--creme-50); --bg-alt:var(--creme); --fg:var(--cacau); --muted:#8A5A3A; --line:rgba(100,53,23,.18); --card:#FFFFFF; --accent-text:#8A4A12;
+  --ff-display:"Boston Angel","Cormorant Garamond",Georgia,serif;
+  --ff-body:"Futura Std","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --r-md:12px; --r-lg:20px; --r-xl:32px;
+  --shadow:0 18px 40px rgba(100,53,23,.12),0 6px 12px rgba(100,53,23,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#3B1F0D;--bg-alt:#4A2710;--fg:#EFE6DA;--muted:#D6BFA6;--line:rgba(239,230,218,.2);--card:#4A2710;--accent-text:#FAFA68;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--ff-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.eyebrow{font:500 12px/1.2 var(--ff-body);letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--ff-display);font-weight:400;text-transform:lowercase;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+
+/* capa */
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:space-between;color:var(--creme);
+  background:#4A2710 url("https://images.unsplash.com/photo-1742734703252-25ef2a605d33?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,39,16,.6) 0%,rgba(74,39,16,.2) 28%,rgba(74,39,16,.62) 55%,rgba(74,39,16,.92) 100%)}
+.hero>*{position:relative}
+.hero .wrap{width:100%}
+.hero .logo{width:clamp(110px,18vw,160px);margin-top:clamp(24px,5vw,44px)}
+.hero .bottom{padding-bottom:clamp(40px,8vw,88px)}
+.hero h1{font-size:clamp(46px,10vw,112px);margin:16px 0 14px;color:var(--creme)}
+.hero .sub{font:300 clamp(18px,2.6vw,24px)/1.4 var(--ff-body);max-width:34ch;color:var(--creme)}
+.hero .eyebrow{color:var(--sol);text-shadow:0 1px 8px rgba(43,23,9,.6)}
+
+section{padding-block:clamp(56px,9vw,104px)}
+.intro{max-width:760px}
+.intro h2{font-size:clamp(34px,6vw,60px);margin-bottom:22px}
+.intro p{font-size:clamp(18px,2.2vw,21px);font-weight:300;margin:0 0 1em}
+
+/* trajeto */
+.overview{background:var(--bg-alt)}
+.overview h2{font-size:clamp(30px,5vw,48px);margin-bottom:28px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.steps li{background:var(--card);border-radius:var(--r-md);padding:16px 16px 14px;box-shadow:0 1px 2px rgba(100,53,23,.06);border-top:4px solid var(--c,var(--coral))}
+.steps b{display:block;font:400 24px/1.1 var(--ff-display);text-transform:lowercase;margin-bottom:6px}
+.steps span{display:block;font-size:14px;color:var(--muted)}
+.steps .n{font:500 12px var(--ff-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:8px}
+.steps b{overflow-wrap:anywhere}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}}
+.total{margin-top:22px;color:var(--muted);font-size:15px}
+
+/* paradas */
+.stop{border-top:1px solid var(--line)}
+.stop:nth-of-type(odd){background:var(--bg)}
+.stop:nth-of-type(even){background:var(--bg-alt)}
+.stop .grid{display:grid;gap:clamp(24px,5vw,56px);align-items:start}
+@media(min-width:860px){.stop .grid{grid-template-columns:1.05fr 1fr}.stop.flip .grid{grid-template-columns:1fr 1.05fr}.stop.flip .photos{order:2}}
+.photos{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-lg);background:var(--creme);box-shadow:var(--shadow)}
+.photos .big{grid-column:1 / -1;aspect-ratio:4/3}
+.photos .sm{aspect-ratio:1/1}
+.when{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px;color:var(--accent-text)}
+.pill{display:inline-block;border-radius:999px;padding:5px 12px;font:500 12px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;background:var(--c,var(--limao));color:#4A2710}
+.stop h2{font-size:clamp(38px,6.5vw,68px);margin-bottom:16px}
+.stop p{margin:0 0 1em;font-weight:300}
+.stop ul{margin:0 0 1.3em;padding:0;list-style:none}
+.stop li{position:relative;padding-left:22px;margin:0 0 .55em;font-weight:300}
+.stop li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c,var(--coral))}
+.hotel{margin-top:22px;background:var(--card);border-radius:var(--r-lg);padding:20px 22px;box-shadow:var(--shadow);border-left:6px solid var(--c,var(--coral))}
+.hotel .eyebrow{color:var(--accent-text);margin-bottom:8px}
+.hotel h3{font-size:30px;margin-bottom:8px}
+.hotel p{margin:0;font-size:16px}
+.hotel.pending{box-shadow:none;border:1px dashed var(--line);border-left:6px solid var(--line);background:transparent}
+
+/* fechamento */
+.next{background:var(--cacau);color:var(--creme);text-align:center}
+.next h2{font-size:clamp(34px,6vw,60px);margin-bottom:18px}
+.next ul{list-style:none;padding:0;margin:0 auto 28px;max-width:560px;text-align:left;font-weight:300}
+.next li{padding:10px 0;border-bottom:1px solid rgba(239,230,218,.25)}
+.next .carimbo{width:92px;margin:0 auto 22px;background:var(--creme);border-radius:var(--r-lg);padding:12px}
+.next a.btn{display:inline-block;background:var(--limao);color:#4A2710;text-decoration:none;font:500 15px var(--ff-body);letter-spacing:.06em;border-radius:999px;padding:14px 26px;margin-top:6px}
+footer{background:var(--cacau);color:var(--creme);padding:0 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center}
+footer img{width:110px;margin:0 auto 14px}
+footer small{display:block;font-size:12px;opacity:.75}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* lista de reservas */
+.booklist{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.booklist li{background:var(--card);border-radius:var(--r-md);padding:16px 18px;border-left:5px solid var(--coral);box-shadow:0 1px 2px rgba(100,53,23,.06)}
+.booklist b{display:block;font:400 22px/1.15 var(--ff-display);text-transform:lowercase;margin-bottom:6px}
+.booklist span{font-size:15px;font-weight:300}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap"><img class="logo" src="img/logo-creme.png" alt="aflora"></div>
+  <div class="wrap bottom">
+    <div class="eyebrow">coreia e japão · 25 de dezembro a 23 de janeiro</div>
+    <h1>mariana &amp; flavio, coreia e japão</h1>
+    <p class="sub">uma primeira ideia de roteiro, pra gente conversar.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap intro">
+    <h2>o que a gente ouviu de vocês</h2>
+    <p>Vocês gostam de arte, de lugares diferentes e de viver uma cerimônia de verdade, não só ver de fora. Querem dez dias na Coreia do Sul e o resto da viagem no Japão.</p>
+    <p>Desenhamos 29 noites que começam em Seul, dormindo em hanok, passam por Gyeongju e Busan e entram no Japão por Tóquio. Depois seguem para Kanazawa, Kyoto, as ilhas de arte de Naoshima e Teshima e um ryokan em Shikoku, antes de voltar a Tóquio para o voo de volta. Os horários dos voos já estão fechados: vocês chegam a Seul no fim da tarde de 25 de dezembro e saem de Tóquio na madrugada de 24 de janeiro.</p>
+    <p>Vale um recado: é a primeira ideia, e janeiro é inverno no Japão e na Coreia. Vamos conferir clima, horários de inverno e fechamentos de feriado em cada parada antes de fechar.</p>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="wrap">
+    <h2>o trajeto em um olhar</h2>
+    <ol class="steps">
+      <li style="--c:var(--salva)"><div class="n">25/12 a 30/12</div><b>seul</b><span>5 noites, em hanok</span></li>
+      <li style="--c:var(--limao)"><div class="n">30/12 a 01/01</div><b>gyeongju</b><span>2 noites</span></li>
+      <li style="--c:var(--coral)"><div class="n">01/01 a 04/01</div><b>busan</b><span>3 noites</span></li>
+      <li style="--c:var(--magenta)"><div class="n">04/01 a 09/01</div><b>tóquio</b><span>5 noites</span></li>
+      <li style="--c:var(--salva)"><div class="n">09/01 a 11/01</div><b>kanazawa</b><span>2 noites</span></li>
+      <li style="--c:var(--sol)"><div class="n">11/01 a 15/01</div><b>kyoto</b><span>4 noites</span></li>
+      <li style="--c:var(--limao)"><div class="n">15/01 a 17/01</div><b>naoshima</b><span>2 noites, com teshima</span></li>
+      <li style="--c:var(--coral)"><div class="n">17/01 a 19/01</div><b>kotohira</b><span>2 noites, em ryokan</span></li>
+      <li style="--c:var(--magenta)"><div class="n">19/01 a 20/01</div><b>tóquio</b><span>1 noite, de passagem</span></li>
+      <li style="--c:var(--salva)"><div class="n">20/01 a 22/01</div><b>lago kawaguchi</b><span>2 noites, de frente para o fuji</span></li>
+      <li style="--c:var(--sol)"><div class="n">22/01 a 23/01</div><b>tóquio</b><span>1 noite, voo na madrugada de 24</span></li>
+    </ol>
+    <p class="total">29 noites no total, dez delas na Coreia. As datas seguem as passagens que vocês já compraram.</p>
+  </div>
+</section>
+
+<!-- seul -->
+<section class="stop" style="--c:var(--salva)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1751228112868-a0dd33ded0fe?w=1400&q=80&auto=format&fit=crop" alt="viela de casas tradicionais coreanas em Bukchon, Seul">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1704240649486-3729c2d44ae3?w=800&q=80&auto=format&fit=crop" alt="telhados de hanok vistos de cima, em Seul">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1742734703252-25ef2a605d33?w=800&q=80&auto=format&fit=crop" alt="rua estreita com casas tradicionais coreanas">
+    </div>
+    <div>
+      <div class="when"><span class="pill">25 a 30 de dezembro</span><span class="eyebrow">5 noites</span></div>
+      <h2>seul</h2>
+      <p>Vocês pousam às 18h10 do dia 25, então o primeiro dia cheio é 26. A ideia é dormir em um hanok, a casa tradicional coreana, e viver Seul pelas mãos de quem faz arte e chá.</p>
+      <ul>
+        <li>Chá com vista para os hanoks de Bukchon, na Tea Thology, um salão que só recebe com horário marcado. Depois, o Futura Seoul, espaço de exposições no mesmo bairro.</li>
+        <li>O MMCA, ao lado do palácio Gyeongbokgung, que abre até mais tarde aos sábados. À noite, o templo Jogyesa, que fica aberto 24 horas.</li>
+        <li>Um dia em Hannam, com o Leeum (arte tradicional e contemporânea) e galerias como Pace e Gladstone.</li>
+        <li>Seongsu, o bairro de designers independentes, para um dia de lojas, cafés e arquitetura.</li>
+        <li>Um dia inteiro no Museum SAN, em Wonju, com James Turrell e arquitetura de Tadao Ando.</li>
+        <li>Se vocês toparem, uma noite de temple stay no templo Bongeunsa, com meditação ao lado dos monges.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>um hanok em gahoe, a definir</h3>
+        <p>Estamos olhando dois hanoks reformados no bairro de Gahoe, o Hanok Essay Gahoe e o Layr Hanok, com madeira original, pátio e acabamento contemporâneo. Falta confirmar disponibilidade nas datas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- gyeongju -->
+<section class="stop flip" style="--c:var(--limao)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1782507421904-786c3b95b857?w=1400&q=80&auto=format&fit=crop" alt="entrada de templo coreano com lanternas coloridas, em Gyeongju">
+    </div>
+    <div>
+      <div class="when"><span class="pill">30 de dezembro a 1 de janeiro</span><span class="eyebrow">2 noites</span></div>
+      <h2>gyeongju</h2>
+      <p>Um trem leva vocês de Seul a Gyeongju, antiga capital de reino, mais calma e cheia de tumbas e templos. A virada do ano cai aqui, numa cidade pequena e sem multidão.</p>
+      <ul>
+        <li>O Oar Museum, que usa vidro para enquadrar as tumbas reais antigas, juntando arte contemporânea e patrimônio.</li>
+        <li>O Gyeongju National Museum e a vila de hanoks de Gyo-dong, com cafés em casas antigas.</li>
+        <li>O templo Bulguksa, de manhã cedo.</li>
+      </ul>
+      <div class="hotel">
+        <div class="eyebrow">hospedagem sugerida</div>
+        <h3>sawyerjeong</h3>
+        <p>Uma pequena casa de 1973 reformada em um beco tranquilo de Hwango-dong, com materiais simples e acabamento suave. A alternativa é o IJE, um retiro perto do Bulguksa, com banheiras de cipreste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- busan -->
+<section class="stop" style="--c:var(--coral)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1701595964277-712b453dd66b?w=1400&q=80&auto=format&fit=crop" alt="casas coloridas na encosta da Vila Cultural de Gamcheon, em Busan">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1546385040-d48180ede560?w=800&q=80&auto=format&fit=crop" alt="casas de várias cores em Busan">
+    </div>
+    <div>
+      <div class="when"><span class="pill">1 a 4 de janeiro</span><span class="eyebrow">3 noites</span></div>
+      <h2>busan</h2>
+      <p>A cidade do mar, mais solta que Seul. É a parada de descansar um pouco, sem perder a arte, e de onde vocês seguem para Tóquio no dia 4.</p>
+      <ul>
+        <li>A Johyun Gallery, de 1989, com artistas do movimento Dansaekhwa e exposições que já tiveram Yayoi Kusama.</li>
+        <li>O F1963 e o Museu de Arte Contemporânea de Busan.</li>
+        <li>O Ananti Cove, na costa, com águas termais e uma vila de cafés e lojas.</li>
+        <li>A Vila Cultural de Gamcheon, de casas coloridas e murais, e o templo Haedong Yonggungsa, à beira do mar.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Estamos olhando o Ananti Cove e o Ananti Village, na costa, com vista para o mar. Falta confirmar qual combina mais com o ritmo de vocês.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- toquio 1 -->
+<section class="stop flip" style="--c:var(--magenta)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1741688174951-b513faa81773?w=1400&q=80&auto=format&fit=crop" alt="pagode do templo Sensō-ji iluminado à noite, em Tóquio">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1760444748437-8a447d6bb8db?w=800&q=80&auto=format&fit=crop" alt="telhado vermelho e dourado de templo japonês contra o céu">
+    </div>
+    <div>
+      <div class="when"><span class="pill">4 a 9 de janeiro</span><span class="eyebrow">5 noites</span></div>
+      <h2>tóquio</h2>
+      <p>Vocês chegam no dia 4, vindos de Busan, e o primeiro dia é leve, por causa do cansaço da viagem. Depois, um bairro por dia, sem pressa.</p>
+      <ul>
+        <li>O templo Sensō-ji bem cedo, antes de encher, e as lojas de cerâmica e utensílios de Kappabashi.</li>
+        <li>O santuário Meiji Jingu pela manhã e a arquitetura de Omotesando, Aoyama e Daikanyama.</li>
+        <li>Um dia de arte, com o National Art Center, o 21_21 Design Sight e o Museu Hokusai, em Sumida.</li>
+        <li>O Museu Yayoi Kusama, que só entra com reserva e vai até 31 de janeiro.</li>
+        <li>Chá e café da manhã no Yakumo Saryō, um dos pontos de cerimônia mais bonitos da cidade, também com reserva.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Estamos escolhendo entre hotéis pequenos de design, como o K5 e o TRUNK(HOTEL) Yoyogi Park, ou o yuenbettei daita, um ryokan dentro da cidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- kanazawa -->
+<section class="stop" style="--c:var(--salva)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1639373961815-abafc14bbd3c?w=1400&q=80&auto=format&fit=crop" alt="lago cercado de árvores no jardim Kenroku-en, em Kanazawa">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1669380981740-18db28620b8b?w=800&q=80&auto=format&fit=crop" alt="lago com ponte e árvores em jardim japonês">
+    </div>
+    <div>
+      <div class="when"><span class="pill">9 a 11 de janeiro</span><span class="eyebrow">2 noites</span></div>
+      <h2>kanazawa</h2>
+      <p>Uma cidade que quem foi adorou. Tem museu de arte contemporânea, jardim clássico e bairros de casas de chá. A viagem de trem de Tóquio leva uma manhã.</p>
+      <ul>
+        <li>O 21st Century Museum of Contemporary Art, com a sala Swimming Pool, que precisa de reserva.</li>
+        <li>O jardim Kenroku-en e os distritos de chá de Higashi, Kazuemachi e Nagamachi.</li>
+        <li>O mercado Omicho, para um almoço de peixe muito fresco.</li>
+        <li>10 de janeiro é domingo, e muita coisa fecha à noite, então o jantar entra reservado.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Estamos olhando opções confortáveis e sem cara de hotelzão, como o Soki Kanazawa e o Beniya Mukayu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- kyoto -->
+<section class="stop flip" style="--c:var(--sol)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1761141659581-03d8e6c1617f?w=1400&q=80&auto=format&fit=crop" alt="portais torii laranja e estátua de raposa em santuário, em Kyoto">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1787304477617-8cfaac52fa3a?w=800&q=80&auto=format&fit=crop" alt="portais torii em caminho de pedra no Japão">
+    </div>
+    <div>
+      <div class="when"><span class="pill">11 a 15 de janeiro</span><span class="eyebrow">4 noites</span></div>
+      <h2>kyoto</h2>
+      <p>Aqui mora o lado das cerimônias. A ideia é pouca multidão e muito ofício: chá, jardins fechados ao público e ateliês.</p>
+      <ul>
+        <li>O santuário Fushimi Inari antes das 8h, para ver os portais sem fila.</li>
+        <li>Uma cerimônia do chá, em lugares como o Kyo Amahare ou o Rokujuan, sempre com reserva.</li>
+        <li>O jardim de musgo Kokedera e a Katsura Imperial Villa, os dois só com reserva antecipada, a Katsura com passaporte.</li>
+        <li>Para quem gosta de design: a casa de Kawai Kanjiro e o Garden of Fine Arts, de Tadao Ando.</li>
+        <li>Opcional: uma tarde nas plantações de chá de Wazuka ou de Uji.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Estamos olhando o The Shinmonzen, desenhado por Tadao Ando em Gion, e casas tradicionais reformadas, como o Maana Homes e o Nazuna.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- naoshima -->
+<section class="stop" style="--c:var(--limao)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1732234009493-aec357977329?w=1400&q=80&auto=format&fit=crop" alt="abóbora amarela de Yayoi Kusama em um píer, em Naoshima">
+    </div>
+    <div>
+      <div class="when"><span class="pill">15 a 17 de janeiro</span><span class="eyebrow">2 noites</span></div>
+      <h2>naoshima e teshima</h2>
+      <p>A ilha de arte que quem foi chama de favorita. De Kyoto vocês vão de Shinkansen até Okayama e atravessam de barco. Dormir dentro da própria Benesse House deixa vocês chegarem aos museus fora do horário dos visitantes.</p>
+      <ul>
+        <li>O museu Chichu, com Monet, Turrell e De Maria, e o Minamidera, que precisa de reserva.</li>
+        <li>O Art House Project, com casas da ilha transformadas em obras.</li>
+        <li>Uma manhã em Teshima, com o Teshima Art Museum, de bicicleta elétrica.</li>
+        <li>Os museus de Naoshima fecham às segundas, e os de Teshima, às terças, e por isso o dia está montado em torno disso.</li>
+      </ul>
+      <div class="hotel">
+        <div class="eyebrow">hospedagem sugerida</div>
+        <h3>benesse house</h3>
+        <p>O hotel-museu da ilha, onde a arte está dentro do quarto e dos corredores. Esgota cedo, então é uma das primeiras reservas que queremos garantir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- kotohira -->
+<section class="stop flip" style="--c:var(--coral)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1745704530579-71e761136b30?w=1400&q=80&auto=format&fit=crop" alt="jardim japonês refletido em um lago calmo">
+    </div>
+    <div>
+      <div class="when"><span class="pill">17 a 19 de janeiro</span><span class="eyebrow">2 noites</span></div>
+      <h2>kotohira, em shikoku</h2>
+      <p>O respiro depois das ilhas de arte. Um ryokan, a hospedagem tradicional japonesa, com onsen, jantar e café da manhã. Em janeiro, o banho quente fica ainda melhor.</p>
+      <ul>
+        <li>O santuário Kotohira-gu, no alto de 1.368 degraus.</li>
+        <li>O jardim Ritsurin, em Takamatsu, e um passeio de barco pelos lagos.</li>
+        <li>Opcional: uma aula de bonsai na Nakanishi Chinshoen.</li>
+        <li>O almoço não está incluso no ryokan, então a gente deixa uma sugestão por perto.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>ryokan em kotohira, em confirmação</h3>
+        <p>Estamos olhando um ryokan isolado, com vários onsen e jantar incluso. Falta confirmar disponibilidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- toquio de passagem -->
+<section class="stop" style="--c:var(--magenta)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1760444748437-8a447d6bb8db?w=1400&q=80&auto=format&fit=crop" alt="telhado vermelho e dourado de templo japonês contra o céu azul">
+    </div>
+    <div>
+      <div class="when"><span class="pill">19 de janeiro</span><span class="eyebrow">1 noite</span></div>
+      <h2>tóquio, de passagem</h2>
+      <p>Vocês chegam de Shinkansen vindos de Shikoku, em um dia longo. A noite em Tóquio serve para descansar, jantar sem pressa e sair cedo para o Fuji.</p>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Um hotel prático, perto da estação de onde sai o ônibus para o lago.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- fuji -->
+<section class="stop flip" style="--c:var(--salva)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1678599057097-384de54cec64?w=1400&q=80&auto=format&fit=crop" alt="monte fuji coberto de neve refletido no lago kawaguchi">
+    </div>
+    <div>
+      <div class="when"><span class="pill">20 a 22 de janeiro</span><span class="eyebrow">2 noites</span></div>
+      <h2>lago kawaguchi, aos pés do fuji</h2>
+      <p>Duas noites em um lugar só, em uma região de vilas pequenas ao redor do Fuji. Subir a montanha não dá no inverno, mas caminhar por ela dá, e janeiro é a época em que o céu costuma estar mais limpo.</p>
+      <ul>
+        <li>Caminhadas curtas de meio dia entre o lago e as vilas, no ritmo de vocês.</li>
+        <li>Oshino Hakkai, uma vila de lagoas de água cristalina, e o vilarejo antigo de casas de palha às margens do lago Saiko.</li>
+        <li>Fujiyoshida, a cidade que por séculos recebeu peregrinos do Fuji, com santuários cercados de cedros.</li>
+        <li>Um ryokan com onsen de frente para o Fuji, para encerrar o dia.</li>
+        <li>O Fuji a gente não promete: acompanhamos a previsão dia a dia e deixamos um plano B para o dia nublado.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>ryokan com vista do fuji, em confirmação</h3>
+        <p>Estamos olhando ryokans com onsen e vista da montanha. Falta confirmar disponibilidade para janeiro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- toquio final -->
+<section class="stop" style="--c:var(--magenta)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1760444748437-8a447d6bb8db?w=1400&q=80&auto=format&fit=crop" alt="telhado vermelho e dourado de templo japonês contra o céu azul">
+    </div>
+    <div>
+      <div class="when"><span class="pill">22 a 23 de janeiro</span><span class="eyebrow">1 noite</span></div>
+      <h2>tóquio, de novo</h2>
+      <p>Vocês voltam do Fuji no dia 22 e usam o último dia para a Tóquio mais local, sem pressa.</p>
+      <ul>
+        <li>Kiyosumi-Shirakawa e Kuramae, com cafés, cerâmica e lojas de design.</li>
+        <li>Um dia livre para compras e presentes.</li>
+        <li>No dia 23, vocês fazem o check-out, deixamos as malas guardadas e vocês aproveitam o dia até irem a Haneda, para o voo da madrugada de 24.</li>
+      </ul>
+      <div class="hotel pending">
+        <div class="eyebrow">hospedagem</div>
+        <h3>a definir</h3>
+        <p>Pensamos em um hotel diferente do primeiro, em outro bairro, para dar sensação de viagem nova.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="wrap">
+    <h2>o que precisa de reserva logo</h2>
+    <p style="max-width:640px;margin:0 0 24px;font-weight:300">Estamos no fim de novembro e janeiro está perto. Estes lugares esgotam ou pedem antecedência, e são os primeiros que queremos garantir com vocês.</p>
+    <ul class="booklist">
+      <li><b>Chichu e Teshima Art Museum</b><span>Ingresso com horário marcado, esgotam meses antes.</span></li>
+      <li><b>Benesse House</b><span>Esgota cedo, e hóspedes entram nos museus fora do horário.</span></li>
+      <li><b>Kokedera e Katsura Imperial Villa</b><span>Reserva antecipada, de cerca de um mês antes.</span></li>
+      <li><b>Museu Yayoi Kusama</b><span>Só com reserva, e as vagas de janeiro podem estar acabando.</span></li>
+      <li><b>Palácio Imperial de Tóquio</b><span>O tour abre no dia 1º do mês anterior, com poucas vagas por dia. A gente confirma a regra.</span></li>
+      <li><b>Ryokan com vista do Fuji</b><span>Poucos quartos com vista, e janeiro enche. É um dos primeiros a garantir.</span></li>
+      <li><b>Tea Thology, em Seul</b><span>Salão de chá só com reserva e horário marcado.</span></li>
+      <li><b>Museum SAN e jantares de Tóquio e Kyoto</b><span>Ingressos e mesas pequenas, com reserva nas agências.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap">
+    <img class="carimbo" src="img/carimbo.png" alt="carimbo aflora">
+    <h2>o que ainda vamos desenhar juntos</h2>
+    <ul>
+      <li>Os hotéis de cada parada, com a hospedagem escolhida por vocês.</li>
+      <li>As reservas que esgotam, com datas e horários confirmados.</li>
+      <li>Os trens e voos entre as cidades, como Seul a Gyeongju, Busan a Tóquio e Okayama a Naoshima.</li>
+      <li>O dia a dia de cada parada, com os restaurantes e passeios que vocês escolherem.</li>
+    </ul>
+    <p style="font-weight:300;margin:0 0 20px">Essa é só a primeira ideia. O que não fizer sentido, a gente troca.</p>
+    <a class="btn" href="https://wa.me/5511947771487">conversa com a gente</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-creme.png" alt="aflora">
+    <small>Fotos: Unsplash. Esta página é só para vocês.</small>
+  </div>
+</footer>
+
+</body>
+</html>
