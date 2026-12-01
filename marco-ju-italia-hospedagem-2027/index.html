@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Hospedagem Marco e Ju na Itália</title>
+<style>@font-face{font-family:"Boston Angel";src:url(fonts/Boston_Angel_Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url(fonts/FuturaStd-Light.otf) format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url(fonts/FuturaStd-Book.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url(fonts/FuturaStd-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url(fonts/FuturaStd-Bold.otf) format("opentype");font-weight:700;font-display:swap}/* layout: capa cacau, linha das noites, um bloco por hotel com galeria e texto lado a lado */
+:root{--bg:#FBF8F2;--surface:#FFFFFF;--fg:#643517;--muted:#8B6446;--line:#E6DACB;--cacau:#643517;--creme:#EFE6DA;--limao:#CBCC00;--coral:#FD963A;--salva:#B7E0DE;--magenta:#FF2E86;--sol:#FAFA68;--rosa:#F5DCD8;--ink:#643517;--hero:#643517;--herotxt:#EFE6DA;
+--display:"Boston Angel","Cormorant Garamond",Georgia,serif;--body:"Futura Std",Futura,"Avenir Next","Helvetica Neue",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2A1608;--surface:#3A200E;--fg:#EFE6DA;--muted:#C9B397;--line:#573620;--hero:#3A200E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2A1608;--surface:#3A200E;--fg:#EFE6DA;--muted:#C9B397;--line:#573620;--hero:#3A200E;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-weight:400;font-size:16px;line-height:1.6;padding-block:0}
+img{display:block;max-width:100%}p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--coral)}
+.eyebrow.dark{color:var(--muted)}
+.hero{background:var(--hero);color:var(--herotxt);padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero-in,.wrap,.foot-in{max-width:1120px;margin-inline:auto}
+.logo{width:132px;height:auto}
+.hero .eyebrow{margin-top:56px}
+.hero h1{font-size:clamp(44px,8vw,96px);margin-top:14px;color:var(--herotxt)}
+.sub{font-weight:300;font-size:clamp(17px,2vw,21px);margin-top:20px;max-width:34em}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:72px}
+.intro h2,.next h2{font-size:clamp(30px,4.6vw,52px);margin-top:10px;max-width:20em}
+.lead{font-size:clamp(17px,2vw,20px);font-weight:300;max-width:46em;margin-top:20px}
+.bar18{display:grid;grid-template-columns:repeat(18,1fr);gap:3px;margin-top:36px}
+.cell{height:22px;border-radius:2px;display:block}
+.cell.roma,.dot.roma{background:var(--coral)}.cell.firenze,.dot.firenze{background:var(--magenta)}.cell.bagno,.dot.bagno{background:var(--sol)}.cell.praiano,.dot.praiano{background:var(--limao)}.cell.fasano,.dot.fasano{background:var(--salva)}.cell.otranto,.dot.otranto{background:var(--rosa)}
+.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px}
+.tl a{display:grid;grid-template-columns:14px 1fr auto;gap:2px 10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);color:var(--fg);text-decoration:none}
+.tl a:hover b{text-decoration:underline}
+.dot{width:10px;height:10px;border-radius:50%;align-self:center}
+.tl b{font-weight:500}.tl span:not(.dot){grid-column:2;font-size:13px;color:var(--muted)}.tl em{grid-column:3;grid-row:1;font-style:normal;font-size:13px;color:var(--muted)}
+.hotel{scroll-margin-top:12px}
+.hotel>.wrap{border-top:8px solid var(--c);padding-block:64px}
+.hotel.roma{--c:var(--coral)}.hotel.firenze{--c:var(--magenta)}.hotel.bagno{--c:var(--sol)}.hotel.praiano{--c:var(--limao)}.hotel.fasano{--c:var(--salva)}.hotel.otranto{--c:var(--rosa)}
+.hh h2{font-size:clamp(34px,6vw,68px);margin-top:10px;max-width:none}
+.hh .eyebrow{color:var(--muted)}
+.pl{margin-top:8px;font-size:15px;color:var(--muted)}
+.hbody{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;margin-top:32px;align-items:start}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.gal figure{margin:0;overflow:hidden;border-radius:20px;min-width:0}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.gal .p0{grid-column:1/3}.gal.g3 .p1,.gal.g3 .p2{grid-column:auto}.gal.g4 .p3{grid-column:auto}
+.gal.g4 .p3{grid-column:1/3}
+.why{font-size:17px;line-height:1.65;max-width:46ch}
+.htext h3{font-size:24px;margin:26px 0 6px}
+.room{font-weight:700;font-size:15px}
+.facts{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px;font-size:15px}
+.facts li{padding-left:18px;position:relative}.facts li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--c)}
+.note{margin-top:18px;font-size:14px;color:var(--muted);max-width:46ch}
+.next{border-top:1px solid var(--line)}
+.foot{background:var(--hero);color:var(--herotxt);padding-block:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.foot-in{display:flex;gap:36px;align-items:center}.seal{width:110px;height:auto;flex:none}
+.foot-in p{margin-top:12px;font-size:22px;font-family:var(--display)}
+@media (max-width:900px){.hbody{grid-template-columns:1fr;gap:28px}.tl{grid-template-columns:1fr}}
+@media (max-width:560px){.foot-in{flex-direction:column;align-items:flex-start}.wrap,.hotel>.wrap{padding-block:52px}}
+</style>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<header class="hero"><div class="hero-in">
+<img class="logo" src="img/logo-creme.png" alt="aflora">
+<p class="eyebrow">marco e ju · lua de mel</p>
+<h1>onde vocês vão dormir</h1>
+<p class="sub">seis lugares, um para cada trecho, de 11 a 29 de junho de 2027.</p>
+</div></header>
+<main>
+<section class="wrap intro"><p class="eyebrow dark">a ideia</p>
+<h2>cama grande, vista ou terraço, e estacionamento onde o carro entra</h2>
+<p class="lead">Escolhemos hotéis pequenos e bem localizados, com cama queen ou de casal em todos os quartos principais. A partir de Firenze vocês vão de carro, então cada hospedagem tem estacionamento. É uma proposta para vocês olharem com carinho: se algum não combinar, a gente troca.</p>
+<div class="bar18"><a class="cell roma" href="#roma" title="roma" aria-label="roma, 3 noites" style="grid-column:span 3"></a><a class="cell firenze" href="#firenze" title="firenze" aria-label="firenze, 2 noites" style="grid-column:span 2"></a><a class="cell bagno" href="#bagno-vignoni" title="bagno vignoni" aria-label="bagno vignoni, 3 noites" style="grid-column:span 3"></a><a class="cell praiano" href="#praiano" title="praiano" aria-label="praiano, 4 noites" style="grid-column:span 4"></a><a class="cell fasano" href="#fasano" title="fasano" aria-label="fasano, 3 noites" style="grid-column:span 3"></a><a class="cell otranto" href="#otranto" title="otranto" aria-label="otranto, 2 noites" style="grid-column:span 2"></a><a class="cell roma" href="#roma" title="roma" aria-label="roma, 1 noites" style="grid-column:span 1"></a></div>
+<ol class="tl"><li><a href="#roma"><span class="dot roma"></span><b>roma</b><span>11 a 14/06</span><em>3 noites</em></a></li><li><a href="#firenze"><span class="dot firenze"></span><b>firenze</b><span>14 a 16/06</span><em>2 noites</em></a></li><li><a href="#bagno-vignoni"><span class="dot bagno"></span><b>bagno vignoni</b><span>16 a 19/06</span><em>3 noites</em></a></li><li><a href="#praiano"><span class="dot praiano"></span><b>praiano</b><span>19 a 23/06</span><em>4 noites</em></a></li><li><a href="#fasano"><span class="dot fasano"></span><b>fasano</b><span>23 a 26/06</span><em>3 noites</em></a></li><li><a href="#otranto"><span class="dot otranto"></span><b>otranto</b><span>26 a 28/06</span><em>2 noites</em></a></li><li><a href="#roma"><span class="dot roma"></span><b>roma</b><span>28 a 29/06</span><em>1 noite</em></a></li></ol></section>
+<section class="hotel roma" id="roma"><div class="wrap">
+<div class="hh"><p class="eyebrow">roma · 11 a 14 de junho, e de novo de 28 a 29</p><h2>Aenea Superior Inn</h2><p class="pl">Monti, Roma · 3 noites na ida, 1 na volta</p></div>
+<div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/aenea0.jpg" alt="Terraço com mesa posta para o café da manhã e vista para uma torre histórica" loading="lazy"></figure><figure class="p1"><img src="img/aenea1.jpg" alt="Corredor com arcos e piso xadrez" loading="lazy"></figure><figure class="p2"><img src="img/aenea2.jpg" alt="Entrada do prédio com escadaria" loading="lazy"></figure></div>
+<div class="htext"><p class="why">O Monti é o bairro mais charmoso para começar a viagem: ruas de pedra, enotecas e restaurantes a pé, perto do Coliseu e dos Fóruns. O Aenea é uma guesthouse pequena, bem avaliada pelo atendimento, e fica no meio de tudo isso. Vocês ficam no apartamento com terraço, o melhor lugar da casa para o primeiro café da manhã romano.</p>
+<h3>o quarto</h3><p class="room">Apartamento de 1 quarto com terraço, 55 m²</p><ul class="facts"><li>Cama queen e sofá-cama</li><li>Terraço com mesa para o café da manhã</li><li>Café da manhã incluído</li><li>Na volta, noite única em quarto mais simples, antes do voo</li></ul>
+<p class="note">Vocês pousam às 10h15 e o quarto ainda não estará liberado, então a gente combina guarda de malas ou entrada antecipada.</p></div></div></div></section><section class="hotel firenze" id="firenze"><div class="wrap">
+<div class="hh"><p class="eyebrow">firenze · 14 a 16 de junho</p><h2>Tornabuoni Suites Collection</h2><p class="pl">Via Tornabuoni, Firenze · 2 noites</p></div>
+<div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/tornabuoni0.jpg" alt="Terraço com sofás e mesa de vidro" loading="lazy"></figure><figure class="p1"><img src="img/tornabuoni1.jpg" alt="Cena do terraço ao anoitecer" loading="lazy"></figure><figure class="p2"><img src="img/tornabuoni2.jpg" alt="Suíte com cama grande e área de jantar" loading="lazy"></figure><figure class="p3"><img src="img/tornabuoni3.jpg" alt="Fachada na Via Tornabuoni" loading="lazy"></figure></div>
+<div class="htext"><p class="why">Fica na rua mais elegante de Florença, a 5 minutos a pé da Ponte Vecchio e a 3 da Piazza Santa Maria Novella. Depois de um dia de caminhada, vocês sobem para uma suíte com terraço e vista para a cidade, ótima para um vinho antes do jantar. Duas noites aqui bastam para a cidade e para a ideia de um luxo discreto.</p>
+<h3>o quarto</h3><p class="room">Suíte luxo com terraço, 40 m²</p><ul class="facts"><li>Cama queen</li><li>Terraço com vista para a cidade</li><li>Ar-condicionado e serviço de quarto</li><li>Café da manhã opcional, à parte</li></ul>
+<p class="note">O carro só é retirado no dia 16, na saída de Firenze, então aqui vocês não precisam de estacionamento.</p></div></div></div></section><section class="hotel bagno" id="bagno-vignoni"><div class="wrap">
+<div class="hh"><p class="eyebrow">bagno vignoni · 16 a 19 de junho</p><h2>La Posta Hotel &amp; Thermal Spa</h2><p class="pl">Bagno Vignoni, Val d&#x27;Orcia · 3 noites</p></div>
+<div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/laposta0.jpg" alt="Piscina com uma árvore no centro e vista para as colinas" loading="lazy"></figure><figure class="p1"><img src="img/laposta1.jpg" alt="Piscina termal interna" loading="lazy"></figure><figure class="p2"><img src="img/laposta2.jpg" alt="Sala com lareira" loading="lazy"></figure><figure class="p3"><img src="img/laposta3.jpg" alt="Quarto com cama de casal" loading="lazy"></figure></div>
+<div class="htext"><p class="why">É o hotel das águas termais que vocês pediram, dentro da vila de Bagno Vignoni, onde a praça é uma piscina de água quente. Fica a 1 minuto a pé dela e tem spa completo, duas piscinas externas, restaurante de cozinha local e vista para as colinas. É o lugar para desacelerar entre vinho, trufa e termas.</p>
+<h3>o quarto</h3><p class="room">Quarto casal conforto, 22 m²</p><ul class="facts"><li>Cama queen</li><li>Buffet de café da manhã incluído</li><li>Estacionamento incluído</li><li>Spa com sauna a vapor e sauna seca</li></ul>
+<p class="note">Meia-pensão pode ser acrescentada, se vocês quiserem jantar no hotel em alguma noite.</p></div></div></div></section><section class="hotel praiano" id="praiano"><div class="wrap">
+<div class="hh"><p class="eyebrow">praiano · 19 a 23 de junho</p><h2>Open Gate</h2><p class="pl">Praiano, Costa Amalfitana · 4 noites</p></div>
+<div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/opengate0.jpg" alt="Sacada com espreguiçadeiras e vista para o mar" loading="lazy"></figure><figure class="p1"><img src="img/opengate1.jpg" alt="Quarto com cama de casal e vista" loading="lazy"></figure><figure class="p2"><img src="img/opengate2.jpg" alt="Quarto claro com cama e cabeceira amarela" loading="lazy"></figure></div>
+<div class="htext"><p class="why">Praiano é a vila mais calma da Costa Amalfitana, com a mesma vista de Positano e menos gente. O Open Gate é um hotel pequeno e simples, sobre o mar, com sacada de frente para a água. A graça aqui é a vista: acordar de frente para o azul e voltar para casa no fim do passeio.</p>
+<h3>o quarto</h3><p class="room">Quarto casal standard, 16 m², com sacada e vista para o mar</p><ul class="facts"><li>Cama grande</li><li>Café da manhã incluído</li><li>Estacionamento grátis</li><li>Perto da praia, a pé</li></ul>
+<p class="note">O hotel é pequeno e simples. A gente escolheu pela localização e pela vista, não pelo tamanho do quarto.</p></div></div></div></section><section class="hotel fasano" id="fasano"><div class="wrap">
+<div class="hh"><p class="eyebrow">fasano · 23 a 26 de junho</p><h2>Masseria Trotta</h2><p class="pl">Fasano, Valle d&#x27;Itria · 3 noites</p></div>
+<div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/trotta0.jpg" alt="Sala com piano de cauda e mesa de jantar" loading="lazy"></figure><figure class="p1"><img src="img/trotta1.jpg" alt="Quarto com cama e porta verde" loading="lazy"></figure><figure class="p2"><img src="img/trotta2.jpg" alt="Quarto com cama de casal e piso de pedra" loading="lazy"></figure></div>
+<div class="htext"><p class="why">Uma casa de pedra caiada, com abóbadas e piano de cauda na sala, no meio do campo de Fasano. É o clima de masseria que a Puglia pede: jardim, pátio, cozinha e ritmo lento. Fica a poucos minutos do Vale d&#x27;Itria, de onde saem os dias de trulli, vilas brancas e praia.</p>
+<h3>o quarto</h3><p class="room">Apartamento com 1 quarto, 45 m², vista para o jardim</p><ul class="facts"><li>Cama queen</li><li>Cozinha, pátio e churrasqueira</li><li>Estacionamento incluído</li><li>Café da manhã opcional, à parte</li></ul>
+<p class="note">É uma propriedade pequena, com poucas unidades. A gente quer garantir logo que vocês confirmarem.</p></div></div></div></section><section class="hotel otranto" id="otranto"><div class="wrap">
+<div class="hh"><p class="eyebrow">otranto · 26 a 28 de junho</p><h2>Borgo Mulino a Vento</h2><p class="pl">Uggiano la Chiesa, Otranto · 2 noites</p></div>
+<div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/mulino0.jpg" alt="Piscina ao entardecer, cercada por palmeiras" loading="lazy"></figure><figure class="p1"><img src="img/mulino1.jpg" alt="Galeria coberta com mesas de refeição" loading="lazy"></figure><figure class="p2"><img src="img/mulino2.jpg" alt="Sala de estar com vigas de madeira" loading="lazy"></figure><figure class="p3"><img src="img/mulino3.jpg" alt="Quarto claro com cama de casal" loading="lazy"></figure></div>
+<div class="htext"><p class="why">Um resort de quatro estrelas, de pedra branca e pátios, cercado de olivais, a 6 km de Otranto e a minutos de Porto Badisco. Tem piscina externa, restaurante mediterrâneo e spa. É o lugar para fechar a Puglia com mergulho, jantar na casa e uma última noite sem pressa.</p>
+<h3>o quarto</h3><p class="room">Quarto premium, 28 m², com cama de casal</p><ul class="facts"><li>Piscina externa e restaurante</li><li>Café da manhã continental incluído</li><li>Estacionamento incluído</li><li>Muito bem avaliado por casais</li></ul>
+<p class="note">O hotel fica a poucos minutos de carro de Otranto e de enseadas de mar, então os dias de barco e de praia saem fáceis daqui.</p></div></div></div></section>
+<section class="wrap next"><p class="eyebrow dark">o que falta</p><h2>valores e confirmação</h2>
+<p class="lead">Os valores e a disponibilidade a gente passa na nossa conversa, quarto por quarto. Nada está reservado ainda, e alguns quartos têm poucas unidades, então vale decidir logo depois da conversa.</p></section>
+</main>
+<footer class="foot"><div class="foot-in"><img class="seal" src="img/carimbo.png" alt="carimbo aflora"><div><img class="logo" src="img/logo-creme.png" alt="aflora"><p>a gente desenha. vocês vão.</p></div></div></footer>
+</body>
+</html>
