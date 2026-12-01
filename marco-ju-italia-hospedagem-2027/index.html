@@ -62,6 +62,19 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 .foot-in p{margin-top:12px;font-size:22px;font-family:var(--display)}
 @media (max-width:900px){.hbody{grid-template-columns:1fr;gap:28px}.tl{grid-template-columns:1fr}}
 @media (max-width:560px){.foot-in{flex-direction:column;align-items:flex-start}.wrap,.hotel>.wrap{padding-block:52px}}
+
+.price{margin-top:22px;display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:16px}
+.price b{font-family:var(--display);font-weight:400;font-size:38px;line-height:1}
+.price span{font-size:13px;color:var(--muted)}
+.cancel{margin-top:6px;font-size:14px;font-weight:500}
+.sum h2{font-size:clamp(30px,4.6vw,52px);margin-top:10px}
+.tbl{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px}
+.tbl th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:8px 10px;border-bottom:2px solid var(--line)}
+.tbl td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:nth-child(3),.tbl th:nth-child(3){text-align:right;white-space:nowrap}
+.tbl tfoot td{font-weight:700;font-size:17px;border-bottom:none;border-top:2px solid var(--fg)}
+.small{font-size:13px;color:var(--muted);margin-top:16px;max-width:70ch}
+@media (max-width:640px){.tbl{font-size:13px}.tbl td,.tbl th{padding:10px 6px}.tbl td:nth-child(2),.tbl th:nth-child(2){display:none}}
 </style>
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
@@ -83,34 +96,50 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 <div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/aenea0.jpg" alt="Terraço com mesa posta para o café da manhã e vista para uma torre histórica" loading="lazy"></figure><figure class="p1"><img src="img/aenea1.jpg" alt="Corredor com arcos e piso xadrez" loading="lazy"></figure><figure class="p2"><img src="img/aenea2.jpg" alt="Entrada do prédio com escadaria" loading="lazy"></figure></div>
 <div class="htext"><p class="why">O Monti é o bairro mais charmoso para começar a viagem: ruas de pedra, enotecas e restaurantes a pé, perto do Coliseu e dos Fóruns. O Aenea é uma guesthouse pequena, bem avaliada pelo atendimento, e fica no meio de tudo isso. Vocês ficam no apartamento com terraço, o melhor lugar da casa para o primeiro café da manhã romano.</p>
 <h3>o quarto</h3><p class="room">Apartamento de 1 quarto com terraço, 55 m²</p><ul class="facts"><li>Cama queen e sofá-cama</li><li>Terraço com mesa para o café da manhã</li><li>Café da manhã incluído</li><li>Na volta, noite única em quarto mais simples, antes do voo</li></ul>
+<div class="price"><b>R$ 7.096</b><span>R$ 5.988 nas 3 noites do começo e R$ 1.108 na noite de 28/06, com impostos e taxas</span></div><p class="cancel">Tarifa não reembolsável.</p>
 <p class="note">Vocês pousam às 10h15 e o quarto ainda não estará liberado, então a gente combina guarda de malas ou entrada antecipada.</p></div></div></div></section><section class="hotel firenze" id="firenze"><div class="wrap">
 <div class="hh"><p class="eyebrow">firenze · 14 a 16 de junho</p><h2>Tornabuoni Suites Collection</h2><p class="pl">Via Tornabuoni, Firenze · 2 noites</p></div>
 <div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/tornabuoni0.jpg" alt="Terraço com sofás e mesa de vidro" loading="lazy"></figure><figure class="p1"><img src="img/tornabuoni1.jpg" alt="Cena do terraço ao anoitecer" loading="lazy"></figure><figure class="p2"><img src="img/tornabuoni2.jpg" alt="Suíte com cama grande e área de jantar" loading="lazy"></figure><figure class="p3"><img src="img/tornabuoni3.jpg" alt="Fachada na Via Tornabuoni" loading="lazy"></figure></div>
 <div class="htext"><p class="why">Fica na rua mais elegante de Florença, a 5 minutos a pé da Ponte Vecchio e a 3 da Piazza Santa Maria Novella. Depois de um dia de caminhada, vocês sobem para uma suíte com terraço e vista para a cidade, ótima para um vinho antes do jantar. Duas noites aqui bastam para a cidade e para a ideia de um luxo discreto.</p>
 <h3>o quarto</h3><p class="room">Suíte luxo com terraço, 40 m²</p><ul class="facts"><li>Cama queen</li><li>Terraço com vista para a cidade</li><li>Ar-condicionado e serviço de quarto</li><li>Café da manhã opcional, à parte</li></ul>
+<div class="price"><b>R$ 3.983</b><span>nas 2 noites, com impostos e taxas</span></div><p class="cancel">Reembolsável até 11 de junho de 2027.</p>
 <p class="note">O carro só é retirado no dia 16, na saída de Firenze, então aqui vocês não precisam de estacionamento.</p></div></div></div></section><section class="hotel bagno" id="bagno-vignoni"><div class="wrap">
 <div class="hh"><p class="eyebrow">bagno vignoni · 16 a 19 de junho</p><h2>La Posta Hotel &amp; Thermal Spa</h2><p class="pl">Bagno Vignoni, Val d&#x27;Orcia · 3 noites</p></div>
 <div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/laposta0.jpg" alt="Piscina com uma árvore no centro e vista para as colinas" loading="lazy"></figure><figure class="p1"><img src="img/laposta1.jpg" alt="Piscina termal interna" loading="lazy"></figure><figure class="p2"><img src="img/laposta2.jpg" alt="Sala com lareira" loading="lazy"></figure><figure class="p3"><img src="img/laposta3.jpg" alt="Quarto com cama de casal" loading="lazy"></figure></div>
 <div class="htext"><p class="why">O hotel clássico de águas termais da região e uma verdadeira joia. Fica dentro da vila de Bagno Vignoni, a 1 minuto a pé da praça onde a água quente sobe do chão, e tem spa completo, duas piscinas externas, restaurante de cozinha local e vista para as colinas. É o lugar para desacelerar entre vinho, trufa e termas.</p>
 <h3>o quarto</h3><p class="room">Quarto casal conforto, 22 m²</p><ul class="facts"><li>Cama queen</li><li>Buffet de café da manhã incluído</li><li>Estacionamento incluído</li><li>Spa com sauna a vapor e sauna seca</li></ul>
+<div class="price"><b>R$ 8.825</b><span>nas 3 noites, com impostos e taxas</span></div><p class="cancel">Tarifa não reembolsável. Opção reembolsável: suíte júnior de 30 m², R$ 9.892, com cancelamento grátis até 1º de junho de 2027.</p>
 <p class="note">Meia-pensão pode ser acrescentada, se vocês quiserem jantar no hotel em alguma noite.</p></div></div></div></section><section class="hotel praiano" id="praiano"><div class="wrap">
 <div class="hh"><p class="eyebrow">praiano · 19 a 23 de junho</p><h2>Open Gate</h2><p class="pl">Praiano, Costa Amalfitana · 4 noites</p></div>
 <div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/opengate0.jpg" alt="Sacada com espreguiçadeiras e vista para o mar" loading="lazy"></figure><figure class="p1"><img src="img/opengate1.jpg" alt="Quarto com cama de casal e vista" loading="lazy"></figure><figure class="p2"><img src="img/opengate2.jpg" alt="Quarto claro com cama e cabeceira amarela" loading="lazy"></figure></div>
 <div class="htext"><p class="why">Praiano é a vila mais calma da Costa Amalfitana, com a mesma vista de Positano e menos gente. O Open Gate é um hotel pequeno e simples, sobre o mar, com sacada de frente para a água. A graça aqui é a vista: acordar de frente para o azul e voltar para casa no fim do passeio.</p>
 <h3>o quarto</h3><p class="room">Quarto casal standard, 16 m², com sacada e vista para o mar</p><ul class="facts"><li>Cama grande</li><li>Café da manhã incluído</li><li>Estacionamento grátis</li><li>Perto da praia, a pé</li></ul>
+<div class="price"><b>R$ 4.770</b><span>nas 4 noites, com impostos e taxas</span></div><p class="cancel">Reembolsável até 5 de junho de 2027.</p>
 <p class="note">O hotel é pequeno e simples. A gente escolheu pela localização e pela vista, não pelo tamanho do quarto.</p></div></div></div></section><section class="hotel fasano" id="fasano"><div class="wrap">
-<div class="hh"><p class="eyebrow">fasano · 23 a 26 de junho</p><h2>Masseria Trotta</h2><p class="pl">Fasano, Valle d&#x27;Itria · 3 noites</p></div>
-<div class="hbody"><div class="gal g3"><figure class="p0"><img src="img/trotta0.jpg" alt="Sala com piano de cauda e mesa de jantar" loading="lazy"></figure><figure class="p1"><img src="img/trotta1.jpg" alt="Quarto com cama e porta verde" loading="lazy"></figure><figure class="p2"><img src="img/trotta2.jpg" alt="Quarto com cama de casal e piso de pedra" loading="lazy"></figure></div>
-<div class="htext"><p class="why">Uma casa de pedra caiada, com abóbadas e piano de cauda na sala, no meio do campo de Fasano. É o clima de masseria que a Puglia pede: jardim, pátio, cozinha e ritmo lento. Fica a poucos minutos do Vale d&#x27;Itria, de onde saem os dias de trulli, vilas brancas e praia.</p>
-<h3>o quarto</h3><p class="room">Apartamento com 1 quarto, 45 m², vista para o jardim</p><ul class="facts"><li>Cama queen</li><li>Cozinha, pátio e churrasqueira</li><li>Estacionamento incluído</li><li>Café da manhã opcional, à parte</li></ul>
+<div class="hh"><p class="eyebrow">fasano · 23 a 26 de junho</p><h2>Masseria Stefanodelconte</h2><p class="pl">Fasano, Valle d&#x27;Itria · 3 noites</p></div>
+<div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/stefano0.jpg" alt="Pátio com arcos e piscina ao fundo" loading="lazy"></figure><figure class="p1"><img src="img/stefano1.jpg" alt="Sala de estar com lareira de pedra branca" loading="lazy"></figure><figure class="p2"><img src="img/stefano2.jpg" alt="Quarto com cama grande e cabeceira de linho" loading="lazy"></figure><figure class="p3"><img src="img/stefano3.jpg" alt="Pátio de pedra branca com uma oliveira" loading="lazy"></figure></div>
+<div class="htext"><p class="why">Uma masseria de pedra caiada, com arcos, pátios e piscina entre colunas, no campo de Fasano. É o clima de masseria elegante e silenciosa: dias de piscina, jantar sob os arcos e a Puglia ao redor. Fica a poucos minutos de carro de onde saem os dias de trulli, vilas brancas e praia.</p>
+<h3>o quarto</h3><p class="room">Quarto conforto, 25 m², com teto em arco</p><ul class="facts"><li>Cama queen</li><li>Café da manhã incluído</li><li>Estacionamento incluído</li><li>Bar, lounge e serviço de quarto</li></ul>
+<div class="price"><b>R$ 3.672</b><span>nas 3 noites, com impostos e taxas</span></div><p class="cancel">Reembolsável até 3 de junho de 2027.</p>
 <p class="note">É uma propriedade pequena, com poucas unidades. A gente quer garantir logo que vocês confirmarem.</p></div></div></div></section><section class="hotel otranto" id="otranto"><div class="wrap">
 <div class="hh"><p class="eyebrow">otranto · 26 a 28 de junho</p><h2>Borgo Mulino a Vento</h2><p class="pl">Uggiano la Chiesa, Otranto · 2 noites</p></div>
 <div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/mulino0.jpg" alt="Piscina ao entardecer, cercada por palmeiras" loading="lazy"></figure><figure class="p1"><img src="img/mulino1.jpg" alt="Galeria coberta com mesas de refeição" loading="lazy"></figure><figure class="p2"><img src="img/mulino2.jpg" alt="Sala de estar com vigas de madeira" loading="lazy"></figure><figure class="p3"><img src="img/mulino3.jpg" alt="Quarto claro com cama de casal" loading="lazy"></figure></div>
 <div class="htext"><p class="why">Um resort de quatro estrelas, de pedra branca e pátios, cercado de olivais, a 6 km de Otranto e a minutos de Porto Badisco. Tem piscina externa, restaurante mediterrâneo e spa. É o lugar para fechar a Puglia com mergulho, jantar na casa e uma última noite sem pressa.</p>
 <h3>o quarto</h3><p class="room">Quarto premium, 28 m², com cama de casal</p><ul class="facts"><li>Piscina externa e restaurante</li><li>Café da manhã continental incluído</li><li>Estacionamento incluído</li><li>Muito bem avaliado por casais</li></ul>
+<div class="price"><b>R$ 1.783</b><span>nas 2 noites, com impostos e taxas</span></div><p class="cancel">Tarifa não reembolsável.</p>
 <p class="note">O hotel fica a poucos minutos de carro de Otranto e de enseadas de mar, então os dias de barco e de praia saem fáceis daqui.</p></div></div></div></section>
-<section class="wrap next"><p class="eyebrow dark">o que falta</p><h2>valores e confirmação</h2>
-<p class="lead">Os valores e a disponibilidade a gente passa na nossa conversa, quarto por quarto. Nada está reservado ainda, e alguns quartos têm poucas unidades, então vale decidir logo depois da conversa.</p></section>
+<section class="wrap sum"><p class="eyebrow dark">os valores</p><h2>o resumo da hospedagem</h2>
+<table class="tbl"><thead><tr><th>hotel</th><th>noites</th><th>total</th><th>cancelamento</th></tr></thead><tbody>
+<tr><td>Aenea Superior Inn, Roma</td><td>3 + 1</td><td>R$ 7.096</td><td>não reembolsável</td></tr>
+<tr><td>Tornabuoni Suites Collection, Firenze</td><td>2</td><td>R$ 3.983</td><td>até 11/06/2027</td></tr>
+<tr><td>La Posta Hotel &amp; Thermal Spa, Bagno Vignoni</td><td>3</td><td>R$ 8.825</td><td>não reembolsável</td></tr>
+<tr><td>Open Gate, Praiano</td><td>4</td><td>R$ 4.770</td><td>até 05/06/2027</td></tr>
+<tr><td>Masseria Stefanodelconte, Fasano</td><td>3</td><td>R$ 3.672</td><td>até 03/06/2027</td></tr>
+<tr><td>Borgo Mulino a Vento, Otranto</td><td>2</td><td>R$ 1.783</td><td>não reembolsável</td></tr>
+</tbody><tfoot><tr><td>total, 18 noites</td><td></td><td>R$ 30.129</td><td></td></tr></tfoot></table>
+<p class="small">Valores em reais, para 2 adultos, com impostos e taxas incluídos. Não incluem voos, carro, passeios nem refeições. Consultados em 1º de dezembro de 2026 para junho de 2027, sujeitos a disponibilidade e a variações até a reserva. Alguns quartos têm uma única unidade.</p></section>
+<section class="wrap next"><p class="eyebrow dark">o que falta</p><h2>confirmar com vocês</h2>
+<p class="lead">Nada está reservado. Se vocês aprovarem, a gente reserva logo, começando pelos quartos com uma única unidade e pelos que têm prazo de cancelamento mais curto.</p></section>
 </main>
 <footer class="foot"><div class="foot-in"><img class="seal" src="img/carimbo.png" alt="carimbo aflora"><div><img class="logo" src="img/logo-creme.png" alt="aflora"><p>a gente desenha. vocês vão.</p></div></div></footer>
 </body>
