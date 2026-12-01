@@ -81,6 +81,14 @@ section.s h2{font-size:clamp(2rem,6vw,3rem);margin:8px 0 8px}
 .card h3{font-size:1.6rem;margin:6px 0 8px}
 .card p{font-size:.95rem}
 .closing{margin-top:30px;max-width:42em}
+
+.faq{display:grid;gap:10px;margin-top:22px;max-width:46em}
+.faq details{background:var(--creme);border-radius:16px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Boston Angel";font-size:1.5rem;line-height:1;color:var(--coral)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin-top:10px;font-size:.95rem}
 footer{background:var(--creme);padding:36px 0;text-align:center}
 footer img.stamp{height:70px;margin:0 auto 10px}
 footer p{font-size:.8rem;font-weight:300}
@@ -106,13 +114,13 @@ footer p{font-size:.8rem;font-weight:300}
     <div class="row head"><span>Stay</span><span>Room</span><span>Bed</span><span>Total, 7 nights</span><span>Cancellation</span></div>
     <a class="row top" href="#monkey"><span class="n">monkey casa<em>Leão Dourado</em></span><span class="d">Suite with private balcony, garden and pool view</span><span class="d">King</span><span class="pr">R$ 41,500<small>US$ 7,070</small></span><span class="c">50% refund up to 15 days before arrival</span></a>
     <a class="row" href="#monkey"><span class="n">monkey casa<em>Bugio</em></span><span class="d">Suite, shared balcony</span><span class="d">King</span><span class="pr">R$ 36,500<small>US$ 6,218</small></span><span class="c">50% refund up to 15 days before arrival</span></a>
-    <a class="row" href="#mata"><span class="n">mata n'ativa</span><span class="d">Master suite with private hot tub, 39 m²</span><span class="d">King + single</span><span class="pr">R$ 38,500<small>US$ 6,559</small></span><span class="c">Non-refundable</span></a>
-    <a class="row" href="#sukha"><span class="n">casa sukha</span><span class="d">Superior suite, garden view, 37 m²</span><span class="d">King</span><span class="pr">R$ 28,000<small>US$ 4,770</small></span><span class="c">Non-refundable</span></a>
-    <a class="row" href="#margaridas"><span class="n">margaridas</span><span class="d">Deluxe suite with balcony, 36 m²</span><span class="d">King</span><span class="pr">R$ 32,726<small>US$ 5,575</small></span><span class="c">Non-refundable</span></a>
-    <a class="row" href="#saojoao"><span class="n">vila são joão</span><span class="d">Superluxe double, garden view, 18 m²</span><span class="d">Queen</span><span class="pr">R$ 33,000<small>US$ 5,622</small></span><span class="c">Non-refundable</span></a>
-    <a class="row" href="#bemtevi"><span class="n">vila bem te vi</span><span class="d">Standard bungalow with soaking tub, 20 m²</span><span class="d">Queen</span><span class="pr">R$ 50,000<small>US$ 8,518</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#mata"><span class="n">mata n'ativa</span><span class="d">Master suite with private hot tub, 39 m² (420 sq ft)</span><span class="d">King + single bed</span><span class="pr">R$ 38,500<small>US$ 6,559</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#sukha"><span class="n">casa sukha</span><span class="d">Superior suite, garden view, 37 m² (398 sq ft)</span><span class="d">King</span><span class="pr">R$ 28,000<small>US$ 4,770</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#margaridas"><span class="n">margaridas</span><span class="d">Deluxe suite with balcony, 36 m² (388 sq ft)</span><span class="d">King</span><span class="pr">R$ 32,726<small>US$ 5,575</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#saojoao"><span class="n">vila são joão</span><span class="d">Super deluxe double, garden view, 18 m² (194 sq ft)</span><span class="d">Queen</span><span class="pr">R$ 33,000<small>US$ 5,622</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#bemtevi"><span class="n">vila bem te vi</span><span class="d">Standard bungalow with soaking tub, 20 m² (215 sq ft)</span><span class="d">Queen</span><span class="pr">R$ 50,000<small>US$ 8,518</small></span><span class="c">Non-refundable</span></a>
   </div>
-  <p class="note">US$ amounts are for reference only, converted at R$ 5.87 per US$ 1. Payment in Brazilian reais (R$). Availability is limited: most of these have one or two rooms left at these rates.</p>
+  <p class="note">US$ amounts are for reference only, converted at R$ 5.87 per US$ 1. Payment in Brazilian reais (R$). Availability is limited: most of these have only one or two rooms left at these rates.</p>
 </div></section>
 
 <section class="prop" id="monkey"><div class="wrap"><div class="grid">
@@ -120,10 +128,10 @@ footer p{font-size:.8rem;font-weight:300}
   <div>
     <span class="eyebrow">Our top pick for quiet</span>
     <h2>monkey casa</h2>
-    <p class="tag">Six suites in a tropical garden with a pool, about a 10 minute walk from the Quadrado.</p>
+    <p class="tag">Six suites in a tropical garden with a pool, about a 10 minute walk from the Quadrado, Trancoso's historic main square.</p>
     <div class="suites">
       <div class="price"><div><h3>leão dourado</h3><span class="big">R$ 41,500</span><small>US$ 7,070 · King bed · private balcony</small><p>The one the manager recommends if you want to guarantee peace and quiet.</p></div></div>
-      <div class="price"><div><h3>bugio</h3><span class="big">R$ 36,500</span><small>US$ 6,218 · King bed · shared balcony</small><p>Same house and service, a little lower in price. The street-facing suites can't be guaranteed silent.</p></div></div>
+      <div class="price"><div><h3>bugio</h3><span class="big">R$ 36,500</span><small>US$ 6,218 · King bed · shared balcony</small><p>Same house and service, a little lower in price. We can't guarantee quiet in the suites that face the street.</p></div></div>
     </div>
     <ul class="facts">
       <li><b>Location</b><span>650 m to the Quadrado, 850 m to Praia dos Coqueiros</span></li>
@@ -140,15 +148,15 @@ footer p{font-size:.8rem;font-weight:300}
   <div>
     <span class="eyebrow">Best value for a king bed</span>
     <h2>mata n'ativa</h2>
-    <p class="tag">A pousada in a leafy garden, 200 m from the center of Trancoso.</p>
+    <p class="tag">A small inn (pousada) in a leafy garden, 200 m from the center of Trancoso.</p>
     <ul class="facts">
-      <li><b>Room</b><span>Master suite with private hydromassage tub, garden view, 39 m²</span></li>
-      <li><b>Bed</b><span>King plus a single bed (sleeps up to 4)</span></li>
+      <li><b>Room</b><span>Master suite with private hydromassage tub, garden view, 39 m² (420 sq ft)</span></li>
+      <li><b>Bed</b><span>King plus a single bed (sleeps 2 adults)</span></li>
       <li><b>Included</b><span>Breakfast, parking, pool</span></li>
       <li><b>Guest rating</b><span>9.6 of 10 (73 reviews)</span></li>
     </ul>
     <div class="price"><div><span class="big">R$ 38,500</span><small>US$ 6,559 · 7 nights · non-refundable</small></div><span class="flag">Two of these suites left</span></div>
-    <div class="take"><span class="eyebrow">Our take</span>A private hot tub on a deck in the garden is rare at this price, and the setting is greener and more secluded than the town-center hotels. It is likely to be quiet, but we can't guarantee 100% silence, especially around New Year's Eve.</div>
+    <div class="take"><span class="eyebrow">Our take</span>A private hot tub on a deck in the garden is hard to find at this price, and the setting is greener and more secluded than the town-center hotels. It is likely to be quiet, but we can't guarantee 100% silence, especially around New Year's Eve.</div>
   </div>
 </div></div></section>
 
@@ -159,7 +167,7 @@ footer p{font-size:.8rem;font-weight:300}
     <h2>casa sukha</h2>
     <p class="tag">A small, design-minded hotel with a pool and its own restaurant.</p>
     <ul class="facts">
-      <li><b>Room</b><span>Superior suite, garden view, 37 m²</span></li>
+      <li><b>Room</b><span>Superior suite, garden view, 37 m² (398 sq ft)</span></li>
       <li><b>Bed</b><span>King</span></li>
       <li><b>Included</b><span>Breakfast, pool, on-site restaurant</span></li>
       <li><b>Guest rating</b><span>9.4 of 10 (20 reviews)</span></li>
@@ -176,13 +184,13 @@ footer p{font-size:.8rem;font-weight:300}
     <h2>margaridas</h2>
     <p class="tag">A boutique hotel with a pool and a stone-wall garden.</p>
     <ul class="facts">
-      <li><b>Room</b><span>Deluxe suite with balcony, 36 m²</span></li>
+      <li><b>Room</b><span>Deluxe suite with balcony, 36 m² (388 sq ft)</span></li>
       <li><b>Bed</b><span>King</span></li>
       <li><b>Included</b><span>Breakfast, parking, pool</span></li>
       <li><b>Guest rating</b><span>9.6 of 10 (397 reviews)</span></li>
     </ul>
     <div class="price"><div><span class="big">R$ 32,726</span><small>US$ 5,575 · 7 nights · non-refundable</small></div><span class="flag">Only one left</span></div>
-    <div class="take"><span class="eyebrow">Our take</span>With nearly 400 reviews, this is the most proven option here, and the balcony and king bed tick your boxes. The catch is availability: there is a single suite left at this rate, so if you like it, we should move quickly. It is likely to be quiet, but we can't guarantee 100% silence.</div>
+    <div class="take"><span class="eyebrow">Our take</span>With nearly 400 reviews, this is the most proven option here, and the balcony and king bed check your boxes. The catch is availability: there is a single suite left at this rate, so if you like it, we should move quickly. It is likely to be quiet, but we can't guarantee 100% silence.</div>
   </div>
 </div></div></section>
 
@@ -191,15 +199,15 @@ footer p{font-size:.8rem;font-weight:300}
   <div>
     <span class="eyebrow">Beautiful, but compact</span>
     <h2>vila são joão</h2>
-    <p class="tag">A boutique hotel with a pool, spa and canopy beds, rated 10 of 10.</p>
+    <p class="tag">A boutique hotel with a pool, a spa and canopy beds, rated 10 out of 10.</p>
     <ul class="facts">
-      <li><b>Room</b><span>Superluxe double, garden view, 18 m²</span></li>
+      <li><b>Room</b><span>Super deluxe double, garden view, 18 m² (194 sq ft)</span></li>
       <li><b>Bed</b><span>Queen</span></li>
       <li><b>Included</b><span>Breakfast, pool, spa services</span></li>
       <li><b>Guest rating</b><span>10 of 10 (26 reviews)</span></li>
     </ul>
     <div class="price"><div><span class="big">R$ 33,000</span><small>US$ 5,622 · 7 nights · non-refundable</small></div><span class="flag">Four rooms left</span></div>
-    <div class="take"><span class="eyebrow">Our take</span>Lovely rooms and wonderful reviews, but at 18 m² with a queen bed it is the smallest on this list. Since you asked for a room that does not feel small, we would only pick it if the spa and the rating matter more to you. It should be calm, but we can't guarantee 100% silence.</div>
+    <div class="take"><span class="eyebrow">Our take</span>Lovely rooms and wonderful reviews, but at 18 m² (194 sq ft) it is the smallest on this list. Since you asked for a room that does not feel small, we would only pick it if the spa and the rating matter more to you. It should be calm, but we can't guarantee 100% silence.</div>
   </div>
 </div></div></section>
 
@@ -210,7 +218,7 @@ footer p{font-size:.8rem;font-weight:300}
     <h2>vila bem te vi</h2>
     <p class="tag">Bungalows in a garden, with a pool area and a soaking tub in the bathroom.</p>
     <ul class="facts">
-      <li><b>Room</b><span>Standard bungalow with soaking tub, garden view, 20 m²</span></li>
+      <li><b>Room</b><span>Standard bungalow with soaking tub, garden view, 20 m² (215 sq ft)</span></li>
       <li><b>Bed</b><span>Queen</span></li>
       <li><b>Included</b><span>Breakfast, parking, pool</span></li>
       <li><b>Guest rating</b><span>9.6 of 10 (107 reviews)</span></li>
@@ -228,7 +236,22 @@ footer p{font-size:.8rem;font-weight:300}
     <div class="card"><div class="num">2</div><h3>mata n'ativa</h3><p>King bed, private hot tub and a forest setting at about R$ 3,000 less. Likely quiet, but we can't guarantee 100% silence, especially on New Year's Eve.</p></div>
     <div class="card"><div class="num">3</div><h3>casa sukha</h3><p>The best price for a king suite of a good size, with a restaurant on site. A smart choice if you want to keep the budget lower. Likely quiet too, with no 100% guarantee.</p></div>
   </div>
-  <p class="closing">Rates and availability are for 26 December to 2 January and can change quickly in high season. Tell us which one you like and we will hold it while you decide. If your dates shift by a day, we can check that too.</p>
+  <p class="closing">Rates and availability are for 26 December to 2 January and can change quickly in high season. Tell us which one you like and we will check availability right away. If your dates shift by a day, we can check that too.</p>
+</div></section>
+
+<section class="s" style="border-top:1px solid rgba(100,53,23,.18)"><div class="wrap">
+  <span class="eyebrow">Good to know</span>
+  <h2>questions you may have.</h2>
+  <div class="faq">
+    <details><summary>Which one is the quietest?</summary><p>Monkey Casa's Leão Dourado. The manager recommends it if you want to guarantee peace and quiet, because the other suites face the street. At the other hotels, quiet is likely, but we can't guarantee 100% silence, especially around New Year's Eve, which is the liveliest week in Trancoso.</p></details>
+    <details><summary>What is included in the price?</summary><p>Seven nights (26 Dec to 2 Jan) for two guests, with breakfast every day. The price shown is the total for the whole stay, not per night.</p></details>
+    <details><summary>What if we need to cancel?</summary><p>Monkey Casa refunds 50% if you cancel up to 15 days before arrival (by 11 Dec). The other rates are non-refundable, which is why we would only confirm once you are sure about your dates.</p></details>
+    <details><summary>Why are the prices different on other booking sites?</summary><p>Public sites often show no availability for these exact dates, or a more flexible cancellation policy at a higher price. Our rates are for specific rooms and dates, and the number of rooms is very limited in high season.</p></details>
+    <details><summary>How do we pay, and in which currency?</summary><p>Payment is made in Brazilian reais (R$). The US$ amounts are only a reference, converted at R$ 5.87 per US$ 1, so the final figure depends on the exchange rate that day. We will walk you through the payment options.</p></details>
+    <details><summary>Can we shift our dates?</summary><p>Yes. We can check arriving a day earlier or later, or a shorter stay. Prices and availability may change, so we would check each option before you decide.</p></details>
+    <details><summary>Can we walk to town and the beach?</summary><p>At Monkey Casa, it is about 650 m (0.4 mi) to the Quadrado and 850 m (0.5 mi) to Praia dos Coqueiros. At Mata N'ativa, it is about 200 m (650 ft) to the center and 550 m (0.3 mi) to the beach. For the others, we can confirm distances before you decide.</p></details>
+    <details><summary>How do we get there?</summary><p>Fly into Porto Seguro (BPS). Trancoso is about 1 hour by car from the airport, and we can help you arrange the transfer.</p></details>
+  </div>
 </div></section>
 
 <footer><img class="stamp" src="img/stamp.png" alt=""><p>aflora travel · trancoso, 26 dec to 2 jan</p></footer>
