@@ -97,6 +97,15 @@ footer img{width:110px;margin:0 auto 14px}
 footer small{display:block;font-size:12px;opacity:.75}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* hospedagens */
+.stays{margin-top:22px}
+.stays .eyebrow{margin-bottom:10px}
+.stay-opt{background:var(--card);border-radius:var(--r-md);padding:14px 18px;border-left:5px solid var(--c,var(--coral));display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:10px;box-shadow:0 1px 2px rgba(100,53,23,.06)}
+.stay-opt b{display:block;font:400 21px/1.15 var(--ff-display);text-transform:lowercase}
+.stay-opt small{display:block;font-size:14px;font-weight:300;margin-top:4px}
+.stay-opt .price{white-space:nowrap;font-weight:500;font-size:18px}
+.stay-note{font-size:14px;font-weight:300;margin:6px 0 0}
+@media(max-width:560px){.stay-opt{flex-direction:column;align-items:flex-start;gap:6px}}
 /* lista de reservas */
 .booklist{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .booklist li{background:var(--card);border-radius:var(--r-md);padding:16px 18px;border-left:5px solid var(--coral);box-shadow:0 1px 2px rgba(100,53,23,.06)}
@@ -162,10 +171,12 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Um dia inteiro no Museum SAN, em Wonju, com James Turrell e arquitetura de Tadao Ando.</li>
         <li>Se vocês toparem, uma noite de temple stay no templo Bongeunsa, com meditação ao lado dos monges.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>um hanok em gahoe, a definir</h3>
-        <p>Estamos olhando dois hanoks reformados no bairro de Gahoe, o Hanok Essay Gahoe e o Layr Hanok, com madeira original, pátio e acabamento contemporâneo. Falta confirmar disponibilidade nas datas.</p>
+        <div class="stay-opt"><div><b>The Prima Hotel Jongno Insadong</b><small>sugestão, em Jongno, reembolsável</small></div><div class="price">R$ 5.950</div></div>
+        <div class="stay-opt"><div><b>Nine Tree Insadong</b><small>alternativa, em Insadong, reembolsável</small></div><div class="price">R$ 7.148</div></div>
+        <div class="stay-opt"><div><b>Hanok Essay Gahoe e Layr Hanok</b><small>os hanoks que vocês gostaram, em cotação direta com os hotéis</small></div><div class="price">a confirmar</div></div>
+        <p class="stay-note">Valor total das 4 noites, de 25 a 29 de dezembro, para 2 pessoas.</p>
       </div>
     </div>
   </div>
@@ -186,10 +197,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>O Gyeongju National Museum e a vila de hanoks de Gyo-dong, com cafés em casas antigas.</li>
         <li>O templo Bulguksa, de manhã cedo.</li>
       </ul>
-      <div class="hotel pending">
-        <div class="eyebrow">hospedagem sugerida</div>
-        <h3>ije</h3>
-        <p>Um hotel boutique, um retiro perto do Bulguksa, com banheiras de cipreste. Mais confortável para o inverno do que uma casa pequena. Falta confirmar disponibilidade.</p>
+      <div class="stays">
+        <div class="eyebrow">hospedagem</div>
+        <div class="stay-opt"><div><b>Hwarangroo</b><small>sugestão, hotel de 9,6 pontos, reembolsável</small></div><div class="price">R$ 1.304</div></div>
+        <div class="stay-opt"><div><b>Lahan Select Gyeongju</b><small>alternativa, reembolsável</small></div><div class="price">R$ 1.600</div></div>
+        <p class="stay-note">Valor total das 2 noites, para 2 pessoas.</p>
       </div>
         <h3>sawyerjeong</h3>
         <p>Uma pequena casa de 1973 reformada em um beco tranquilo de Hwango-dong, com materiais simples e acabamento suave. A alternativa é o IJE, um retiro perto do Bulguksa, com banheiras de cipreste.</p>
@@ -208,10 +220,11 @@ footer small{display:block;font-size:12px;opacity:.75}
       <div class="when"><span class="pill">31 de dezembro</span><span class="eyebrow">1 noite</span></div>
       <h2>seul, na virada do ano</h2>
       <p>Vocês voltam de trem de Gyeongju na manhã do dia 31 e passam a virada em Seul. Na Coreia, a virada tem a cerimônia do sino de Bosingak, que a gente confirma se está aberta ao público. No dia 1 de janeiro, vocês seguem de avião para Tóquio. Esse trecho ainda não está comprado, e a gente cuida disso.</p>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>a definir</h3>
-        <p>De preferência o mesmo hanok da primeira estadia, para guardar as malas e não trocar de lugar.</p>
+        <div class="stay-opt"><div><b>The Prima Hotel Jongno Insadong</b><small>sugestão, reembolsável</small></div><div class="price">R$ 1.667</div></div>
+        <div class="stay-opt"><div><b>Nine Tree Insadong</b><small>alternativa, reembolsável</small></div><div class="price">R$ 1.930</div></div>
+        <p class="stay-note">Valor da noite de 31 de dezembro, para 2 pessoas.</p>
       </div>
     </div>
   </div>
@@ -235,10 +248,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>O Museu Yayoi Kusama, que só entra com reserva e vai até 31 de janeiro.</li>
         <li>Chá e café da manhã no Yakumo Saryō, um dos pontos de cerimônia mais bonitos da cidade, também com reserva.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>a definir</h3>
-        <p>Estamos escolhendo entre hotéis pequenos de design, como o K5 e o TRUNK(HOTEL) Yoyogi Park, ou o yuenbettei daita, um ryokan dentro da cidade. Vamos conferir o ano de construção e a estrutura antissísmica de cada um, porque a prioridade é um prédio moderno e seguro.</p>
+        <div class="stay-opt"><div><b>Hotel Metropolitan Edmont Tokyo</b><small>sugestão, não reembolsável</small></div><div class="price">R$ 3.436</div></div>
+        <div class="stay-opt"><div><b>BESPOKE HOTEL Shinjuku</b><small>alternativa, em Shinjuku, reembolsável</small></div><div class="price">R$ 5.852</div></div>
+        <p class="stay-note">Valor total das 5 noites, para 2 pessoas. Vamos conferir o ano de construção e a estrutura antissísmica de cada hotel, porque a prioridade é um prédio moderno e seguro.</p>
       </div>
     </div>
   </div>
@@ -259,10 +273,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>O santuário Togakushi. O santuário superior e o Kuzuryusha fecham a partir de 7 de janeiro, e o templo do meio fica aberto. A neve deixa o caminho até o alto difícil, então a gente confirma até onde dá para ir.</li>
         <li>Os banhos públicos de Shibu Onsen, para passear de yukata entre eles.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>ryokan em yudanaka, a definir</h3>
-        <p>Estamos olhando ryokans pequenos em Yudanaka e Shibu Onsen. Falta confirmar disponibilidade.</p>
+        <div class="stay-opt"><div><b>Yudanaka Ryokan Hakura</b><small>sugestão, ryokan em Yudanaka, reembolsável</small></div><div class="price">R$ 2.401</div></div>
+        <div class="stay-opt"><div><b>Shibuonsen Yamaichiya</b><small>alternativa, ryokan em Shibu Onsen, reembolsável</small></div><div class="price">R$ 3.749</div></div>
+        <p class="stay-note">Valor total das 2 noites, para 2 pessoas.</p>
       </div>
     </div>
   </div>
@@ -285,10 +300,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>O mercado Omicho, para um almoço de peixe muito fresco.</li>
         <li>Muita coisa fecha à noite, então os jantares entram reservados.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>a definir</h3>
-        <p>Estamos olhando opções confortáveis e sem cara de hotelzão, como o Soki Kanazawa e o Beniya Mukayu.</p>
+        <div class="stay-opt"><div><b>SOKI Kanazawa</b><small>sugestão, reembolsável</small></div><div class="price">R$ 1.488</div></div>
+        <div class="stay-opt"><div><b>Kagabi Machiya House</b><small>alternativa, casa tradicional machiya, reembolsável</small></div><div class="price">R$ 3.360</div></div>
+        <p class="stay-note">Valor total das 2 noites, para 2 pessoas.</p>
       </div>
     </div>
   </div>
@@ -313,10 +329,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Opcional: uma tarde nas plantações de chá de Wazuka ou de Uji.</li>
         <li>Um dia em Osaka, de bate e volta, de trem, para o mercado Kuromon e um jantar em Dotonbori. Se vocês quiserem um dia de parque, o Universal Studios Japan, com o Super Nintendo World, também sai de Kyoto em um dia.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>a definir</h3>
-        <p>Estamos olhando o The Shinmonzen, desenhado por Tadao Ando em Gion, e casas tradicionais reformadas, como o Maana Homes e o Nazuna.</p>
+        <div class="stay-opt"><div><b>Nohga Hotel Kiyomizu Kyoto</b><small>sugestão, hotel de design, não reembolsável</small></div><div class="price">R$ 3.533</div></div>
+        <div class="stay-opt"><div><b>Hotel Kanra Kyoto</b><small>alternativa, hotel de design, não reembolsável</small></div><div class="price">R$ 6.519</div></div>
+        <p class="stay-note">Valor total das 5 noites, para 2 pessoas.</p>
       </div>
     </div>
   </div>
@@ -340,10 +357,12 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Um ryokan com onsen de frente para o Fuji, para encerrar o dia.</li>
         <li>O Fuji a gente não promete: acompanhamos a previsão dia a dia e deixamos um plano B para o dia nublado.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>ryokan com vista do fuji, em confirmação</h3>
-        <p>Estamos olhando ryokans com onsen e vista da montanha. Falta confirmar disponibilidade para janeiro.</p>
+        <div class="stay-opt"><div><b>Lakeland Hotel Mizunosato</b><small>sugestão, com onsen, reembolsável</small></div><div class="price">R$ 3.411</div></div>
+        <div class="stay-opt"><div><b>Rakuyu</b><small>alternativa, com onsen, reembolsável</small></div><div class="price">R$ 5.488</div></div>
+        <div class="stay-opt"><div><b>Fuji Onsenji Yumedono</b><small>para caprichar, ryokan com onsen, reembolsável</small></div><div class="price">R$ 13.924</div></div>
+        <p class="stay-note">Valor total das 3 noites, para 2 pessoas. Vamos reconfirmar para as datas finais, de 15 a 18 de janeiro.</p>
       </div>
     </div>
   </div>
@@ -365,10 +384,11 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Opcional: uma aula de bonsai na Nakanishi Chinshoen.</li>
         <li>O almoço não está incluso no ryokan, então a gente deixa uma sugestão por perto.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>ryokan em kotohira, em confirmação</h3>
-        <p>Estamos olhando um ryokan isolado, com vários onsen e jantar incluso. Falta confirmar disponibilidade.</p>
+        <div class="stay-opt"><div><b>Kotohira Onsen Onyado Shikishimakan</b><small>sugestão, ryokan com onsen, reembolsável</small></div><div class="price">R$ 1.853</div></div>
+        <div class="stay-opt"><div><b>Yumoto Konpira Onsen Hananoyu Koubaitei</b><small>alternativa, ryokan com onsen, reembolsável</small></div><div class="price">R$ 2.790</div></div>
+        <p class="stay-note">Valor total das 2 noites, para 2 pessoas. Vamos reconfirmar para as datas finais, de 18 a 20 de janeiro.</p>
       </div>
     </div>
   </div>
@@ -391,10 +411,12 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Uma manhã em Teshima, com o Teshima Art Museum, de bicicleta elétrica, na sexta, 22 de janeiro. Em janeiro ele fecha de terça a quinta, e por isso o último dia é mais longo, com o Shinkansen à tarde.</li>
         <li>Os museus de Naoshima fecham às segundas. Em 20 e 21 de janeiro, quarta e quinta, tudo o que reabriu está aberto, e a casa Kinza do Art House Project reabre no dia 21.</li>
       </ul>
-      <div class="hotel">
-        <div class="eyebrow">hospedagem sugerida</div>
-        <h3>benesse house</h3>
-        <p>O hotel-museu da ilha, onde a arte está dentro do quarto e dos corredores. O hotel reabre em 19 de janeiro, e restam poucas vagas, então é uma das primeiras reservas que queremos garantir. O restaurante Terrace fica fechado até março, e o hotel indica outros restaurantes para o jantar.</p>
+      <div class="stays">
+        <div class="eyebrow">hospedagem</div>
+        <div class="stay-opt"><div><b>Benesse House, Park Twin</b><small>a partir de, 2 noites, cerca de ¥96 mil</small></div><div class="price">R$ 3.200</div></div>
+        <div class="stay-opt"><div><b>Benesse House, Park Deluxe Twin</b><small>a partir de, 2 noites, cerca de ¥109 mil</small></div><div class="price">R$ 3.600</div></div>
+        <div class="stay-opt"><div><b>Benesse House, Museum Deluxe Twin</b><small>quarto no prédio do museu, 2 noites, cerca de ¥127 mil</small></div><div class="price">R$ 4.200</div></div>
+        <p class="stay-note">Valores do site oficial do hotel, em ienes convertidos de forma aproximada. O hotel reabre em 19 de janeiro, e as vagas são poucas.</p>
       </div>
     </div>
   </div>
@@ -415,12 +437,20 @@ footer small{display:block;font-size:12px;opacity:.75}
         <li>Um dia livre para compras e presentes.</li>
         <li>No dia 23, vocês fazem o check-out, deixamos as malas guardadas e vocês aproveitam o dia até irem a Haneda, para o voo da madrugada de 24.</li>
       </ul>
-      <div class="hotel pending">
+      <div class="stays">
         <div class="eyebrow">hospedagem</div>
-        <h3>a definir</h3>
-        <p>Pensamos em um hotel diferente do primeiro, em outro bairro, para dar sensação de viagem nova.</p>
+        <div class="stay-opt"><div><b>Hotel Niwa Tokyo</b><small>sugestão, não reembolsável</small></div><div class="price">R$ 800</div></div>
+        <div class="stay-opt"><div><b>Mitsui Garden Hotel Roppongi Tokyo Premier</b><small>alternativa, não reembolsável</small></div><div class="price">R$ 1.232</div></div>
+        <p class="stay-note">Valor da noite de 22 de janeiro, para 2 pessoas.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="wrap">
+    <h2>a hospedagem em resumo</h2>
+    <p style="max-width:640px;margin:0 0 20px;font-weight:300">Com as sugestões principais de cada parada e o Benesse House no quarto Park Twin, a hospedagem das 29 noites soma cerca de R$ 29 mil para 2 pessoas. Se vocês escolherem todas as alternativas, o total fica perto de R$ 44 mil. Os hanoks de Seul ficam de fora dessa conta até chegarem as cotações. Os valores são de referência, incluem impostos e podem mudar até a reserva.</p>
   </div>
 </section>
 
