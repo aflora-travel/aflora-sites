@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>méxico em família, 5 a 16 de janeiro</title>
+<meta name="description" content="O mapa da viagem das duas famílias ao México, de 5 a 16 de janeiro de 2027.">
+<style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+
+:root{
+  --cacau:#643517; --creme:#EFE6DA; --creme-50:#FBF8F2; --limao:#CBCC00; --coral:#FD963A; --salva:#B7E0DE; --magenta:#FF2E86; --sol:#FAFA68;
+  --bg:var(--creme-50); --bg-alt:var(--creme); --fg:var(--cacau); --muted:#8A5A3A; --line:rgba(100,53,23,.18); --card:#FFFFFF; --accent-text:#8A4A12;
+  --ff-display:"Boston Angel","Cormorant Garamond",Georgia,serif;
+  --ff-body:"Futura Std","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --r-md:12px; --r-lg:20px; --r-xl:32px;
+  --shadow:0 18px 40px rgba(100,53,23,.12),0 6px 12px rgba(100,53,23,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#3B1F0D;--bg-alt:#4A2710;--fg:#EFE6DA;--muted:#D6BFA6;--line:rgba(239,230,218,.2);--card:#4A2710;--accent-text:#FAFA68;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--ff-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.eyebrow{font:500 12px/1.2 var(--ff-body);letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--ff-display);font-weight:400;text-transform:lowercase;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+
+/* capa */
+.hero{position:relative;min-height:88svh;display:flex;flex-direction:column;justify-content:space-between;color:var(--creme);
+  background:#4A2710 url("https://images.unsplash.com/photo-1719941463960-f3310fe64e46?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,39,16,.6) 0%,rgba(74,39,16,.2) 28%,rgba(74,39,16,.62) 55%,rgba(74,39,16,.92) 100%)}
+.hero>*{position:relative}
+.hero .wrap{width:100%}
+.hero .logo{width:clamp(110px,18vw,160px);margin-top:clamp(24px,5vw,44px)}
+.hero .bottom{padding-bottom:clamp(40px,8vw,88px)}
+.hero h1{font-size:clamp(46px,10vw,112px);margin:16px 0 14px;color:var(--creme)}
+.hero .sub{font:300 clamp(18px,2.6vw,24px)/1.4 var(--ff-body);max-width:36ch;color:var(--creme)}
+.hero .eyebrow{color:var(--sol);text-shadow:0 1px 8px rgba(43,23,9,.6)}
+
+section{padding-block:clamp(52px,8vw,96px)}
+h2.title{font-size:clamp(32px,5.4vw,56px);margin-bottom:18px}
+.lead{font-size:clamp(18px,2.2vw,21px);font-weight:300;margin:0 0 1em;max-width:760px}
+.intro{max-width:760px}
+.intro p{font-size:clamp(18px,2.2vw,21px);font-weight:300;margin:0 0 1em}
+
+/* menu */
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.jump .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.jump a{flex:none;text-decoration:none;font:500 14px var(--ff-body);color:var(--muted);padding:14px 10px}
+nav.jump a:hover{color:var(--fg)}
+
+/* legenda e visão geral */
+.overview{background:var(--bg-alt)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 26px;padding:0;list-style:none;font-size:14px}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:50%;background:var(--c);display:inline-block}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.steps li{display:flex}
+.steps a{display:block;width:100%;text-decoration:none;background:var(--card);border-radius:var(--r-md);padding:16px 16px 14px;box-shadow:0 1px 2px rgba(100,53,23,.06);border-top:5px solid var(--c,var(--coral));transition:transform .15s}
+.steps a:hover{transform:translateY(-2px)}
+.steps .n{font:500 12px var(--ff-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:8px}
+.steps b{display:block;font:400 23px/1.1 var(--ff-display);text-transform:lowercase;margin-bottom:6px;overflow-wrap:anywhere}
+.steps span{display:block;font-size:14px;color:var(--muted);font-weight:300}
+.steps .tag{display:inline-block;margin-top:10px;font:500 11px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;background:var(--c);color:#4A2710;border-radius:999px;padding:5px 9px}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr)}}
+.res{--c:var(--salva)}.conf{--c:var(--coral)}.livre{--c:var(--sol)}.def{--c:var(--limao)}
+
+/* quem faz o quê */
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--r-md);box-shadow:var(--shadow);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{padding:12px 10px;text-align:center;border-bottom:1px solid var(--line)}
+thead th{font:500 12px var(--ff-body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text);background:var(--bg-alt)}
+thead tr:first-child th{font-size:13px}
+th[scope=row]{text-align:left;font-weight:500;position:sticky;left:0;background:var(--card);min-width:170px}
+td.y{font-weight:700;color:var(--cacau)}
+@media (prefers-color-scheme:dark){td.y{color:var(--sol)}}
+td.n{color:var(--muted);opacity:.5}
+.sep{border-left:2px solid var(--line)}
+tfoot td,tfoot th{font-weight:700;background:var(--bg-alt)}
+
+/* passeios */
+.stop{border-top:1px solid var(--line)}
+.stop:nth-of-type(odd){background:var(--bg)}
+.stop:nth-of-type(even){background:var(--bg-alt)}
+.stop .grid{display:grid;gap:clamp(24px,5vw,56px);align-items:start}
+@media(min-width:860px){.stop .grid{grid-template-columns:1.05fr 1fr}.stop.flip .grid{grid-template-columns:1fr 1.05fr}.stop.flip .photos{order:2}.stop.nophoto .grid{grid-template-columns:1fr}}
+.photos{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-lg);background:var(--creme);box-shadow:var(--shadow)}
+.photos .big{grid-column:1 / -1;aspect-ratio:4/3}
+.photos .sm{aspect-ratio:1/1}
+.photos.two .sm{grid-column:1 / -1;aspect-ratio:16/9}
+.when{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px;color:var(--accent-text)}
+.pill{display:inline-block;border-radius:999px;padding:5px 12px;font:500 12px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;background:var(--c,var(--limao));color:#4A2710}
+.stop h2{font-size:clamp(36px,6vw,62px);margin-bottom:16px}
+.stop p{margin:0 0 1em;font-weight:300}
+.stop ul{margin:0 0 1.3em;padding:0;list-style:none}
+.stop li{position:relative;padding-left:22px;margin:0 0 .55em;font-weight:300}
+.stop li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c,var(--coral))}
+.who{margin-top:20px;background:var(--card);border-radius:var(--r-lg);padding:18px 20px;box-shadow:var(--shadow);border-left:6px solid var(--c,var(--coral))}
+.who .eyebrow{color:var(--accent-text);margin-bottom:8px}
+.who p{margin:0;font-size:16px;font-weight:400}
+.info{display:grid;gap:10px;grid-template-columns:1fr;margin:0 0 1.3em}
+.info div{background:var(--card);border-radius:var(--r-md);padding:12px 14px;border-top:3px solid var(--c,var(--coral))}
+.info b{display:block;font:500 11px var(--ff-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:4px}
+.info span{font-size:15px;font-weight:300}
+
+/* dias livres */
+.free{background:var(--bg)}
+.free .grid{display:grid;gap:clamp(24px,5vw,56px);align-items:center}
+@media(min-width:860px){.free .grid{grid-template-columns:1fr 1fr}}
+.free img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r-lg);box-shadow:var(--shadow);max-height:520px}
+.freedays{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 1.2em;padding:0;list-style:none}
+.freedays li{background:var(--sol);color:#4A2710;border-radius:999px;padding:8px 16px;font:500 14px var(--ff-body)}
+
+/* reservas */
+.book{background:var(--bg-alt)}
+.book h3.sub{font-size:clamp(26px,4vw,38px);margin:42px 0 16px}
+.book h3.sub:first-of-type{margin-top:0}
+.bcard{background:var(--card);border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--shadow);border-left:6px solid var(--salva);margin-bottom:18px;scroll-margin-top:70px}
+.bcard h4{font:400 clamp(28px,4vw,38px)/1.05 var(--ff-display);text-transform:lowercase;margin:0 0 4px}
+.bcard .where{color:var(--muted);font-size:15px;margin:0 0 14px}
+.dates{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:0 0 18px}
+.dates div{background:var(--bg-alt);border-radius:var(--r-md);padding:10px 14px}
+.dates b{display:block;font:500 11px var(--ff-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.dates span{font-size:16px}
+.rooms{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rooms li{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line);font-weight:300}
+.rooms li:first-child{border-top:0;padding-top:0}
+.rooms strong{font-weight:500}
+.code{display:inline-block;justify-self:start;font:600 14px var(--ff-body);letter-spacing:.1em;background:var(--bg-alt);border-radius:8px;padding:3px 9px;margin-top:4px}
+.fday{margin-bottom:18px;scroll-margin-top:70px}
+.fday>header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:10px}
+.fday>header h4{font:400 clamp(24px,3.4vw,32px)/1.05 var(--ff-display);text-transform:lowercase;margin:0}
+.fday>header span{color:var(--muted);font-size:14px}
+.fl{background:var(--card);border-radius:var(--r-md);padding:16px 18px;margin-bottom:10px;border-left:6px solid var(--salva);box-shadow:0 1px 2px rgba(100,53,23,.06)}
+.fl .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.fl .top b{font:700 16px var(--ff-body);letter-spacing:.06em}
+.fl .top span{color:var(--muted);font-size:14px}
+.fl .route{font-weight:500;margin:4px 0 2px}
+.fl .time{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums;margin:0 0 8px}
+.fl .pax{font-size:15px;font-weight:300;margin:0}
+.fl .codes{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}
+.fl .codes span{font-size:14px;font-weight:300}
+.fl .codes em{font-style:normal;font:600 13px var(--ff-body);letter-spacing:.1em;background:var(--bg-alt);border-radius:8px;padding:2px 8px;margin-left:4px}
+.fl.pend{box-shadow:none;border:1px dashed var(--line);border-left:6px solid var(--limao);background:transparent}
+
+/* a definir */
+.todo ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:760px}
+.todo li{background:var(--card);border-radius:var(--r-md);padding:16px 18px;border-left:6px solid var(--limao);box-shadow:0 1px 2px rgba(100,53,23,.06)}
+.todo b{display:block;font:400 22px/1.15 var(--ff-display);text-transform:lowercase;margin-bottom:4px}
+.todo span{font-size:15.5px;font-weight:300}
+
+/* valores */
+.money{background:var(--bg-alt)}
+.items{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:0 0 30px}
+.items div{background:var(--card);border-radius:var(--r-md);padding:18px;border-top:5px solid var(--c);box-shadow:0 1px 2px rgba(100,53,23,.06)}
+.items b{display:block;font:400 24px/1.1 var(--ff-display);text-transform:lowercase;margin-bottom:6px}
+.items .big{font:400 34px/1 var(--ff-display);margin:8px 0 4px;display:block}
+.items small{display:block;font-size:14px;color:var(--muted);font-weight:300}
+.money table{min-width:560px}
+.money td:first-child,.money th:first-child{text-align:left}
+tr.fam th,tr.fam td{background:var(--bg-alt);font-weight:700}
+.famtotals{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:30px 0 0}
+.famtotals div{background:var(--cacau);color:var(--creme);border-radius:var(--r-lg);padding:22px 24px}
+.famtotals b{display:block;font:400 26px/1.1 var(--ff-display);text-transform:lowercase;margin-bottom:6px}
+.famtotals .v{font:400 44px/1 var(--ff-display);color:var(--sol)}
+.famtotals small{display:block;margin-top:8px;font-size:14px;opacity:.85;font-weight:300}
+.note{margin:26px 0 0;font-size:15px;color:var(--muted);max-width:760px;font-weight:300}
+.note p{margin:0 0 .8em}
+
+/* fechamento */
+footer{background:var(--cacau);color:var(--creme);padding:56px 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center}
+footer .carimbo{width:86px;margin:0 auto 22px;background:var(--creme);border-radius:var(--r-lg);padding:12px}
+footer img.logo{width:110px;margin:0 auto 14px}
+footer small{display:block;font-size:12px;opacity:.75}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.steps a{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap"><img class="logo" src="img/logo-creme.png" alt="aflora"></div>
+  <div class="wrap bottom">
+    <div class="eyebrow">méxico · 5 a 16 de janeiro de 2027</div>
+    <h1>méxico em família</h1>
+    <p class="sub">o mapa da viagem das duas famílias: o que já está reservado, o que está em confirmação e o que ficou livre.</p>
+  </div>
+</header>
+
+<nav class="jump" aria-label="seções">
+  <div class="wrap">
+    <a href="#visao">dia a dia</a>
+    <a href="#quem">quem faz o quê</a>
+    <a href="#passeios">passeios</a>
+    <a href="#livres">dias livres</a>
+    <a href="#reservas">reservas</a>
+    <a href="#definir">falta definir</a>
+    <a href="#valores">valores</a>
+  </div>
+</nav>
+
+<section>
+  <div class="wrap intro">
+    <h2 class="title">como está a viagem</h2>
+    <p>São duas famílias viajando juntas: Valéria, Cássio, Rodrigo e Vitor, e Letícia, Luciana e Dudu. A viagem tem 11 noites no México, cinco na Cidade do México e seis na Riviera Maya, em Playa del Carmen.</p>
+    <p>Voos e hotéis já estão reservados, e cada reserva aparece abaixo com o código e os dias de check-in e check-out. Os passeios estão em confirmação com a nossa parceira local. Por isso a página mostra quem faz o quê, quais dias ficam livres e como fica a divisão dos valores entre as duas famílias.</p>
+  </div>
+</section>
+
+<section class="overview" id="visao">
+  <div class="wrap">
+    <h2 class="title">dia a dia</h2>
+    <ul class="legend">
+      <li style="--c:var(--salva)"><i></i>reservado</li>
+      <li style="--c:var(--coral)"><i></i>passeio em confirmação</li>
+      <li style="--c:var(--sol)"><i></i>dia livre</li>
+      <li style="--c:var(--limao)"><i></i>a definir</li>
+    </ul>
+    <ol class="steps">
+      <li class="def"><a href="#v-bh"><div class="n">04/01 · seg</div><b>véspera em são paulo</b><span>família da Valéria vem de BH, voo às 18h25. Hotel em São Paulo a definir.</span><i class="tag">a definir</i></a></li>
+      <li class="res"><a href="#h-dama"><div class="n">05/01 · ter</div><b>chegada na cidade do méxico</b><span>voo AM 15 pousa às 18h35. Check-in no Hotel Dama.</span><i class="tag">reservado</i></a></li>
+      <li class="conf"><a href="#p-cdmx"><div class="n">06/01 · qua</div><b>centro histórico</b><span>de manhã, todos. Tarde livre.</span><i class="tag">em confirmação</i></a></li>
+      <li class="conf"><a href="#p-parque"><div class="n">07/01 · qui</div><b>parque quetzalcóatl</b><span>visita guiada de 2 horas, todos.</span><i class="tag">em confirmação</i></a></li>
+      <li class="livre"><a href="#livres"><div class="n">08/01 · sex</div><b>livre</b><span>Cidade do México, sem compromisso.</span><i class="tag">livre</i></a></li>
+      <li class="livre"><a href="#livres"><div class="n">09/01 · sáb</div><b>livre</b><span>última noite no Hotel Dama.</span><i class="tag">livre</i></a></li>
+      <li class="res"><a href="#h-alila"><div class="n">10/01 · dom</div><b>cidade do méxico para cancún</b><span>check-out no Hotel Dama, voo às 10h30 e check-in no Alila Mayakoba.</span><i class="tag">reservado</i></a></li>
+      <li class="conf"><a href="#p-cozumel"><div class="n">11/01 · seg</div><b>barco e mergulho em cozumel</b><span>cerca de 4 horas, grupo de 5.</span><i class="tag">em confirmação</i></a></li>
+      <li class="conf"><a href="#p-cenotes"><div class="n">12/01 · ter</div><b>cenotes</b><span>Nohoch e Xaxkin, todos.</span><i class="tag">em confirmação</i></a></li>
+      <li class="livre"><a href="#livres"><div class="n">13/01 · qua</div><b>livre</b><span>praia, piscina, o que der vontade.</span><i class="tag">livre</i></a></li>
+      <li class="livre"><a href="#livres"><div class="n">14/01 · qui</div><b>livre</b><span>sem horário.</span><i class="tag">livre</i></a></li>
+      <li class="livre"><a href="#livres"><div class="n">15/01 · sex</div><b>livre</b><span>última noite no Alila.</span><i class="tag">livre</i></a></li>
+      <li class="res"><a href="#v-volta"><div class="n">16/01 · sáb</div><b>volta</b><span>check-out no Alila, transfer único para o aeroporto de Cancún e voos.</span><i class="tag">reservado</i></a></li>
+    </ol>
+  </div>
+</section>
+
+<section id="quem">
+  <div class="wrap">
+    <h2 class="title">quem faz o quê</h2>
+    <p class="lead">Quase tudo é com o grupo todo. O barco em Cozumel tem cinco pessoas, e o mergulho só Letícia e Dudu.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th rowspan="2" scope="col" style="text-align:left">passeio</th><th colspan="4" scope="colgroup">família da valéria</th><th colspan="3" scope="colgroup" class="sep">família da letícia</th></tr>
+          <tr><th scope="col">Valéria</th><th scope="col">Cássio</th><th scope="col">Rodrigo</th><th scope="col">Vitor</th><th scope="col" class="sep">Letícia</th><th scope="col">Luciana</th><th scope="col">Dudu</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">centro histórico (6/01)</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y sep">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><th scope="row">parque quetzalcóatl (7/01)</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y sep">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><th scope="row">barco em cozumel (11/01)</th><td class="y">✓</td><td class="n">·</td><td class="n">·</td><td class="y">✓</td><td class="y sep">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+          <tr><th scope="row">mergulho em cozumel (11/01)</th><td class="n">·</td><td class="n">·</td><td class="n">·</td><td class="n">·</td><td class="y sep">✓</td><td class="n">·</td><td class="y">✓</td></tr>
+          <tr><th scope="row">cenotes (12/01)</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y sep">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<span id="passeios"></span>
+
+<!-- centro histórico -->
+<section class="stop" id="p-cdmx" style="--c:var(--coral)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1657772990151-b0b9a2b77f83?w=1400&q=80&auto=format&fit=crop" alt="Palácio Nacional, na praça do Zócalo, com a bandeira do México e céu azul">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1772048683336-d5a890a885e1?w=800&q=80&auto=format&fit=crop" alt="torre da Catedral Metropolitana da Cidade do México com a bandeira ao lado">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1564975930846-3da8c44284a5?w=800&q=80&auto=format&fit=crop" alt="fachada histórica do Palácio Nacional sob céu nublado">
+    </div>
+    <div>
+      <div class="when"><span class="pill">quarta, 6 de janeiro</span><span class="eyebrow">de manhã · em confirmação</span></div>
+      <h2>centro histórico</h2>
+      <p>O primeiro dia cheio na cidade é para entender onde vocês estão. A manhã é de passeio guiado e privado pelo centro histórico, que é Patrimônio Mundial da UNESCO, e a tarde fica livre.</p>
+      <ul>
+        <li>O Zócalo e o Palácio Nacional.</li>
+        <li>O Templo Mayor, com vista panorâmica, e a Catedral Metropolitana.</li>
+      </ul>
+      <div class="info">
+        <div><b>duração</b><span>Meio período, de manhã. A duração exata e o horário saem no roteiro final.</span></div>
+        <div><b>inclui</b><span>Transporte privado com motorista e guia, seguro durante o transporte e pedágios.</span></div>
+        <div><b>não inclui</b><span>Refeições e bebidas fora da lista, e gorjetas.</span></div>
+      </div>
+      <div class="who"><div class="eyebrow">quem vai</div><p>Todos os sete.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- quetzalcóatl -->
+<section class="stop" id="p-parque" style="--c:var(--limao)">
+  <div class="wrap grid">
+    <div class="photos two">
+      <img class="big" loading="lazy" src="img/quetzalcoatl-1.jpg" alt="vista de cima do Parque Quetzalcóatl, uma construção em forma de serpente coberta de cores e janelas redondas, no meio da mata">
+      <img class="sm" loading="lazy" src="img/quetzalcoatl-2.jpg" alt="túnel de vitrais coloridos com vasos de cactos dentro do parque" style="object-position:50% 40%">
+    </div>
+    <div>
+      <div class="when"><span class="pill">quinta, 7 de janeiro</span><span class="eyebrow">visita de 2 horas · em confirmação</span></div>
+      <h2>parque quetzalcóatl</h2>
+      <p>Um parque em Naucalpan, perto da Cidade do México, desenhado pelo arquiteto Javier Senosiain e pelo estúdio Arquitectura Orgánica. O projeto está em desenvolvimento desde 2007, e a visita é para andar pelo lugar, entender a ideia e ver a arquitetura em forma de natureza.</p>
+      <div class="info">
+        <div><b>duração</b><span>2 horas de visita guiada, em grupos de até 8 pessoas. O parque abre de segunda a sábado, das 10h às 13h.</span></div>
+        <div><b>inclui</b><span>Guia, ingressos, água e frutas no meio do caminho e transporte privado.</span></div>
+        <div><b>não inclui</b><span>A doação voluntária por pessoa, paga no local para ajudar na manutenção do parque.</span></div>
+      </div>
+      <ul>
+        <li>Levem água, protetor solar, tênis e roupa confortável.</li>
+        <li>O grupo percorre o parque no próprio ritmo.</li>
+      </ul>
+      <div class="who"><div class="eyebrow">quem vai</div><p>Todos os sete.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- cozumel -->
+<section class="stop flip" id="p-cozumel" style="--c:var(--salva)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1769610352818-cf8fa29ccf9a?w=1400&q=80&auto=format&fit=crop" alt="catamarã branco navegando em água turquesa do Caribe">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1787903370092-1d746ea0e0e5?w=800&q=80&auto=format&fit=crop" alt="tartaruga marinha nadando sobre fundo de areia e capim marinho">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80&auto=format&fit=crop" alt="mergulhador ao lado de um cardume de peixes amarelos">
+    </div>
+    <div>
+      <div class="when"><span class="pill">segunda, 11 de janeiro</span><span class="eyebrow">cerca de 4 horas · em confirmação</span></div>
+      <h2>cozumel: barco e mergulho</h2>
+      <p>Um barco privado de cerca de quatro horas, só para o grupo. Quem mergulha desce com um guia certificado, e quem prefere fica a bordo e faz snorkel na mesma saída.</p>
+      <ul>
+        <li>Mergulho privado, com dois tanques em dois recifes, equipamento completo, guia certificado e briefing de segurança.</li>
+        <li>Snorkel para o resto do grupo, olhando os recifes e a vida marinha da ilha.</li>
+        <li>A bordo: água, refrigerantes, ceviche e frutas da estação.</li>
+        <li>Estamos pedindo os melhores pontos de Cozumel, para o mergulho e para o snorkel.</li>
+        <li>Pedimos flexibilidade de data: se o tempo não ajudar, a ideia é mover o passeio para outro dia entre 11 e 15 de janeiro.</li>
+      </ul>
+      <div class="info">
+        <div><b>duração</b><span>Cerca de 4 horas de barco. O mergulho dura enquanto o ar dos tanques durar.</span></div>
+        <div><b>inclui</b><span>Barco privado, água, refrigerantes, ceviche e frutas da estação, e os transfers. No mergulho: dois tanques, equipamento completo, guia certificado, briefing de segurança e o ferry de ida e volta.</span></div>
+        <div><b>não inclui</b><span>Refeições e bebidas fora da lista, e gorjetas.</span></div>
+      </div>
+      <div class="who"><div class="eyebrow">quem vai</div><p>No barco: Valéria, Vitor, Letícia, Luciana e Dudu. No mergulho: Letícia e Dudu. Cássio e Rodrigo ficam com o dia livre.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- cenotes -->
+<section class="stop" id="p-cenotes" style="--c:var(--magenta)">
+  <div class="wrap grid">
+    <div class="photos two">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1520974822564-9b91874afe9c?w=1400&q=80&auto=format&fit=crop" alt="pessoa boiando na água azul de um cenote, dentro de uma caverna" style="object-position:50% 38%">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1546838849-6eb6269ae2db?w=1000&q=80&auto=format&fit=crop" alt="água cristalina de um cenote iluminada dentro da caverna" style="object-position:50% 55%">
+    </div>
+    <div>
+      <div class="when"><span class="pill">terça, 12 de janeiro</span><span class="eyebrow">dia de cenotes · em confirmação</span></div>
+      <h2>cenotes nohoch e xaxkin</h2>
+      <p>Dois cenotes de água clara para nadar e fazer snorkel, com transporte privado e guia. É o passeio que junta as duas famílias de novo depois do dia de Cozumel.</p>
+      <ul>
+        <li>Nado e snorkel nos dois cenotes.</li>
+        <li>Levem maiô, toalha, roupa seca, boné, protetor biodegradável e calçado confortável.</li>
+      </ul>
+      <div class="info">
+        <div><b>duração</b><span>A parceira local ainda vai confirmar quanto tempo dura. Assim que souber, a gente atualiza aqui.</span></div>
+        <div><b>inclui</b><span>Transporte privado, guia e ingressos dos dois cenotes.</span></div>
+        <div><b>não inclui</b><span>Refeições e bebidas fora da lista, e gorjetas.</span></div>
+      </div>
+      <div class="who"><div class="eyebrow">quem vai</div><p>Todos os sete.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="free" id="livres">
+  <div class="wrap grid">
+    <div>
+      <h2 class="title">dias livres</h2>
+      <p class="lead">Cinco dias ficam sem programação. Na Cidade do México, 8 e 9 de janeiro. Na Riviera Maya, de 13 a 15 de janeiro.</p>
+      <ul class="freedays">
+        <li>8 de janeiro, sexta</li>
+        <li>9 de janeiro, sábado</li>
+        <li>13 de janeiro, quarta</li>
+        <li>14 de janeiro, quinta</li>
+        <li>15 de janeiro, sexta</li>
+      </ul>
+      <p class="lead">Também sobram as tardes de 6 e 7 de janeiro e o fim da tarde do dia 10, depois que vocês chegam em Cancún. Se quiserem apoio com restaurantes ou beach club, é só falar com a gente.</p>
+    </div>
+    <img loading="lazy" src="https://images.unsplash.com/photo-1773802362990-c0088e2aa91a?w=1000&q=80&auto=format&fit=crop" alt="canoas enfileiradas em água turquesa ao lado de um resort tropical com palmeiras">
+  </div>
+</section>
+
+<section class="book" id="reservas">
+  <div class="wrap">
+    <h2 class="title">reservas</h2>
+    <p class="lead">Hotéis e voos fechados, com o código de cada reserva. Guardem esta página no celular para consultar na viagem.</p>
+
+    <h3 class="sub">hotéis</h3>
+
+    <article class="bcard" id="h-dama">
+      <h4>hotel dama</h4>
+      <p class="where">94 Zamora, Condesa, Cidade do México</p>
+      <div class="dates">
+        <div><b>check-in</b><span>terça, 5 de janeiro, a partir das 15h</span></div>
+        <div><b>check-out</b><span>domingo, 10 de janeiro, até 12h</span></div>
+        <div><b>estadia</b><span>5 noites, 3 quartos</span></div>
+      </div>
+      <ul class="rooms">
+        <li><strong>Letícia, Luciana e Dudu</strong><span>Premium Courtyard, duas camas queen, com varanda para o pátio. Café da manhã incluído.</span><span class="code">9110380917111</span></li>
+        <li><strong>Valéria e Cássio</strong><span>Standard Courtyard, cama king.</span><span class="code">9110363308864</span></li>
+        <li><strong>Rodrigo e Vitor</strong><span>Standard com varanda, duas camas queen.</span><span class="code">9105365138701</span></li>
+      </ul>
+    </article>
+
+    <article class="bcard" id="h-alila">
+      <h4>alila mayakoba</h4>
+      <p class="where">Carretera Cancún-Tulum km 298, Playa del Carmen, Riviera Maya</p>
+      <div class="dates">
+        <div><b>check-in</b><span>domingo, 10 de janeiro, a partir das 15h</span></div>
+        <div><b>check-out</b><span>sábado, 16 de janeiro, até 12h</span></div>
+        <div><b>estadia</b><span>6 noites, 4 quartos, café da manhã incluído</span></div>
+      </div>
+      <ul class="rooms">
+        <li><strong>Letícia</strong><span>Cama king, vista para o jardim, com upgrade confirmado pelo hotel para a área da lagoa.</span><span class="code">150241RA008005</span></li>
+        <li><strong>Luciana e Dudu</strong><span>Cama king, vista para a lagoa, com upgrade confirmado pelo hotel. Um dos dois quartos da família ganhou plunge pool.</span><span class="code">150241RA008006</span></li>
+        <li><strong>Valéria e Cássio</strong><span>Uma cama king.</span><span class="code">9105365582168</span></li>
+        <li><strong>Rodrigo e Vitor</strong><span>Duas camas de casal.</span><span class="code">9103628624779</span></li>
+      </ul>
+    </article>
+
+    <h3 class="sub">voos, dia a dia</h3>
+
+    <div class="fday" id="v-bh">
+      <header><h4>segunda, 4 de janeiro</h4><span>família da Valéria</span></header>
+      <div class="fl">
+        <div class="top"><b>GOL 1487</b><span>econômica</span></div>
+        <p class="route">Belo Horizonte (CNF) para São Paulo (GRU)</p>
+        <p class="time">18h25 → 19h45</p>
+        <p class="pax">Valéria, Cássio e Rodrigo, e Vitor em reserva separada.</p>
+        <div class="codes"><span>Valéria, Cássio e Rodrigo <em>QRKFEV</em></span><span>Vitor <em>OGFWNN</em></span></div>
+      </div>
+    </div>
+
+    <div class="fday" id="v-ida">
+      <header><h4>terça, 5 de janeiro</h4><span>todos juntos, check-in no Hotel Dama</span></header>
+      <div class="fl">
+        <div class="top"><b>Aeroméxico AM 15</b><span>São Paulo (GRU) para Cidade do México (MEX)</span></div>
+        <p class="route">GRU, terminal 3, para MEX, terminal 2</p>
+        <p class="time">12h00 → 18h35</p>
+        <p class="pax">Luciana e Dudu em executiva. Letícia, Valéria, Cássio, Rodrigo e Vitor em econômica.</p>
+        <div class="codes">
+          <span>Luciana e Dudu <em>FSSIAX</em></span>
+          <span>Letícia <em>GNWJQK</em></span>
+          <span>Valéria, Cássio e Rodrigo <em>LPLROX</em></span>
+          <span>Vitor <em>ICDGTY</em></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="fday" id="v-cun">
+      <header><h4>domingo, 10 de janeiro</h4><span>check-out no Hotel Dama, check-in no Alila Mayakoba</span></header>
+      <div class="fl">
+        <div class="top"><b>Viva VB 1022</b><span>Cidade do México (MEX) para Cancún (CUN)</span></div>
+        <p class="route">MEX, terminal 1, para CUN, terminal 2</p>
+        <p class="time">10h30 → 13h35</p>
+        <p class="pax">Os sete juntos. O transfer sai cedo do hotel, e o horário vem no roteiro final.</p>
+        <div class="codes">
+          <span>Letícia, Luciana e Dudu <em>ZDW3QP</em></span>
+          <span>Valéria, Cássio e Rodrigo <em>RJIBMK</em></span>
+          <span>Vitor <em>PYD6SI</em></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="fday" id="v-volta">
+      <header><h4>sábado, 16 de janeiro</h4><span>check-out no Alila, transfer único para o aeroporto de Cancún</span></header>
+      <div class="fl">
+        <div class="top"><b>Aeroméxico AM 426</b><span>Cancún (CUN) para Miami (MIA)</span></div>
+        <p class="route">sábado, 16 de janeiro</p>
+        <p class="time">13h05 → 14h49</p>
+        <p class="pax">Valéria, Cássio e Rodrigo.</p>
+        <div class="codes"><span>Valéria, Cássio e Rodrigo <em>AQYN6V</em></span></div>
+      </div>
+      <div class="fl">
+        <div class="top"><b>Viva VB 1023</b><span>Cancún (CUN) para Cidade do México (MEX)</span></div>
+        <p class="route">CUN, terminal 2, para MEX, terminal 1</p>
+        <p class="time">14h45 → 16h10</p>
+        <p class="pax">Letícia, Luciana e Dudu.</p>
+        <div class="codes"><span>Letícia, Luciana e Dudu <em>ZDW3QP</em></span></div>
+      </div>
+      <div class="fl">
+        <div class="top"><b>Aeroméxico AM 14</b><span>Cidade do México (MEX) para São Paulo (GRU)</span></div>
+        <p class="route">MEX, terminal 2, para GRU, terminal 3</p>
+        <p class="time">20h55 → 09h55 de domingo, 17 de janeiro</p>
+        <p class="pax">Luciana e Dudu em executiva, Letícia em econômica.</p>
+        <div class="codes"><span>Luciana e Dudu <em>FSSIAX</em></span><span>Letícia <em>GNWJQK</em></span></div>
+      </div>
+      <div class="fl pend">
+        <div class="top"><b>Vitor</b><span>volta em ajuste</span></div>
+        <p class="pax">Estamos cotando para o Vitor voltar junto com a família, por Miami.</p>
+      </div>
+    </div>
+
+    <div class="fday" id="v-mia">
+      <header><h4>quarta, 20 e quinta, 21 de janeiro</h4><span>família da Valéria, de Miami para casa</span></header>
+      <div class="fl">
+        <div class="top"><b>LATAM 8191</b><span>Miami (MIA) para São Paulo (GRU)</span></div>
+        <p class="route">quarta, 20 de janeiro</p>
+        <p class="time">19h10 → 05h40 de quinta, 21 de janeiro</p>
+        <p class="pax">Valéria, Cássio e Rodrigo.</p>
+        <div class="codes"><span>Valéria, Cássio e Rodrigo <em>QEFTWI</em></span></div>
+      </div>
+      <div class="fl">
+        <div class="top"><b>LATAM 4650</b><span>São Paulo (GRU) para Belo Horizonte (CNF)</span></div>
+        <p class="route">quinta, 21 de janeiro</p>
+        <p class="time">08h45 → 10h00</p>
+        <p class="pax">Valéria, Cássio e Rodrigo.</p>
+        <div class="codes"><span>Valéria, Cássio e Rodrigo <em>KRBCOI</em></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="todo" id="definir">
+  <div class="wrap">
+    <h2 class="title">falta definir</h2>
+    <ul>
+      <li><b>hotel em são paulo, 4 de janeiro</b><span>Para a família da Valéria, que chega de BH às 19h45 e voa às 12h do dia 5.</span></li>
+      <li><b>hotel em miami, de 16 a 20 de janeiro</b><span>Quatro noites para a Valéria, o Cássio e o Rodrigo. O Vitor entra se a volta dele for por Miami.</span></li>
+      <li><b>volta do vitor</b><span>Estamos cotando o trecho de Cancún a Miami e de Miami a Belo Horizonte, nos mesmos voos da família.</span></li>
+      <li><b>carteirinhas de mergulho</b><span>Letícia e Dudu mandam a certificação e a data do último mergulho para a parceira local.</span></li>
+      <li><b>horários dos passeios e dos transfers</b><span>Saem no roteiro final, depois que os serviços forem confirmados e pagos.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="money" id="valores">
+  <div class="wrap">
+    <h2 class="title">quanto fica para cada família</h2>
+    <p class="lead">A conta considera quem faz cada passeio. Os valores estão em dólar, são da nossa parceira local e entram só os passeios e os transfers, sem hotel nem voo.</p>
+
+    <div class="items">
+      <div style="--c:var(--coral)"><b>tours e transfers</b><small>7 pessoas: centro histórico, parque, cenotes e todos os transfers</small><span class="big">US$ 750</span><small>por pessoa, US$ 5.250 no total</small></div>
+      <div style="--c:var(--salva)"><b>barco e snorkel</b><small>5 pessoas, em Cozumel</small><span class="big">US$ 223</span><small>por pessoa, US$ 1.115 no total</small></div>
+      <div style="--c:var(--magenta)"><b>mergulho</b><small>2 pessoas, Letícia e Dudu</small><span class="big">US$ 250</span><small>por pessoa, US$ 500 no total</small></div>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">quem</th><th scope="col">tours e transfers</th><th scope="col">barco</th><th scope="col">mergulho</th><th scope="col">total, em US$</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Valéria</th><td>750</td><td>223</td><td class="n">·</td><td><b>973</b></td></tr>
+          <tr><th scope="row">Cássio</th><td>750</td><td class="n">·</td><td class="n">·</td><td><b>750</b></td></tr>
+          <tr><th scope="row">Rodrigo</th><td>750</td><td class="n">·</td><td class="n">·</td><td><b>750</b></td></tr>
+          <tr><th scope="row">Vitor</th><td>750</td><td>223</td><td class="n">·</td><td><b>973</b></td></tr>
+          <tr class="fam"><th scope="row">família da valéria</th><td>3.000</td><td>446</td><td>0</td><td>3.446</td></tr>
+          <tr><th scope="row">Letícia</th><td>750</td><td>223</td><td>250</td><td><b>1.223</b></td></tr>
+          <tr><th scope="row">Luciana</th><td>750</td><td>223</td><td class="n">·</td><td><b>973</b></td></tr>
+          <tr><th scope="row">Dudu</th><td>750</td><td>223</td><td>250</td><td><b>1.223</b></td></tr>
+          <tr class="fam"><th scope="row">família da letícia</th><td>2.250</td><td>669</td><td>500</td><td>3.419</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">total do grupo</th><td>5.250</td><td>1.115</td><td>500</td><td>6.865</td></tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="famtotals">
+      <div><b>família da valéria</b><span class="v">US$ 3.446</span><small>Valéria, Cássio, Rodrigo e Vitor</small></div>
+      <div><b>família da letícia</b><span class="v">US$ 3.419</span><small>Letícia, Luciana e Dudu</small></div>
+    </div>
+
+    <div class="note">
+      <p>Os valores ainda podem mudar. O passeio de meio período no centro histórico e a troca para guias em inglês estão em ajuste e podem baixar o valor por pessoa, e o barco com mergulho está sendo reavaliado pela parceira.</p>
+      <p>A parceira local pede o pagamento integral para travar as tarifas, porque é alta temporada, e as tarifas valem por uma semana. Assim que o total final chegar, a gente atualiza esta tabela antes de qualquer pagamento.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="carimbo" src="img/carimbo.png" alt="">
+    <img class="logo" src="img/logo-creme.png" alt="aflora">
+    <small>Fotos: Unsplash e imagens do Parque Quetzalcóatl. Esta página é só para vocês.</small>
+  </div>
+</footer>
+
+</body>
+</html>
