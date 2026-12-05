@@ -91,6 +91,16 @@ section.s h2{font-size:clamp(2rem,6vw,3rem);margin:8px 0 8px}
 .faq details p{margin-top:10px;font-size:.95rem}
 .ig{display:inline-block;margin:-8px 0 20px;font-size:.85rem;font-weight:500;color:var(--cacau);border-bottom:1.5px solid var(--coral);text-decoration:none;padding-bottom:1px}
 .ig:hover{background:rgba(253,150,58,.15)}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid rgba(100,53,23,.18)}
+.tabs .wrap{display:flex;gap:6px}
+.tabr{position:absolute;opacity:0;pointer-events:none}
+.tabs label{font-weight:500;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cacau);border-bottom:3px solid transparent;padding:16px 14px 13px;cursor:pointer;display:flex;gap:8px;align-items:center}
+#t-sel:checked~.tabs label[for=t-sel],#t-new:checked~.tabs label[for=t-new]{border-bottom-color:var(--coral)}
+.badge{background:var(--limao);border-radius:999px;padding:2px 9px;font-size:.62rem;letter-spacing:.1em}
+.tabpane{display:none}
+#t-sel:checked~#pane-sel,#t-new:checked~#pane-new{display:block}
 footer{background:var(--creme);padding:36px 0;text-align:center}
 footer img.stamp{height:70px;margin:0 auto 10px}
 footer p{font-size:.8rem;font-weight:300}
@@ -107,6 +117,11 @@ footer p{font-size:.8rem;font-weight:300}
   </div>
   <img class="stamp" src="img/stamp.png" alt="">
 </header>
+
+<input class="tabr" type="radio" name="tab" id="t-sel" checked><input class="tabr" type="radio" name="tab" id="t-new">
+<nav class="tabs" aria-label="Sections"><div class="wrap"><label for="t-sel">our selection</label><label for="t-new">new options <span class="badge">new</span></label></div></nav>
+
+<div class="tabpane" id="pane-sel">
 
 <section class="s"><div class="wrap">
   <span class="eyebrow">At a glance</span>
@@ -242,12 +257,73 @@ footer p{font-size:.8rem;font-weight:300}
   <span class="eyebrow">Our recommendation</span>
   <h2>if it were us, we'd choose in this order.</h2>
   <div class="rank">
-    <div class="card"><div class="num">1</div><h3>monkey casa, leão dourado</h3><p>The most polished and stylish, with a private balcony, a king bed, spotless reviews and the quietest suite, as the hotel itself recommends. The trade-off: no pool service or bar, and about 650 m from the Quadrado. We would start here.</p></div><h3>mata n'ativa</h3><p>The best match for your list: close to the Quadrado, pool bar and restaurant, a 39 m² suite with a private hot tub, and a lower price than Monkey Casa. Likely quiet, but we can't guarantee 100% silence, especially on New Year's Eve.</p></div><h3>monkey casa, leão dourado</h3><p>The only place where the hotel itself recommends a suite to guarantee quiet, with a private balcony, a king bed, and a garden, pool and shared living rooms where you are free to do things your way. It costs more than the others, and we think that is worth it for what you told us matters most.</p></div>
-    <div class="card"><div class="num">2</div><h3>mata n'ativa</h3><p>Closer to the Quadrado, with a pool bar and restaurant, a 39 m² suite with a private hot tub, and a lower price. More rustic in style, and likely quiet, though we can't guarantee 100% silence, especially on New Year's Eve.</p></div><h3>monkey casa, leão dourado</h3><p>The most polished and the quietest, with a private balcony and a king bed. The idea is independence: no pool service or bar, and it is about 650 m from the Quadrado. A great choice if peace matters more than nightlife and a bar by the pool.</p></div><h3>mata n'ativa</h3><p>King bed, private hot tub and a forest setting at about R$ 3,000 less. Likely quiet, but we can't guarantee 100% silence, especially on New Year's Eve.</p></div>
+    <div class="card"><div class="num">1</div><h3>monkey casa, leão dourado</h3><p>The most polished and stylish, with a private balcony, a king bed, spotless reviews and the quietest suite, as the hotel itself recommends. The trade-off: no pool service or bar, and about 650 m from the Quadrado. We would start here.</p></div>
+    <div class="card"><div class="num">2</div><h3>mata n'ativa</h3><p>The best match for your list: close to the Quadrado, pool bar and restaurant, a 39 m² suite with a private hot tub, and a lower price than Monkey Casa. More rustic in style. Likely quiet, but we can't guarantee 100% silence, especially on New Year's Eve.</p></div>
     <div class="card"><div class="num">3</div><h3>casa sukha</h3><p>The best price for a king suite of a good size, with a restaurant on site. A smart choice if you want to keep the budget lower. Likely quiet too, with no 100% guarantee.</p></div>
   </div>
   <p class="closing">Rates and availability are for 26 December to 2 January and can change quickly in high season. Tell us which one you like and we will check availability right away. If your dates shift by a day, we can check that too.</p>
 </div></section>
+
+</div>
+
+<div class="tabpane" id="pane-new">
+<section class="s"><div class="wrap">
+  <span class="eyebrow">New options</span>
+  <h2>two more we like.</h2>
+  <p class="sub">You asked us to look for more places in the same spirit. After checking every stay with rooms left for your dates, these are the two we would add. Same dates, 7 nights, 2 adults, breakfast included.</p>
+  <div class="glance">
+    <div class="row head"><span>Stay</span><span>Room</span><span>Bed</span><span>Total, 7 nights</span><span>Cancellation</span></div>
+    <a class="row" href="#dagraca"><span class="n">da graça hotel<em>Master suite</em></span><span class="d">Suite with soaking tub, balcony and pool view, 38 m² (409 sq ft)</span><span class="d">King</span><span class="pr">R$ 47,800<small>US$ 8,143</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#dagraca"><span class="n">da graça hotel<em>Superior deluxe</em></span><span class="d">Room with balcony, garden and pool view, 23 m² (248 sq ft)</span><span class="d">King</span><span class="pr">R$ 39,900<small>US$ 6,797</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#aysu"><span class="n">aysú trancoso<em>Deluxe hot tub suite</em></span><span class="d">Suite with private hot tub and terrace, 150 m² (1,615 sq ft)</span><span class="d">King</span><span class="pr">R$ 43,500<small>US$ 7,411</small></span><span class="c">Non-refundable</span></a>
+    <a class="row" href="#aysu"><span class="n">aysú trancoso<em>Deluxe suite</em></span><span class="d">Suite with ground floor balcony, 55 m² (592 sq ft)</span><span class="d">King + single bed</span><span class="pr">R$ 35,500<small>US$ 6,048</small></span><span class="c">Non-refundable</span></a>
+  </div>
+  <p class="note" style="font-size:.95rem;font-weight:400;margin-top:22px"><b style="font-weight:500">All stays:</b> Brazilian law allows you to cancel free of charge within 7 days of booking. After that, your chosen cancellation policy will apply.</p>
+  <p class="note">US$ amounts are for reference only, converted at R$ 5.87 per US$ 1. Payment in Brazilian reais (R$). Availability is very limited: Da Graça has one of each of these rooms left, and Aysú has one of the 150 m² suites.</p>
+</div></section>
+
+<section class="prop" id="dagraca"><div class="wrap"><div class="grid">
+  <div class="photos"><img src="img/graca_pool.jpg" alt="Da Graça Hotel pool and garden" loading="lazy"><img src="img/graca_room.jpg" alt="Da Graça Hotel suite with canopy bed" loading="lazy"></div>
+  <div>
+    <span class="eyebrow">The best reviewed on this list</span>
+    <h2>da graça hotel</h2>
+    <p class="tag">A boutique hotel with a long pool, a lush garden and a restaurant on site, about a 12 minute walk from the Quadrado.</p>
+    <a class="ig" href="https://www.instagram.com/dagracahotel/" target="_blank" rel="noopener">See it on Instagram, @dagracahotel</a>
+    <div class="suites">
+      <div class="price"><div><h3>master suite</h3><span class="big">R$ 47,800</span><small>US$ 8,143 · King bed · 38 m² · soaking tub</small><p>Balcony and pool view. This is the one we would pick if a big room matters most.</p></div></div>
+      <div class="price"><div><h3>superior deluxe</h3><span class="big">R$ 39,900</span><small>US$ 6,797 · King bed · 23 m²</small><p>Same hotel and service, at a lower price, but a much smaller room.</p></div></div>
+    </div>
+    <ul class="facts">
+      <li><b>Location</b><span>650 m to the Quadrado, 1.5 km to the beach (3 minutes by car)</span></li>
+      <li><b>Included</b><span>Breakfast, pool, restaurant, room service, gym, parking</span></li>
+      <li><b>Guest rating</b><span>9.7 of 10 (162 reviews). Staff 10, cleanliness 9.8, comfort 9.8</span></li>
+      <li><b>Cancellation</b><span>Non-refundable</span></li>
+    </ul>
+    <div class="take"><span class="eyebrow">Our take</span>Guests rate it 9.7 out of 10, with a perfect 10 for staff, and they keep mentioning the breakfast and the welcome. It is as close to the Quadrado as Monkey Casa, so it works for the nightlife. The trade-offs: we could not confirm a bar at the pool, only the restaurant and room service, and the Wi-Fi is the one weak spot in the reviews. Quiet is likely, but we can't guarantee it 100%.</div>
+  </div>
+</div></div></section>
+
+<section class="prop" id="aysu"><div class="wrap"><div class="grid">
+  <div class="photos"><img src="img/aysu_pool.jpg" alt="Aysú Trancoso pool" loading="lazy"><img src="img/aysu_room.jpg" alt="Aysú Trancoso suite with hot tub" loading="lazy"></div>
+  <div>
+    <span class="eyebrow">The biggest room on the list</span>
+    <h2>aysú trancoso</h2>
+    <p class="tag">A recently built boutique hotel next to the forest, with an infinity pool, a pool bar, a spa and a restaurant.</p>
+    <a class="ig" href="https://www.instagram.com/aysutrancoso/" target="_blank" rel="noopener">See it on Instagram, @aysutrancoso</a>
+    <div class="suites">
+      <div class="price"><div><h3>deluxe hot tub suite</h3><span class="big">R$ 43,500</span><small>US$ 7,411 · King bed · 150 m² · private hot tub and terrace</small><p>By far the roomiest suite we found. Only one left.</p></div></div>
+      <div class="price"><div><h3>deluxe suite</h3><span class="big">R$ 35,500</span><small>US$ 6,048 · King + single bed · 55 m²</small><p>Ground floor balcony, still a generous room, at a lower price.</p></div></div>
+    </div>
+    <ul class="facts">
+      <li><b>Location</b><span>About 2.7 km to the Quadrado (a short drive), 1.8 km to Rio Verde beach</span></li>
+      <li><b>Included</b><span>Breakfast buffet, infinity pool with bar, spa, restaurant, parking</span></li>
+      <li><b>Guest rating</b><span>9.4 of 10 (63 reviews). Cleanliness 9.8, comfort 9.6, staff 9.6</span></li>
+      <li><b>Cancellation</b><span>Non-refundable</span></li>
+    </ul>
+    <div class="take"><span class="eyebrow">Our take</span>The best match for a very large, comfortable room, and it has a bar at the pool. Guests describe it as new, spotless and peaceful. The trade-off is the location: it is not a walk to the Quadrado, so for dinner and the nightlife you would take a short drive or a taxi each time. It is also a young property, so there are fewer reviews than at the others. Quiet is likely, but we can't guarantee it 100%.</div>
+  </div>
+</div></div></section>
+</div>
 
 <section class="s" style="border-top:1px solid rgba(100,53,23,.18)"><div class="wrap">
   <span class="eyebrow">Good to know</span>
@@ -259,10 +335,14 @@ footer p{font-size:.8rem;font-weight:300}
     <details><summary>Why are the prices different on other booking sites?</summary><p>Public sites often show no availability for these exact dates, or a more flexible cancellation policy at a higher price. Our rates are for specific rooms and dates, and the number of rooms is very limited in high season.</p></details>
     <details><summary>How do we pay, and in which currency?</summary><p>Payment is made in Brazilian reais (R$). The US$ amounts are only a reference, converted at R$ 5.87 per US$ 1, so the final figure depends on the exchange rate that day. We will walk you through the payment options.</p></details>
     <details><summary>Can we shift our dates?</summary><p>Yes. We can check arriving a day earlier or later, or a shorter stay. Prices and availability may change, so we would check each option before you decide.</p></details>
-    <details><summary>Can we walk to town and the beach?</summary><p>At Monkey Casa, it is about 650 m (0.4 mi) to the Quadrado and 850 m (0.5 mi) to Praia dos Coqueiros. At Mata N'ativa, it is about 400 m (0.25 mi) to the Quadrado and 550 m (0.3 mi) to the beach. For the others, we can confirm distances before you decide.</p></details>
+    <details><summary>Can we walk to town and the beach?</summary><p>At Monkey Casa, it is about 650 m (0.4 mi) to the Quadrado and 850 m (0.5 mi) to Praia dos Coqueiros. At Mata N'ativa, it is about 400 m (0.25 mi) to the Quadrado and 550 m (0.3 mi) to the beach. At Da Graça, it is about 650 m (0.4 mi) to the Quadrado and 1.5 km (0.9 mi) to the beach. Aysú is about 2.7 km (1.7 mi) from the Quadrado, a short drive. For the others, we can confirm distances before you decide.</p></details>
     <details><summary>How do we get there?</summary><p>Fly into Porto Seguro (BPS). Trancoso is about 1 hour by car from the airport, and we can help you arrange the transfer.</p></details>
   </div>
 </div></section>
 
 <footer><img class="stamp" src="img/stamp.png" alt=""><p>aflora travel · trancoso, 26 dec to 2 jan</p></footer>
+<script>
+(function(){function route(){var id=location.hash.slice(1);if(!id)return;if(id==='new'){document.getElementById('t-new').checked=true;return}var el=document.getElementById(id);if(!el)return;var pane=el.closest('.tabpane');if(pane){document.getElementById('t-'+pane.id.replace('pane-','')).checked=true;el.scrollIntoView()}}
+window.addEventListener('hashchange',route);route();})();
+</script>
 </body></html>
