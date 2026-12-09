@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>miami, 16 a 20 de janeiro</title>
+<meta name="description" content="Um programinha de cinco dias em Miami, de 16 a 20 de janeiro de 2027.">
+<style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+
+:root{
+  --cacau:#643517; --creme:#EFE6DA; --creme-50:#FBF8F2; --limao:#CBCC00; --coral:#FD963A; --salva:#B7E0DE; --magenta:#FF2E86; --sol:#FAFA68;
+  --bg:var(--creme-50); --bg-alt:var(--creme); --fg:var(--cacau); --muted:#8A5A3A; --line:rgba(100,53,23,.18); --card:#FFFFFF; --accent-text:#8A4A12;
+  --ff-display:"Boston Angel","Cormorant Garamond",Georgia,serif;
+  --ff-body:"Futura Std","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --r-md:12px; --r-lg:20px;
+  --shadow:0 18px 40px rgba(100,53,23,.12),0 6px 12px rgba(100,53,23,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#3B1F0D;--bg-alt:#4A2710;--fg:#EFE6DA;--muted:#D6BFA6;--line:rgba(239,230,218,.2);--card:#4A2710;--accent-text:#FAFA68;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--ff-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.eyebrow{font:500 12px/1.2 var(--ff-body);letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--ff-display);font-weight:400;text-transform:lowercase;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+
+/* capa */
+.hero{position:relative;min-height:90svh;display:flex;flex-direction:column;justify-content:space-between;color:var(--creme);
+  background:#643517 url("https://images.unsplash.com/photo-1759352642358-d4b1d10ed3dc?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,39,16,.55) 0%,rgba(74,39,16,.15) 30%,rgba(74,39,16,.6) 58%,rgba(74,39,16,.92) 100%)}
+.hero>*{position:relative}
+.hero .wrap{width:100%}
+.hero .logo{width:clamp(110px,18vw,160px);margin-top:clamp(24px,5vw,44px)}
+.hero .bottom{padding-bottom:clamp(40px,8vw,88px)}
+.hero h1{font-size:clamp(46px,10vw,112px);margin:16px 0 14px;color:var(--creme)}
+.hero .sub{font:300 clamp(18px,2.6vw,24px)/1.4 var(--ff-body);max-width:38ch;color:var(--creme)}
+.hero .eyebrow{color:var(--sol);text-shadow:0 1px 8px rgba(43,23,9,.6)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.fact{border:1px solid rgba(239,230,218,.5);border-radius:999px;padding:6px 14px;font:500 12px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;color:var(--creme);backdrop-filter:blur(4px)}
+
+section{padding-block:clamp(52px,8vw,96px)}
+h2.title{font-size:clamp(32px,5.4vw,56px);margin-bottom:18px}
+.intro{max-width:760px}
+.intro p{font-size:clamp(18px,2.2vw,21px);font-weight:300;margin:0 0 1em}
+
+/* menu */
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.jump .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.jump a{flex:none;text-decoration:none;font:500 14px var(--ff-body);color:var(--muted);padding:14px 10px}
+nav.jump a:hover{color:var(--fg)}
+
+.pill{display:inline-block;border-radius:999px;padding:5px 12px;font:500 12px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;background:var(--c,var(--salva));color:#643517;vertical-align:middle}
+.pill.res{--c:var(--sol)}
+
+/* visão geral */
+.overview{background:var(--bg-alt)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.steps a{display:block;height:100%;text-decoration:none;background:var(--card);border-radius:var(--r-md);overflow:hidden;box-shadow:0 1px 2px rgba(100,53,23,.06);border-top:5px solid var(--c);transition:transform .15s}
+.steps a:hover{transform:translateY(-2px)}
+.steps img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.steps .in{padding:14px 16px 16px}
+.steps .n{font:500 12px var(--ff-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text);margin-bottom:6px}
+.steps b{display:block;font:400 23px/1.1 var(--ff-display);text-transform:lowercase;margin-bottom:6px}
+.steps span{display:block;font-size:14px;color:var(--muted);font-weight:300}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(5,1fr)}}
+
+/* dias */
+.stop{border-top:1px solid var(--line);scroll-margin-top:50px}
+.stop:nth-of-type(odd){background:var(--bg)}
+.stop:nth-of-type(even){background:var(--bg-alt)}
+.stop .grid{display:grid;gap:clamp(24px,5vw,56px);align-items:start}
+@media(min-width:860px){.stop .grid{grid-template-columns:1fr 1.05fr}.stop.flip .grid{grid-template-columns:1.05fr 1fr}.stop.flip .photos{order:2}}
+.photos{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media(min-width:860px){.photos{position:sticky;top:70px}}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-lg);background:var(--creme);box-shadow:var(--shadow)}
+.photos .big{grid-column:1 / -1;aspect-ratio:4/3}
+.photos .sm{aspect-ratio:1/1}
+.photos.two .sm{grid-column:1 / -1;aspect-ratio:16/9}
+.when{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px;color:var(--accent-text)}
+.stop h2{font-size:clamp(36px,6vw,62px);margin-bottom:22px}
+.slot{padding:16px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.slot:first-of-type{border-top:0;padding-top:0}
+.slot .t{font:500 11px var(--ff-body);letter-spacing:.18em;text-transform:uppercase;color:var(--accent-text)}
+.slot h3{font-size:clamp(24px,3.4vw,32px);line-height:1.1;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.slot p{margin:0;font-weight:300}
+.slot .alt{font-size:15.5px;color:var(--muted);margin-top:4px}
+.slot .alt b{font-weight:500}
+.ig{font:500 11px var(--ff-body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.ig:hover{color:var(--fg)}
+
+/* se sobrar vontade */
+.more{background:var(--bg)}
+.cols{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:10px}
+.col{background:var(--card);border-radius:var(--r-lg);padding:22px 24px;box-shadow:var(--shadow);border-top:5px solid var(--c,var(--coral))}
+.col h3{font-size:28px;margin-bottom:10px}
+.col p{margin:0 0 .7em;font-weight:300;font-size:16px}
+
+/* fechamento */
+footer{background:var(--cacau);color:var(--creme);padding:56px 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center}
+footer .carimbo{width:86px;margin:0 auto 22px;background:var(--creme);border-radius:var(--r-lg);padding:12px}
+footer img.logo{width:110px;margin:0 auto 14px}
+footer p{margin:0 auto 14px;max-width:40ch;font-weight:300}
+footer small{display:block;font-size:12px;opacity:.75}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.steps a{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap"><img class="logo" src="img/logo-creme.png" alt="aflora"></div>
+  <div class="wrap bottom">
+    <div class="eyebrow">miami · 16 a 20 de janeiro de 2027</div>
+    <h1>miami, cinco dias</h1>
+    <p class="sub">cinco dias com base no hyatt centric south beach, jantares reservados com calma e o estiatorio milos logo no domingo.</p>
+    <div class="facts"><span class="fact">sáb 16 a qua 20</span><span class="fact">4 noites</span><span class="fact">3 viajantes</span><span class="fact">curadoria aflora</span></div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="seções">
+  <div class="wrap">
+    <a href="#d16">sáb 16</a>
+    <a href="#d17">dom 17</a>
+    <a href="#d18">seg 18</a>
+    <a href="#d19">ter 19</a>
+    <a href="#d20">qua 20</a>
+    <a href="#mais">se sobrar vontade</a>
+  </div>
+</nav>
+
+<section>
+  <div class="wrap intro">
+    <h2 class="title">como ler</h2>
+    <p>cada dia agrupa os lugares por bairro, para vocês gastarem o tempo comendo e não no carro. onde aparece <span class="pill res">reservar</span> vale garantir a mesa antes de viajar. o link instagram ao lado de cada lugar abre o perfil dele.</p>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="wrap">
+    <h2 class="title">dia a dia</h2>
+    <ol class="steps">
+      <li><a href="#d16" style="--c:var(--salva)"><img loading="lazy" src="https://images.unsplash.com/photo-1759352641860-9d976f38cbeb?w=600&q=75&auto=format&fit=crop" alt="torre de salva-vidas laranja numa praia de Miami"><div class="in"><div class="n">16 · sáb</div><b>chegada leve</b><span>lincoln road e o mila no rooftop.</span></div></a></li>
+      <li><a href="#d17" style="--c:var(--coral)"><img loading="lazy" src="https://images.unsplash.com/photo-1692403435670-c1894e770ecd?w=600&q=75&auto=format&fit=crop" alt="prédios art déco entre palmeiras na Ocean Drive"><div class="in"><div class="n">17 · dom</div><b>south beach e o milos</b><span>praia, ocean drive e o jantar âncora.</span></div></a></li>
+      <li><a href="#d18" style="--c:var(--limao)"><img loading="lazy" src="https://images.unsplash.com/photo-1653946402577-f2477b1002b7?w=600&q=75&auto=format&fit=crop" alt="prédio colorido no Design District de Miami"><div class="in"><div class="n">18 · seg</div><b>design district</b><span>café, boutiques e massa na varanda.</span></div></a></li>
+      <li><a href="#d19" style="--c:var(--sol)"><img loading="lazy" src="https://images.unsplash.com/photo-1762750828990-9b13ce7c9d69?w=600&q=75&auto=format&fit=crop" alt="prédio coberto de murais coloridos em Wynwood"><div class="in"><div class="n">19 · ter</div><b>wynwood e brickell</b><span>murais, hand rolls e drinks no alto.</span></div></a></li>
+      <li><a href="#d20" style="--c:var(--magenta)"><img loading="lazy" src="https://images.unsplash.com/photo-1589083130544-0d6a2926e519?w=600&q=75&auto=format&fit=crop" alt="vista aérea da costa de Miami Beach"><div class="in"><div class="n">20 · qua</div><b>saída</b><span>último café antes do voo.</span></div></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- sábado -->
+<section class="stop" id="d16" style="--c:var(--salva)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1759352641860-9d976f38cbeb?w=1400&q=80&auto=format&fit=crop" alt="torre de salva-vidas laranja numa praia de areia clara">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1759352642220-319313d32da9?w=800&q=80&auto=format&fit=crop" alt="prédio art déco rosa e lilás com palmeira">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1603888613934-ee2f7d143dd0?w=800&q=80&auto=format&fit=crop" alt="torre de salva-vidas lilás em Miami Beach">
+    </div>
+    <div>
+      <div class="when"><span class="pill">sábado, 16 de janeiro</span><span class="eyebrow">chegada leve, lincoln road</span></div>
+      <h2>chegada leve</h2>
+      <div class="slot"><div class="t">tarde</div><h3>check-in e lincoln road</h3><p>passeio a pé a partir do hotel, para reconhecer o bairro sem pressa. a Brandy Melville da Lincoln Road fica no caminho, se der vontade.</p></div>
+      <div class="slot"><div class="t">jantar</div><h3>MILA <span class="pill res">reservar</span><a class="ig" href="https://www.instagram.com/milagroup_miami/" target="_blank" rel="noopener">instagram</a></h3><p>rooftop mediterrâneo na Meridian Ave, a poucos minutos do hotel. primeira noite com vista e sem deslocamento.</p><p class="alt"><b>sugestão:</b> mesa por volta das 20h.</p></div>
+      <div class="slot"><div class="t">sobremesa</div><h3>MYKA Greek Frozen Yogurt</h3><p>iogurte grego gelado na Lincoln Road, um jeito leve de fechar o dia.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- domingo -->
+<section class="stop flip" id="d17" style="--c:var(--coral)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1692403435670-c1894e770ecd?w=1400&q=80&auto=format&fit=crop" alt="prédios art déco cercados de palmeiras na Ocean Drive">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1784253622017-dfa7b8857eac?w=800&q=80&auto=format&fit=crop" alt="rua ensolarada com prédios art déco, palmeiras e cafés">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1759352642434-4903ab9d46d1?w=800&q=80&auto=format&fit=crop" alt="carro clássico turquesa estacionado diante de prédios pastel">
+    </div>
+    <div>
+      <div class="when"><span class="pill">domingo, 17 de janeiro</span><span class="eyebrow">south beach e o milos</span></div>
+      <h2>south beach e o milos</h2>
+      <div class="slot"><div class="t">manhã</div><h3>praia e piscina</h3><p>manhã livre para descansar do voo, ao lado do hotel.</p></div>
+      <div class="slot"><div class="t">almoço</div><h3>Cotoletta South of Fifth <a class="ig" href="https://www.instagram.com/cotoletta.miami/" target="_blank" rel="noopener">instagram</a></h3><p>cardápio curto e focado na cotoletta alla milanese, num italiano acolhedor na ponta sul da ilha.</p></div>
+      <div class="slot"><div class="t">tarde</div><h3>ocean drive a pé</h3><p>caminhada pelos prédios art déco, com parada para um café quando der vontade.</p></div>
+      <div class="slot"><div class="t">jantar</div><h3>Estiatorio Milos <span class="pill res">reservar</span><a class="ig" href="https://www.instagram.com/estiatoriomilos/" target="_blank" rel="noopener">instagram</a></h3><p>o grego que você já ama, aqui em South Beach, a poucos passos do almoço. é o jantar âncora da viagem, então vale reservar assim que as datas fecharem.</p><p class="alt"><b>alternativas:</b> Forte dei Marmi, massas feitas à mão e carta de vinhos toda italiana, ou Call Me Gaby <a class="ig" href="https://www.instagram.com/callmegabymb/" target="_blank" rel="noopener">instagram</a>, italiano com jardim cheio de almofadas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- segunda -->
+<section class="stop" id="d18" style="--c:var(--limao)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1653946402577-f2477b1002b7?w=1400&q=80&auto=format&fit=crop" alt="prédio de padaria com fachada multicolorida no Design District">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1653869918955-259b550d666c?w=800&q=80&auto=format&fit=crop" alt="prédios amarelos lado a lado numa rua do Design District">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1615663592771-79a204c3ca5b?w=800&q=80&auto=format&fit=crop" alt="detalhe de uma instalação branca redonda com flores vermelhas">
+    </div>
+    <div>
+      <div class="when"><span class="pill">segunda, 18 de janeiro</span><span class="eyebrow">design district</span></div>
+      <h2>design district</h2>
+      <div class="slot"><div class="t">manhã</div><h3>BIGFACE <a class="ig" href="https://www.instagram.com/bigfacebrand/" target="_blank" rel="noopener">instagram</a></h3><p>café de especialidade no coração do Design District, para começar o dia no bairro.</p></div>
+      <div class="slot"><div class="t">tarde</div><h3>Kirna Zabête</h3><p>boutique ampla com curadoria de moda e atendimento próximo. o bairro todo rende uma volta devagar.</p></div>
+      <div class="slot"><div class="t">almoço</div><h3>Nami Nori</h3><p>hand rolls num salão aconchegante, leve antes do jantar maior.</p></div>
+      <div class="slot"><div class="t">jantar</div><h3>Boia De <span class="pill res">reservar</span><a class="ig" href="https://www.instagram.com/boiaderestaurant/" target="_blank" rel="noopener">instagram</a></h3><p>massas, polenta e tiramisù num italiano descontraído com mesas na varanda, na Upper East Side.</p><p class="alt"><b>alternativas:</b> Mandolin Aegean Bistro <a class="ig" href="https://www.instagram.com/mandolinrestaurants/" target="_blank" rel="noopener">instagram</a>, casa dos anos 1930 com pátio e cozinha grega e turca refinada, ou Yasu Omakase, um omakase íntimo no mesmo quarteirão do almoço.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- terça -->
+<section class="stop flip" id="d19" style="--c:var(--sol)">
+  <div class="wrap grid">
+    <div class="photos">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1762750828990-9b13ce7c9d69?w=1400&q=80&auto=format&fit=crop" alt="prédio inteiro coberto de grafites e murais coloridos em Wynwood">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1762595830821-087503de6103?w=800&q=80&auto=format&fit=crop" alt="mural gigante com três rostos numa esquina de Wynwood">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1602792384159-e0f1e8ed0062?w=800&q=80&auto=format&fit=crop" alt="skyline de Brickell ao anoitecer visto da água">
+    </div>
+    <div>
+      <div class="when"><span class="pill">terça, 19 de janeiro</span><span class="eyebrow">wynwood e brickell</span></div>
+      <h2>wynwood e brickell</h2>
+      <div class="slot"><div class="t">almoço</div><h3>Skinny Louie <a class="ig" href="https://www.instagram.com/skinnylouie.burgers/" target="_blank" rel="noopener">instagram</a></h3><p>smash burger e milkshake num diner dos anos 1950 renovado, perto dos murais.</p></div>
+      <div class="slot"><div class="t">tarde</div><h3>murais de wynwood</h3><p>passeio a pé pelas ruas pintadas do bairro, com parada para um café.</p></div>
+      <div class="slot"><div class="t">jantar</div><h3>PARI PARI Handroll Bar <span class="pill res">reservar</span><a class="ig" href="https://www.instagram.com/paripari_miami/" target="_blank" rel="noopener">instagram</a></h3><p>bar de hand rolls pequeno e animado, de nota máxima nas nossas referências. como tem poucos lugares, a reserva é o que garante a mesa.</p><p class="alt"><b>alternativa:</b> Casa Tua Cucina Wynwood, italiano elegante e descontraído, ou Tâm Tâm <a class="ig" href="https://www.instagram.com/tam.tam.mia/" target="_blank" rel="noopener">instagram</a>, vietnamita com petiscos e coquetéis.</p></div>
+      <div class="slot"><div class="t">drinks</div><h3>Séptimo <span class="pill res">reservar</span><a class="ig" href="https://www.instagram.com/septimomiami/" target="_blank" rel="noopener">instagram</a></h3><p>rooftop em Brickell com coquetéis clássicos bem feitos, para a última noite inteira de viagem.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- quarta -->
+<section class="stop" id="d20" style="--c:var(--magenta)">
+  <div class="wrap grid">
+    <div class="photos two">
+      <img class="big" loading="lazy" src="https://images.unsplash.com/photo-1589083130544-0d6a2926e519?w=1400&q=80&auto=format&fit=crop" alt="vista aérea da costa de Miami Beach com o mar verde e os prédios">
+      <img class="sm" loading="lazy" src="https://images.unsplash.com/photo-1759352642144-8fdef1cc766a?w=1000&q=80&auto=format&fit=crop" alt="palmeiras ao longo de uma rua ensolarada com prédios brancos" style="object-position:50% 40%">
+    </div>
+    <div>
+      <div class="when"><span class="pill">quarta, 20 de janeiro</span><span class="eyebrow">saída</span></div>
+      <h2>saída</h2>
+      <div class="slot"><div class="t">manhã</div><h3>último café</h3><p>se o voo for à tarde, brunch no Sadelle's Coconut Grove. se for cedo, MYKA na Lincoln Road ou café no hotel.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="more" id="mais">
+  <div class="wrap">
+    <h2 class="title">se sobrar vontade</h2>
+    <div class="cols">
+      <div class="col" style="--c:var(--coral)"><h3>noite especial</h3><p>Slim's <a class="ig" href="https://www.instagram.com/slimsbalharbour/" target="_blank" rel="noopener">instagram</a>, em Bal Harbour, steakhouse de clima retrô.</p><p>The Surf Club Restaurant <a class="ig" href="https://www.instagram.com/surfclubrestaurant/" target="_blank" rel="noopener">instagram</a>, em Surfside, clássico e romântico.</p></div>
+      <div class="col" style="--c:var(--limao)"><h3>coral gables</h3><p>Sanguich <a class="ig" href="https://www.instagram.com/sanguichdemiami/" target="_blank" rel="noopener">instagram</a> para o almoço, MIKA, SHINGO <a class="ig" href="https://www.instagram.com/shingomiami/" target="_blank" rel="noopener">instagram</a> para um omakase e Recoveco para um jantar mais criativo.</p></div>
+      <div class="col" style="--c:var(--salva)"><h3>mais perto do hotel</h3><p>BeyBey <a class="ig" href="https://www.instagram.com/beybey/" target="_blank" rel="noopener">instagram</a>, mediterrâneo com drinks. Lucali, pizza de forno a lenha. The Joyce, para carne.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="carimbo" src="img/carimbo.png" alt="">
+    <img class="logo" src="img/logo-creme.png" alt="aflora">
+    <p>a gente desenha. vocês vão. quando estiverem prontas para fechar as mesas, é só avisar.</p>
+    <small>Fotos: Unsplash. Esta página é só para vocês.</small>
+  </div>
+</footer>
+
+</body>
+</html>
