@@ -39,7 +39,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 .dot{width:10px;height:10px;border-radius:50%;align-self:center}
 .tl b{font-weight:500}.tl span:not(.dot){grid-column:2;font-size:13px;color:var(--muted)}.tl em{grid-column:3;grid-row:1;font-style:normal;font-size:13px;color:var(--muted)}
 .hotel{scroll-margin-top:12px}
-.hotel>.wrap{border-top:8px solid var(--c);padding-block:64px}
+.hotel>.wrap{border-top:none;padding-block:64px}
 .hotel.roma{--c:var(--coral)}.hotel.firenze{--c:var(--magenta)}.hotel.bagno{--c:var(--sol)}.hotel.praiano{--c:var(--limao)}.hotel.fasano{--c:var(--salva)}.hotel.otranto{--c:var(--rosa)}
 .hh h2{font-size:clamp(34px,6vw,68px);margin-top:10px;max-width:none}
 .hh .eyebrow{color:var(--muted)}
@@ -98,6 +98,58 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 .src{margin-top:14px;font-size:13px;color:var(--muted)}
 @media (max-width:900px){.vibe{grid-template-columns:1fr}.tl.two{grid-template-columns:1fr}}
 @media (max-width:560px){.strip{grid-template-columns:1fr}.strip img{aspect-ratio:3/2}}
+
+/* v2: cor, estampas e figurinhas da marca */
+.hero h1{color:var(--sol)}
+.hero{padding-bottom:96px}
+.hero .eyebrow{color:var(--coral)}
+.hero-band{position:absolute;left:0;right:0;bottom:0;height:78px;background:url(img/estampa-sol.jpg) center/760px auto repeat-x;z-index:1}
+.hero-tigre{position:absolute;right:max(20px,6vw);bottom:30px;width:clamp(96px,14vw,170px);transform:rotate(7deg);z-index:2;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.band{height:64px;background:url(img/estampa-rosa.jpg) center/640px auto repeat-x}
+.band.sol{background-image:url(img/estampa-sol.jpg)}
+.tint{position:relative}
+.t-rosa{background:color-mix(in srgb,var(--magenta) 11%,var(--bg))}
+.t-salva{background:color-mix(in srgb,var(--salva) 38%,var(--bg))}
+.hotel.somos{background:color-mix(in srgb,var(--coral) 16%,var(--bg))}
+.hotel.believe{background:color-mix(in srgb,var(--salva) 34%,var(--bg))}
+.hotel>.wrap{position:relative}
+.hh h2{color:var(--fg)}
+.bar14{gap:4px}.cell{height:34px;border-radius:10px}
+.strip{margin-top:52px;gap:18px}
+.strip figure{border:7px solid #fff;border-radius:6px;box-shadow:0 10px 24px rgba(100,53,23,.18);transform:rotate(-2deg)}
+.strip figure:nth-child(2){transform:rotate(1.6deg) translateY(10px)}
+.strip figure:nth-child(3){transform:rotate(-1deg)}
+.strip{position:relative}
+.strip img.sticker{height:auto;aspect-ratio:auto;object-fit:contain}
+.sticker{z-index:3;position:absolute;pointer-events:none;filter:drop-shadow(0 5px 8px rgba(100,53,23,.22))}
+.strip img.st-chinelo{width:clamp(84px,12vw,140px)}
+.st-chinelo{right:-6px;top:-62px;transform:rotate(12deg)}
+.st-caneca{width:clamp(84px,10vw,128px);right:8px;top:-34px;transform:rotate(-8deg)}
+.st-chave{width:clamp(80px,9vw,118px);right:6px;top:34px;transform:rotate(10deg)}
+.st-mala{width:clamp(84px,11vw,130px);right:6px;top:22px;transform:rotate(-7deg)}
+.st-selo{width:clamp(90px,11vw,132px);right:2px;top:30px;transform:rotate(6deg)}
+.price{background:var(--sol);border:none;border-radius:18px;padding:16px 20px;align-self:flex-start}
+.price span{color:var(--fg)}
+.somos .vibe div:nth-child(1){background:var(--sol);border-color:transparent}
+.somos .vibe div:nth-child(2){background:#fff;border-color:transparent}
+.somos .vibe div:nth-child(3){background:var(--coral);border-color:transparent}
+.believe .vibe div:nth-child(1){background:var(--salva);border-color:transparent}
+.believe .vibe div:nth-child(2){background:#fff;border-color:transparent}
+.believe .vibe div:nth-child(3){background:var(--rosa);border-color:transparent}
+.insta{background:var(--cacau);color:var(--creme);border-color:var(--cacau)}
+.insta:hover{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.frase{background:var(--cacau);color:var(--creme);text-align:center;padding:56px 20px}
+.frase p{font-family:var(--display);font-size:clamp(28px,5vw,54px);line-height:1.1;max-width:20em;margin-inline:auto;text-wrap:balance}
+.frase em{font-style:normal;color:var(--sol)}
+.sum .tbl tfoot td{background:rgba(255,255,255,.55)}
+.next.dark{background:var(--cacau);color:var(--creme);border-top:none;max-width:none;padding-inline:0}
+.next.dark .wrap{padding-block:72px;position:relative}
+.next.dark h2{color:var(--sol)}.next.dark .eyebrow{color:var(--coral)}
+.foot{padding-top:56px}
+.foot .band{margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px))) 48px}
+.foot .seal{width:96px}
+html,body{overflow-x:hidden}
+@media (max-width:560px){.strip figure,.strip figure:nth-child(2),.strip figure:nth-child(3){transform:none}.hero-tigre{display:none}.sticker{display:none}.hero{padding-bottom:116px}}
 </style>
 </head>
 <body>
@@ -106,17 +158,17 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 <p class="eyebrow">nathalia · santa teresa</p>
 <h1>onde você vai dormir</h1>
 <p class="sub">duas casas a poucos passos uma da outra, para 14 noites de descanso, mar e surf à vista, de 14 a 28 de janeiro de 2027.</p>
-</div></header>
+</div><img class="hero-tigre" src="img/tigre.png" alt=""></header>
 <main>
 <section class="wrap intro"><p class="eyebrow dark">a ideia</p>
 <h2>uma semana na casa mais falada de santa teresa, e a segunda num lodge de jardim e piscina</h2>
 <p class="lead">Santa Teresa é uma vila de rua de terra, ondas e pôr do sol, e a gente quer que você sinta o lugar de dentro. Por isso a ideia é dividir a viagem em duas hospedagens bem próximas, cada uma com um clima. Primeiro o House of Somos, com quarto grande e terraço, restaurante, café, aulas de surf e muita gente interessante por perto. Depois o Believe Surf &amp; Yoga Lodge, um pouco mais simples, com piscina entre árvores e yoga no deck. É uma proposta para você olhar com calma: se algum dos dois não combinar, a gente troca.</p>
 <div class="bar14"><a class="cell somos" href="#somos" title="house of somos" aria-label="house of somos, 6 noites" style="grid-column:span 6"></a><a class="cell believe" href="#believe" title="believe" aria-label="believe, 8 noites" style="grid-column:span 8"></a></div>
 <ol class="tl two"><li><a href="#somos"><span class="dot somos"></span><b>house of somos</b><span>14 a 20/01</span><em>6 noites</em></a></li><li><a href="#believe"><span class="dot believe"></span><b>believe surf &amp; yoga lodge</b><span>20 a 28/01</span><em>8 noites</em></a></li></ol>
-<div class="strip"><figure class=""><img src="img/somos-hero.jpg" alt="Deck ao lado da piscina do House of Somos, com pranchas de surf" loading="lazy"></figure><figure class=""><img src="img/believe0.jpg" alt="Piscina do Believe cercada de palmeiras" loading="lazy"></figure><figure class=""><img src="img/somos-cafe.jpg" alt="Café El Somos, com balcão de azulejo vermelho" loading="lazy"></figure></div>
+<div class="strip"><img class="sticker st-chinelo" src="img/chinelo.png" alt=""><figure class=""><img src="img/somos-hero.jpg" alt="Deck ao lado da piscina do House of Somos, com pranchas de surf" loading="lazy"></figure><figure class=""><img src="img/believe0.jpg" alt="Piscina do Believe cercada de palmeiras" loading="lazy"></figure><figure class=""><img src="img/somos-cafe.jpg" alt="Café El Somos, com balcão de azulejo vermelho" loading="lazy"></figure></div>
 </section>
-
-<section class="hotel somos" id="somos"><div class="wrap">
+<div class="frase"><p>chinelo na areia, café na mão e <em>nenhuma pressa</em>.</p></div>
+<section class="hotel somos" id="somos"><div class="wrap"><img class="sticker st-caneca" src="img/caneca.png" alt="">
 <div class="hh"><p class="eyebrow">santa teresa · 14 a 20 de janeiro</p><h2>House of Somos</h2><p class="pl">Santa Teresa, a poucos passos da praia · 6 noites</p></div>
 <div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/somos-q0.jpg" alt="Quarto de madeira com cama king, colcha azul e portas de vidro para a varanda" loading="lazy"></figure><figure class="p1"><img src="img/somos-q1.jpg" alt="Cadeira de madeira na varanda do quarto, entre plantas" loading="lazy"></figure><figure class="p2"><img src="img/somos-q2.jpg" alt="Quarto com armário aberto, escrivaninha e terraço ao fundo" loading="lazy"></figure><figure class="p3"><img src="img/somos-hero.jpg" alt="Hóspedes tomando sol no deck da piscina, com pranchas de surf" loading="lazy"></figure></div>
 <div class="htext"><p class="why">O Somos é uma casa de surf pensada para quem quer descansar sem perder o que a vila tem de melhor: as ondas ficam do outro lado da rua, e dentro do terreno tem restaurante, bar de coquetéis, café, estúdio de arte, espaço de treino com sauna e cold plunge, e aulas de surf com guias locais. O quarto que escolhemos fica no andar de cima, com terraço só seu, e é um lugar ótimo para as primeiras manhãs, com café e vista para o verde.</p>
@@ -127,7 +179,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 <div class="vibe"><div><b>a rotina</b><p>Surf de manhã, café com pastelaria assada na casa, almoço que vira tarde e jantar com música ao vivo. O restaurante usa produtos locais e peixe pescado na região.</p></div><div><b>o corpo</b><p>Yoga, pilates e treino funcional, com sauna e cold plunge depois. Massagem no quarto também, se você quiser.</p></div><div><b>a casa</b><p>Estúdio de artistas, shapers que fazem as pranchas ali mesmo e uma vila inteira a pé. Dá para sentar sozinha e nunca ficar sozinha.</p></div></div>
 <p class="src">Descrições e programação conforme o site oficial do House of Somos. Horários e atividades podem mudar.</p></div></section>
 
-<section class="hotel believe" id="believe"><div class="wrap">
+<section class="hotel believe" id="believe"><div class="wrap"><img class="sticker st-chave" src="img/chave.png" alt="">
 <div class="hh"><p class="eyebrow">santa teresa · 20 a 28 de janeiro</p><h2>Believe Surf &amp; Yoga Lodge</h2><p class="pl">Santa Teresa, a cerca de 100 metros do Somos · 8 noites</p></div>
 <div class="hbody"><div class="gal g4"><figure class="p0"><img src="img/believe0.jpg" alt="Piscina do Believe, com palmeiras e o deck ao fundo" loading="lazy"></figure><figure class="p1"><img src="img/believe3.jpg" alt="Hóspedes na piscina, com a casa de madeira no alto" loading="lazy"></figure><figure class="p2"><img src="img/believe10.jpg" alt="Quadro de horários das aulas de yoga sob uma árvore" loading="lazy"></figure><figure class="p3"><img src="img/believe5.jpg" alt="Vista ampla da piscina entre o jardim e o muro de pedra" loading="lazy"></figure></div>
 <div class="htext"><p class="why">Depois da primeira semana, a ideia é trocar de casa sem sair do mesmo pedaço da vila. O Believe é um lodge de surf e yoga num terreno grande e verde, com piscina cercada de palmeiras, deck de yoga com aula todo dia, restaurante, cozinha de uso comum e prancha para alugar. Fica logo ao lado da rua principal, a poucos minutos a pé da praia, perto de restaurantes, cafés e mercado. É mais simples e descontraído que o Somos, e a graça é essa: dias de piscina, yoga de manhã e a vila inteira ainda por perto.</p>
@@ -138,13 +190,13 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 <div class="vibe"><div><b>a rotina</b><p>Yoga no deck, brunch no restaurante e piscina. Aulas e prancha de aluguel, se bater a vontade de surfar.</p></div><div><b>a vila</b><p>Fica colado na rua principal, com restaurantes, cafés e mercado a pé, e a poucos minutos da praia de La Lora.</p></div><div><b>o yoga</b><p>O lodge tem programação diária de yoga e também um perfil só do yoga no Instagram, @believeyoga.st.</p></div></div>
 <p class="src">Descrições conforme o site oficial do Believe e as páginas de reserva do lodge. Distâncias a pé são aproximadas.</p></div></section>
 
-<section class="wrap sum"><p class="eyebrow dark">os valores</p><h2>o resumo da hospedagem</h2>
+<div class="tint t-rosa"><section class="wrap sum"><p class="eyebrow dark">os valores</p><h2>o resumo da hospedagem</h2>
 <table class="tbl"><thead><tr><th>hospedagem</th><th>noites</th><th>total</th><th>cancelamento</th></tr></thead><tbody>
 <tr><td>House of Somos, 14 a 20/01</td><td>6</td><td>R$ 15.704</td><td>não reembolsável</td></tr>
 <tr><td>Believe Surf &amp; Yoga Lodge, 20 a 28/01</td><td>8</td><td>R$ 7.887</td><td>até 21/12/2026</td></tr>
 </tbody><tfoot><tr><td>total, 14 noites</td><td></td><td>R$ 23.591</td><td></td></tr></tfoot></table>
-<p class="small">Valores em reais, para 1 viajante, com impostos e taxas incluídos. Não incluem voos, voo doméstico, transfer, passeios nem refeições. Consultados em 10 de dezembro de 2026 para janeiro de 2027, sujeitos a disponibilidade e a variações até a reserva. O Somos tem uma única unidade desse quarto.</p></section>
-<section class="wrap sum" id="voo"><p class="eyebrow dark">do aeroporto até a praia</p><h2>o voo até santa teresa</h2>
+<p class="small">Valores em reais, para 1 viajante, com impostos e taxas incluídos. Não incluem voos, voo doméstico, transfer, passeios nem refeições. Consultados em 10 de dezembro de 2026 para janeiro de 2027, sujeitos a disponibilidade e a variações até a reserva. O Somos tem uma única unidade desse quarto.</p></section></div>
+<div class="tint t-salva"><section class="wrap sum" id="voo"><img class="sticker st-mala" src="img/mala.png" alt=""><p class="eyebrow dark">do aeroporto até a praia</p><h2>o voo até santa teresa</h2>
 <p class="lead">Depois do voo internacional falta um trecho curto, de San José até Cóbano, com a Sansa, a companhia doméstica da Costa Rica. São cerca de 30 minutos no ar, e dá para fazer tudo no mesmo dia, sem dormir em San José.</p>
 <table class="tbl"><thead><tr><th>trecho</th><th>voo</th><th>saída</th><th>chegada</th><th>com mala de 23 kg</th></tr></thead><tbody>
 <tr><td>Ida, 14/01: San José para Cóbano</td><td>Sansa RZ1006, direto</td><td>13h30</td><td>14h00</td><td>cerca de US$ 175</td></tr>
@@ -155,10 +207,10 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;te
 <h3 class="bag">e a mala?</h3>
 <p class="small">Você pode manter a mesma mala de 23 kg do voo internacional. A gente escolheu a tarifa Plus da Sansa, de US$ 155 por trecho, que inclui 1 mala despachada de 40 libras (18,1 kg), bagagem de mão de 10 libras (4,6 kg) e devolve 85% do valor se for cancelada com mais de 15 dias de antecedência. Os 23 kg passam em cerca de 11 libras do limite, e o excesso custa US$ 1,50 por libra mais imposto, perto de US$ 20 por trecho. Por isso o valor da tabela é uma estimativa, com o excesso incluído. O valor exato do excesso a Sansa confirma na hora de emitir.</p>
 <p class="small">Como a Sansa é uma passagem separada, a mala do voo internacional vem até San José: você a retira lá e despacha de novo na Sansa, com check-in até 1 hora antes do voo. A Sansa só aceita malas de até 76 x 46 x 34 cm.</p>
-<p class="small">Valores por pessoa e por trecho, consultados no site da Sansa em 10 de dezembro de 2026, em dólar. A conversão usa o câmbio de R$ 5,77 por dólar e é só uma referência. Sujeitos a disponibilidade.</p></section>
-<section class="wrap next"><p class="eyebrow dark">o que falta</p><h2>confirmar com você</h2>
-<p class="lead">Nenhuma hospedagem está reservada ainda. Se você aprovar, a gente reserva logo, começando pelo Somos, que tem uma única unidade. Também vamos confirmar com os dois hotéis o horário de check-in e check-out, já que você chega a Cóbano por volta das 14h do dia 14 e sai de lá às 8h35 do dia 28, e fechar o transfer entre o aeroporto de Cóbano e Santa Teresa.</p></section>
+<p class="small">Valores por pessoa e por trecho, consultados no site da Sansa em 10 de dezembro de 2026, em dólar. A conversão usa o câmbio de R$ 5,77 por dólar e é só uma referência. Sujeitos a disponibilidade.</p></section></div>
+<section class="next dark"><div class="wrap"><img class="sticker st-selo" src="img/selo-postal.png" alt=""><p class="eyebrow">o que falta</p><h2>confirmar com você</h2>
+<p class="lead">Nenhuma hospedagem está reservada ainda. Se você aprovar, a gente reserva logo, começando pelo Somos, que tem uma única unidade. Também vamos confirmar com os dois hotéis o horário de check-in e check-out, já que você chega a Cóbano por volta das 14h do dia 14 e sai de lá às 8h35 do dia 28, e fechar o transfer entre o aeroporto de Cóbano e Santa Teresa.</p></div></section>
 </main>
-<footer class="foot"><div class="foot-in"><img class="seal" src="img/carimbo.png" alt="carimbo aflora"><div><img class="logo" src="img/logo-creme.png" alt="aflora"><p>a gente desenha. você vai.</p></div></div></footer>
+<footer class="foot"><div class="foot-in"><img class="seal" src="img/carimbo-creme.png" alt="carimbo aflora"><div><img class="logo" src="img/logo-creme.png" alt="aflora"><p>a gente desenha. você vai.</p></div></div></footer>
 </body>
 </html>
