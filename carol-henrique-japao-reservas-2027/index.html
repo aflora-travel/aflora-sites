@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Jantares e almoços de Carol e Henrique no Japão, com situação da reserva, valor e regra de cancelamento.">
+<title>carol e henrique no japão, reservas dos jantares</title>
+<style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--bg:#FBF8F2;--bg2:#EFE6DA;--fg:#643517;--soft:#7A5236;--line:#E3D6C4;--accent:#FD963A;--on-accent:#643517;--card:#FFFFFF;--salva:#B7E0DE;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#2B1709;--bg2:#3A2010;--fg:#EFE6DA;--soft:#CDB89E;--line:#54361F;--on-accent:#2B1709;--card:#36200F;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Futura Std","Futura","Avenir Next","Helvetica Neue",system-ui,sans-serif;padding:0 max(16px,env(safe-area-inset-left,0px)) 64px}
+.wrap{max-width:1000px;margin:0 auto}
+h1,h2,h3{text-transform:lowercase;font-family:"Boston Angel","Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+.logo-m,.logo-c{display:block;width:120px;height:auto}
+.logo-c{display:none}
+@media (prefers-color-scheme:dark){.logo-m{display:none}.logo-c{display:block}}
+header{padding-block:28px 10px}
+header h1{font-size:40px;margin-top:24px}
+header p{margin:10px 0 0;color:var(--soft);font-size:17px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-block;padding:7px 14px;border-radius:99px;background:var(--bg2);font-weight:500;font-size:14px}
+.how{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:22px 0 6px}
+.how div{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px;font-size:14.5px;color:var(--soft)}
+.how b{display:block;color:var(--fg);font-weight:500;margin-bottom:2px}
+h2.city{font-size:28px;margin:34px 0 10px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+th{font:500 12.5px "Futura Std",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);text-align:left;padding:11px 14px;background:var(--bg2)}
+td{padding:14px;vertical-align:top;border-top:1px solid var(--line);font-size:15px}
+td b{font-weight:500}
+td small{display:block;color:var(--soft);font-size:13.5px;margin-top:3px}
+.day{font:500 26px "Boston Angel","Cormorant Garamond",Georgia,serif;line-height:1;white-space:nowrap}
+.day i{display:block;font:400 12px "Futura Std",system-ui,sans-serif;font-style:normal;letter-spacing:.05em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+.meal{display:inline-block;font:700 11px "Futura Std",system-ui,sans-serif;font-style:normal;letter-spacing:.07em;text-transform:uppercase;background:var(--bg2);color:var(--fg);padding:3px 9px;border-radius:99px;margin-top:8px;white-space:nowrap}
+.st{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.s-ok{background:var(--salva);color:#3B2410}
+.s-ped{background:var(--accent);color:var(--on-accent)}
+.s-abre{background:var(--bg2);color:var(--fg)}
+.val{font:500 19px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums}
+.val small{font:400 13px "Futura Std",system-ui,sans-serif}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);display:grid;justify-items:center;gap:10px;text-align:center;color:var(--soft);font-size:13.5px}
+footer img{width:64px;height:auto}
+.stamp-c{display:none}
+@media (prefers-color-scheme:dark){.stamp-m{display:none}.stamp-c{display:block}}
+@media (max-width:720px){
+ header h1{font-size:34px}
+ thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;background:none}
+ tr{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;padding:6px 0;overflow:hidden}
+ td{border:0;padding:6px 14px}
+ td[data-l]::before{content:attr(data-l);display:block;font:500 11.5px "Futura Std",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin-bottom:2px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img class="logo-m" src="logo-cacau.png" alt="Aflora Travel"><img class="logo-c" src="logo-creme.png" alt="Aflora Travel">
+<h1>jantares no japão, o ponto da reserva</h1>
+<p>Carol e Henrique, 13 a 27 de março de 2027. Aqui está o que já está garantido, o que está pedido e o que ainda vai abrir, com valor e regra de cancelamento de cada um. Atualizado em 15 de dezembro de 2026.</p>
+<div class="chips"><span class="chip">valores por pessoa</span><span class="chip">R$ aproximado, R$ 0,033 por iene</span><span class="chip">sem frutos do mar</span></div>
+<div class="how">
+<div><b>Confirmado</b>Já está garantido com o hotel.</div>
+<div><b>Pedido enviado</b>Esperando o restaurante responder. Só cobra se confirmar.</div>
+<div><b>Abre em</b>A agenda ainda não abriu. Reservamos no dia que abre.</div>
+</div>
+</header>
+
+<h2 class="city">tóquio</h2>
+<table>
+<thead><tr><th>Dia</th><th>Onde</th><th>Situação</th><th>Valor por pessoa</th><th>Se precisar cancelar</th></tr></thead>
+<tbody>
+<tr><td data-l="Dia"><span class="day">13/03<i>sábado</i><em class="meal">almoço ou jantar</em></span></td><td data-l="Onde"><b>Savoy Tomato &amp; Cheese</b><small>Pizza no balcão, Azabu-Juban</small></td><td data-l="Situação"><span class="st s-abre">Abre em 25/12</span></td><td data-l="Valor por pessoa"><span class="val">¥4.000 a 5.000<br><small>R$ 130 a 165</small></span></td><td data-l="Se precisar cancelar">Sem taxa, avisando antes. Aceita só cartão JCB e Amex, então levamos dinheiro.</td></tr>
+<tr><td data-l="Dia"><span class="day">14/03<i>domingo</i><em class="meal">almoço</em></span></td><td data-l="Onde"><b>Asakusa Sushisei</b><small>Sushi no almoço, porque aos domingos só serve almoço</small></td><td data-l="Situação"><span class="st s-abre">A definir com vocês</span></td><td data-l="Valor por pessoa"><span class="val">cerca de US$ 88<br><small>valor em reais a conferir</small></span></td><td data-l="Se precisar cancelar">Pago antes. A regra de cancelamento não é divulgada, vamos confirmar.</td></tr>
+<tr><td data-l="Dia"><span class="day">15/03<i>segunda</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Tempura Uchitsu</b><small>Tempurá, jantar às 18h. Se não confirmar, plano B: Tempura Kondo, ¥16.000 a 26.000 (R$ 530 a 860), agenda abre em 31/12.</small></td><td data-l="Situação"><span class="st s-ped">Pedido enviado</span></td><td data-l="Valor por pessoa"><span class="val">¥49.500<br><small>R$ 1.630</small></span></td><td data-l="Se precisar cancelar">Só cobra se o restaurante confirmar, e pedimos que recuse se não puder adaptar o menu. Só dá para cancelar o pedido antes da confirmação.</td></tr>
+<tr><td data-l="Dia"><span class="day">16/03<i>terça</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Sushi Fukuzuka</b><small>Sushi omakase em Shinjuku</small></td><td data-l="Situação"><span class="st s-abre">Abre em 15/01 ou 15/02</span></td><td data-l="Valor por pessoa"><span class="val">¥41.800<br><small>R$ 1.380, mais ¥390 de taxa</small></span></td><td data-l="Se precisar cancelar">100% se cancelar na véspera. Já perguntamos se adaptam sem frutos do mar e aguardamos a resposta.</td></tr>
+<tr><td data-l="Dia"><span class="day">26/03<i>sexta</i><em class="meal">almoço</em></span></td><td data-l="Onde"><b>Sushi Ginza Onodera</b><small>Sushi no almoço, Ginza</small></td><td data-l="Situação"><span class="st s-abre">Agenda de março ainda fechada</span></td><td data-l="Valor por pessoa"><span class="val">¥11.000, 16.500 ou 22.000<br><small>R$ 360, 545 ou 725</small></span></td><td data-l="Se precisar cancelar">Sem custo até 3 dias antes. 50% com 2 dias. 100% na véspera e no dia.</td></tr>
+</tbody></table>
+
+<h2 class="city">fuji</h2>
+<table>
+<thead><tr><th>Dia</th><th>Onde</th><th>Situação</th><th>Valor por pessoa</th><th>Se precisar cancelar</th></tr></thead>
+<tbody>
+<tr><td data-l="Dia"><span class="day">17/03<i>quarta</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Gora Kadan Fuji</b><small>Jantar kaiseki no quarto, incluso na diária</small></td><td data-l="Situação"><span class="st s-ok">Confirmado</span></td><td data-l="Valor por pessoa"><span class="val">¥106.000<br><small>R$ 3.500, jantar incluso (quarto ¥212.000)</small></span></td><td data-l="Se precisar cancelar">Sem custo até 13/02. De 31 a 15 dias antes, 70%. Com 14 dias ou menos, 100%. Já pedimos ao hotel o link para pagar antes.</td></tr>
+</tbody></table>
+
+<h2 class="city">kyoto</h2>
+<table>
+<thead><tr><th>Dia</th><th>Onde</th><th>Situação</th><th>Valor por pessoa</th><th>Se precisar cancelar</th></tr></thead>
+<tbody>
+<tr><td data-l="Dia"><span class="day">18/03<i>quinta</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Monk</b><small>Forno a lenha, menu sazonal</small></td><td data-l="Situação"><span class="st s-abre">Abre por volta de 18/01</span></td><td data-l="Valor por pessoa"><span class="val">¥16.940<br><small>R$ 560</small></span></td><td data-l="Se precisar cancelar">100% se cancelar com menos de 36 horas.</td></tr>
+<tr><td data-l="Dia"><span class="day">19/03<i>sexta</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Sushi Saeki</b><small>Sushi omakase</small></td><td data-l="Situação"><span class="st s-abre">Abre em 01/01</span></td><td data-l="Valor por pessoa"><span class="val">¥33.000 a 48.400<br><small>R$ 1.090 a 1.600, mais ¥390 de taxa</small></span></td><td data-l="Se precisar cancelar">30% com 7 dias, 50% com 3 dias, 100% na véspera.</td></tr>
+<tr><td data-l="Dia"><span class="day">20/03<i>sábado</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Awomb</b><small>Sushi autoral, a confirmar o cardápio sem frutos do mar</small></td><td data-l="Situação"><span class="st s-abre">A reservar</span></td><td data-l="Valor por pessoa"><span class="val">¥9.900 a 13.200<br><small>R$ 330 a 435 (valor a reconferir)</small></span></td><td data-l="Se precisar cancelar">O cartão fica guardado e só é cobrado se houver cancelamento. O valor da taxa não é divulgado.</td></tr>
+<tr><td data-l="Dia"><span class="day">21/03<i>domingo</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Gion Uemori</b><small>Kaiseki de tofu e yuba</small></td><td data-l="Situação"><span class="st s-abre">Pedido, sem calendário ao vivo</span></td><td data-l="Valor por pessoa"><span class="val">¥6.600, 8.800 ou 11.000<br><small>R$ 220, 290 ou 365</small></span></td><td data-l="Se precisar cancelar">Mudanças até 5 dias antes. O cartão é pré-autorizado para cobrir uma eventual taxa.</td></tr>
+</tbody></table>
+
+<h2 class="city">osaka</h2>
+<table>
+<thead><tr><th>Dia</th><th>Onde</th><th>Situação</th><th>Valor por pessoa</th><th>Se precisar cancelar</th></tr></thead>
+<tbody>
+<tr><td data-l="Dia"><span class="day">22/03<i>segunda</i><em class="meal">jantar</em></span></td><td data-l="Onde"><b>Hozenji Yamakazu</b><small>Enguia grelhada, jantar às 20h</small></td><td data-l="Situação"><span class="st s-abre">Abre por volta de 22/12</span></td><td data-l="Valor por pessoa"><span class="val">a confirmar</span></td><td data-l="Se precisar cancelar">¥1.500 por pessoa se cancelar em até 24 horas.</td></tr>
+</tbody></table>
+
+<p class="note">Os valores em reais são estimativas e mudam com o câmbio. Os dias que não aparecem aqui ainda estão em aberto. Cada regra foi lida na página do restaurante ou da plataforma de reserva e pode mudar até o dia de reservar.</p>
+
+<footer><img class="stamp-m" src="carimbo-01.png" alt=""><img class="stamp-c" src="carimbo-01-creme.png" alt=""><span>Aflora Travel</span></footer>
+</div>
+</body>
+</html>
