@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>os hotéis que estamos estudando para vocês</title>
+<meta name="description" content="Os hotéis que a Aflora está estudando para a lua de mel de Carol e Fábio na Indonésia.">
+<style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{
+  --cacau:#643517; --creme:#EFE6DA; --creme-50:#FBF8F2; --limao:#CBCC00; --coral:#FD963A; --salva:#B7E0DE; --magenta:#FF2E86; --sol:#FAFA68;
+  --bg:var(--creme-50); --bg-alt:var(--creme); --fg:var(--cacau); --muted:#8A5A3A; --line:rgba(100,53,23,.18); --card:#FFFFFF; --accent-text:#8A4A12;
+  --ff-display:"Boston Angel","Cormorant Garamond",Georgia,serif;
+  --ff-body:"Futura Std","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --r-md:12px; --r-lg:20px; --r-xl:32px;
+  --shadow:0 18px 40px rgba(100,53,23,.12),0 6px 12px rgba(100,53,23,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#3B1F0D;--bg-alt:#4A2710;--fg:#EFE6DA;--muted:#D6BFA6;--line:rgba(239,230,218,.2);--card:#4A2710;--accent-text:#FAFA68;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--ff-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.eyebrow{font:500 12px/1.2 var(--ff-body);letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--ff-display);font-weight:400;text-transform:lowercase;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+section{padding-block:clamp(56px,9vw,104px)}
+
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:space-between;color:var(--creme);
+  background:#4A2710 url("fotos/k-amanhecer.jpg") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,39,16,.6) 0%,rgba(74,39,16,.15) 28%,rgba(74,39,16,.55) 60%,rgba(74,39,16,.92) 100%)}
+.hero>*{position:relative}
+.hero .wrap{width:100%}
+.hero .logo{width:clamp(110px,18vw,160px);margin-top:clamp(24px,5vw,44px)}
+.hero .bottom{padding-bottom:clamp(40px,8vw,88px)}
+.hero h1{font-size:clamp(46px,10vw,112px);margin:16px 0 14px;color:var(--creme)}
+.hero .sub{font:300 clamp(18px,2.6vw,24px)/1.4 var(--ff-body);max-width:36ch;color:var(--creme)}
+.hero .eyebrow{color:var(--sol);text-shadow:0 1px 8px rgba(43,23,9,.6)}
+
+.intro{max-width:780px}
+.intro h2{font-size:clamp(34px,6vw,60px);margin-bottom:22px}
+.intro p{font-size:clamp(18px,2.2vw,21px);font-weight:300;margin:0 0 1em}
+.aviso{margin-top:26px;background:var(--card);border-radius:var(--r-lg);padding:20px 22px;box-shadow:var(--shadow);border-left:6px solid var(--coral);font-size:17px;font-weight:300}
+.aviso b{font-weight:500}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.nav a{text-decoration:none;border-radius:999px;padding:8px 16px;font:500 13px/1 var(--ff-body);letter-spacing:.08em;text-transform:lowercase;background:var(--c);color:#4A2710}
+
+.stop{border-top:1px solid var(--line)}
+.stop:nth-of-type(odd){background:var(--bg)}
+.stop:nth-of-type(even){background:var(--bg-alt)}
+.stophead{margin-bottom:clamp(28px,5vw,52px);max-width:760px}
+.pill{display:inline-block;border-radius:999px;padding:5px 12px;font:500 12px/1 var(--ff-body);letter-spacing:.1em;text-transform:uppercase;background:var(--c,var(--limao));color:#4A2710}
+.stop h2{font-size:clamp(42px,7vw,76px);margin:14px 0 10px}
+.lead{font:300 clamp(18px,2.3vw,22px)/1.5 var(--ff-body);margin:0}
+
+.hotel{margin-bottom:clamp(48px,8vw,88px)}
+.hotel:last-child{margin-bottom:0}
+.gal{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-bottom:26px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r-lg);box-shadow:var(--shadow);background:var(--creme)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .big{grid-column:1 / -1;aspect-ratio:16/9}
+.gal .sm{aspect-ratio:4/3}
+.gal.n4 .sm:last-child,.gal.n6 .sm:last-child{grid-column:1 / -1;aspect-ratio:16/9}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font:400 13px/1.3 var(--ff-body);color:#FBF8F2;background:linear-gradient(0deg,rgba(43,23,9,.7),rgba(43,23,9,0));opacity:0;transition:opacity .25s}
+.gal figure:hover figcaption,.gal figure:focus-within figcaption{opacity:1}
+@media (hover:none){.gal figcaption{opacity:1}}
+@media(min-width:760px){
+  .gal.n4,.gal.n5,.gal.n6{grid-template-columns:repeat(4,1fr)}
+  .gal.n4 .big,.gal.n5 .big,.gal.n6 .big{grid-column:1 / 3;grid-row:1 / 3;aspect-ratio:auto}
+  .gal.n4 .sm,.gal.n5 .sm,.gal.n6 .sm{aspect-ratio:4/3}
+  .gal.n4 .sm:last-child{grid-column:3 / 5;aspect-ratio:auto}
+  .gal.n6 .sm:last-child{grid-column:1 / -1;aspect-ratio:21/8}
+  .gal.n3{grid-template-columns:2fr 1fr}
+  .gal.n1 .big{aspect-ratio:21/9}
+  .gal.n3 .big{grid-column:1;grid-row:1 / 3;aspect-ratio:auto}
+  .gal.n3 .sm{aspect-ratio:4/3}
+}
+.info{display:grid;gap:0;max-width:760px}
+.info .where{color:var(--accent-text);margin-bottom:10px}
+.info h3{font-size:clamp(34px,5.5vw,56px);margin-bottom:16px}
+.info p{margin:0 0 1.1em;font-weight:300;font-size:clamp(17px,2vw,19px)}
+.vibe{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chip{border:1px solid var(--fg);border-radius:999px;padding:6px 14px;font:400 13px/1 var(--ff-body);letter-spacing:.04em}
+.paleta{display:flex;flex-wrap:wrap;gap:14px 18px;margin:0 0 22px}
+.sw{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.sw i{display:block;width:54px;height:54px;border-radius:50%;background:var(--s);box-shadow:inset 0 0 0 1px rgba(100,53,23,.18)}
+.sw em{font:400 12px/1.2 var(--ff-body);font-style:normal;color:var(--muted);max-width:72px}
+.saber{background:var(--card);border-radius:var(--r-md);padding:14px 18px;border-left:6px solid var(--c,var(--coral));font-size:16px!important}
+.saber b{font:500 12px/1 var(--ff-body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent-text);margin-right:8px}
+
+.barco{margin-top:clamp(56px,9vw,96px);padding-top:clamp(40px,6vw,64px);border-top:1px dashed var(--line);max-width:none}
+.barco .eyebrow{color:var(--accent-text);margin-bottom:10px}
+.barco h3{font-size:clamp(34px,5.5vw,56px);margin-bottom:16px}
+.barco>p{max-width:760px;font-weight:300;font-size:clamp(17px,2vw,19px);margin:0 0 26px}
+.barcofotos{margin-bottom:22px}
+.barco .saber{max-width:760px}
+
+.next{background:var(--cacau);color:var(--creme);text-align:center}
+.next h2{font-size:clamp(34px,6vw,60px);margin-bottom:18px}
+.next ul{list-style:none;padding:0;margin:0 auto 28px;max-width:600px;text-align:left;font-weight:300}
+.next li{padding:10px 0;border-bottom:1px solid rgba(239,230,218,.25)}
+.next .carimbo{width:92px;margin:0 auto 22px;background:var(--creme);border-radius:var(--r-lg);padding:12px}
+.next a.btn{display:inline-block;background:var(--limao);color:#4A2710;text-decoration:none;font:500 15px var(--ff-body);letter-spacing:.06em;border-radius:999px;padding:14px 26px;margin-top:6px}
+footer{background:var(--cacau);color:var(--creme);padding:0 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center}
+footer img{width:110px;margin:0 auto 14px}
+footer small{display:block;font-size:12px;opacity:.75;max-width:680px;margin:0 auto 6px;padding-inline:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap"><img class="logo" src="img/logo-creme.png" alt="aflora"></div>
+  <div class="wrap bottom">
+    <div class="eyebrow">lua de mel · indonésia e singapura · 2027</div>
+    <h1>os hotéis que estamos estudando para vocês</h1>
+    <p class="sub">fotos, clima e um pouco da história de cada um, para vocês irem sonhando.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap intro">
+    <h2>um passo antes do roteiro</h2>
+    <p>carol e fábio, a gente sabe que dá ansiedade esperar. então, em vez de segurar tudo até o roteiro ficar redondo, resolvemos mostrar já os hotéis que estamos estudando para cada parada.</p>
+    <p>a ideia é que vocês sintam o clima de cada lugar e nos digam o que pulsa mais. nada aqui está fechado. valores, categorias de quarto e disponibilidade a gente confirma na cotação, e depois manda uma comparação.</p>
+    <div class="aviso"><b>sobre a ordem das paradas:</b> ela ainda não está definida. depende das saídas de barco em komodo, e os barcos menores ainda não liberaram todas as datas. o nosso parceiro local está desenhando com eles como encaixar tudo no itinerário. quando isso fechar, a gente monta a sequência e o dia a dia.</div>
+    <nav class="nav" aria-label="paradas"><a href="#singapura" style="--c:var(--salva)">singapura</a><a href="#ubud" style="--c:var(--limao)">ubud</a><a href="#gili-air" style="--c:var(--coral)">gili air</a><a href="#komodo" style="--c:var(--magenta)">labuan bajo e komodo</a><a href="#seminyak" style="--c:var(--sol)">seminyak</a></nav>
+  </div>
+</section>
+
+<section class="stop" id="singapura" style="--c:var(--salva)">
+  <div class="wrap">
+    <div class="stophead">
+      <span class="pill">singapura</span>
+      <h2>singapura</h2>
+      <p class="lead">três endereços pequenos e com personalidade, para começar a viagem com a cidade na porta.</p>
+    </div>
+    
+<article class="hotel">
+  <div class="gal n5">
+<figure class="big"><img loading="lazy" src="fotos/c-fachada.jpg" alt="a casa de 1936 ao lado da torre nova"><figcaption>a casa de 1936 ao lado da torre nova</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/c-piscina.jpg" alt="piscina de borda infinita no terraço"><figcaption>piscina de borda infinita no terraço</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/c-lobby.jpg" alt="o lobby, com mural e claraboia"><figcaption>o lobby, com mural e claraboia</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/c-bar.jpg" alt="o bar do kee&#x27;s"><figcaption>o bar do kee&#x27;s</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/c-quarto.jpg" alt="quarto heritage luxe"><figcaption>quarto heritage luxe</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">entre chinatown e clarke quay</div>
+    <h3>21 carpenter</h3>
+    <p>uma antiga casa de remessas de 1936, restaurada pelo escritório woha com a madeira original ainda à vista. são 48 quartos, cada um com o seu desenho, porque o prédio conservado é quem manda. no topo, uma piscina de borda infinita olha o skyline. embaixo, o kee's resolve o jantar sem sair do endereço, e as bicicletas emprestadas levam vocês até o rio.</p>
+    <div class="vibe"><span class="chip">histórico</span><span class="chip">discreto</span><span class="chip">tátil</span><span class="chip">urbano</span><span class="chip">caloroso</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#B9B3A6" title="cinza-pedra"><i></i><em>cinza-pedra</em></span><span class="sw" style="--s:#A8743F" title="madeira chengal"><i></i><em>madeira chengal</em></span><span class="sw" style="--s:#4F8A8B" title="verde-azulado"><i></i><em>verde-azulado</em></span><span class="sw" style="--s:#D9A441" title="mostarda"><i></i><em>mostarda</em></span><span class="sw" style="--s:#B5572F" title="terracota"><i></i><em>terracota</em></span></div>
+    <p class="saber"><b>bom saber</b> é pequeno e cheio de caráter: como o prédio é conservado, cada quarto tem um tamanho e uma vista.</p>
+  </div>
+</article>
+
+<article class="hotel">
+  <div class="gal n5">
+<figure class="big"><img loading="lazy" src="fotos/w-fachada.jpg" alt="a fachada, refletida no rio à noite"><figcaption>a fachada, refletida no rio à noite</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/w-lobby.jpg" alt="o salão, com tijolo aparente"><figcaption>o salão, com tijolo aparente</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/w-piscina.jpg" alt="a piscina de vidro"><figcaption>a piscina de vidro</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/w-quarto.jpg" alt="quarto river view"><figcaption>quarto river view</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/w-po.jpg" alt="a entrada do po"><figcaption>a entrada do po</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">robertson quay, à beira do rio</div>
+    <h3>the warehouse hotel</h3>
+    <p>um armazém de 1895 às margens do rio singapura, com telhados em duas águas e tijolos que contam uma história meio boêmia. hoje são 37 quartos de design contido, com pé-direito alto, e os do último andar têm vista do rio. no térreo, o lobby bar faz coquetéis e o po serve cozinha de singapura em versões novas. o concierge monta uma sugestão de roteiro antes de vocês chegarem.</p>
+    <div class="vibe"><span class="chip">industrial</span><span class="chip">sofisticado</span><span class="chip">silencioso</span><span class="chip">noturno</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#9A4B32" title="tijolo"><i></i><em>tijolo</em></span><span class="sw" style="--s:#8C8A86" title="concreto"><i></i><em>concreto</em></span><span class="sw" style="--s:#C0623F" title="couro terracota"><i></i><em>couro terracota</em></span><span class="sw" style="--s:#6B6B3A" title="verde-oliva"><i></i><em>verde-oliva</em></span><span class="sw" style="--s:#C9A04A" title="latão"><i></i><em>latão</em></span></div>
+    <p class="saber"><b>bom saber</b> fica num bairro mais calmo, com restaurantes à beira do rio, um pouco mais longe da marina bay.</p>
+  </div>
+</article>
+
+<article class="hotel">
+  <div class="gal n4">
+<figure class="big"><img loading="lazy" src="fotos/n-piscina.jpg" alt="a piscina de borda infinita ao pôr do sol"><figcaption>a piscina de borda infinita ao pôr do sol</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/n-oasis.jpg" alt="quarto oasis"><figcaption>quarto oasis</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/n-patio.jpg" alt="quarto patio, com terraço de plantas"><figcaption>quarto patio, com terraço de plantas</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/n-eden.jpg" alt="quarto eden e nirwana"><figcaption>quarto eden e nirwana</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">seah street, no centro</div>
+    <h3>naumi hotel</h3>
+    <p>um hotel boutique de 73 quartos no centro da cidade, a uma caminhada de raffles city, chinatown e do museu peranakan. o ponto alto é a piscina de borda infinita no terraço, para fechar o dia com um drinque olhando os prédios. cada categoria de quarto tem o seu clima, com cama king e decoração contemporânea.</p>
+    <div class="vibe"><span class="chip">urbano</span><span class="chip">polido</span><span class="chip">colorido</span><span class="chip">cosmopolita</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#F4EFE8" title="bege suave"><i></i><em>bege suave</em></span><span class="sw" style="--s:#F28A63" title="coral"><i></i><em>coral</em></span><span class="sw" style="--s:#D63A82" title="magenta"><i></i><em>magenta</em></span><span class="sw" style="--s:#C9A97E" title="madeira clara"><i></i><em>madeira clara</em></span></div>
+    <p class="saber"><b>bom saber</b> é o mais urbano dos três: pensa em hotel de cidade contemporâneo, mais do que em casa com história.</p>
+  </div>
+</article>
+    
+  </div>
+</section>
+
+<section class="stop flip" id="ubud" style="--c:var(--limao)">
+  <div class="wrap">
+    <div class="stophead">
+      <span class="pill">ubud</span>
+      <h2>ubud</h2>
+      <p class="lead">o lado verde e tranquilo de bali, com arrozais, mata e tempo para os dois.</p>
+    </div>
+    
+<article class="hotel">
+  <div class="gal n6">
+<figure class="big"><img loading="lazy" src="fotos/k-amanhecer.jpg" alt="os arrozais ao amanhecer"><figcaption>os arrozais ao amanhecer</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/k-quarto.jpg" alt="quarto com dossel e madeira quente"><figcaption>quarto com dossel e madeira quente</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/k-rio.jpg" alt="a piscina do rio, no meio da mata"><figcaption>a piscina do rio, no meio da mata</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/k-jantar.jpg" alt="jantar à luz de lanternas"><figcaption>jantar à luz de lanternas</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/k-piscina.jpg" alt="a piscina entre coqueiros"><figcaption>a piscina entre coqueiros</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/k-aerea.jpg" alt="o resort visto de cima"><figcaption>o resort visto de cima</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">entre arrozais e selva, nos arredores de ubud</div>
+    <h3>kappa senses ubud</h3>
+    <p>elegância francesa misturada com cultura balinesa: portas de vila entalhadas, esculturas que contam a lenda de rama e shinta, vilas de teto alto e madeira quente, com piscina privativa. dá para acordar com o verde dos campos pela janela, mergulhar na piscina do rio no meio da mata e terminar a noite num jantar à luz de lanternas. tem spa, horta de permacultura e tempo de sobra.</p>
+    <div class="vibe"><span class="chip">verde</span><span class="chip">caloroso</span><span class="chip">francês-balinês</span><span class="chip">sereno</span><span class="chip">romântico</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#7A9A4B" title="verde arroz"><i></i><em>verde arroz</em></span><span class="sw" style="--s:#A8672F" title="madeira mel"><i></i><em>madeira mel</em></span><span class="sw" style="--s:#F3EEE4" title="branco linho"><i></i><em>branco linho</em></span><span class="sw" style="--s:#3FA7A3" title="turquesa"><i></i><em>turquesa</em></span><span class="sw" style="--s:#D9A84A" title="luz de lanterna"><i></i><em>luz de lanterna</em></span></div>
+    <p class="saber"><b>bom saber</b> é um resort de serviço completo, com vários restaurantes e spa, mais do que um refúgio mínimo.</p>
+  </div>
+</article>
+    
+  </div>
+</section>
+
+<section class="stop" id="gili-air" style="--c:var(--coral)">
+  <div class="wrap">
+    <div class="stophead">
+      <span class="pill">gili air</span>
+      <h2>gili air</h2>
+      <p class="lead">uma ilha pequena, sem carros, onde o mundo diminui e só os dois continuam grandes.</p>
+    </div>
+    
+<article class="hotel">
+  <div class="gal n6">
+<figure class="big"><img loading="lazy" src="fotos/t-leaf.jpg" alt="a vila the leaf, em concha de bambu e palha"><figcaption>a vila the leaf, em concha de bambu e palha</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/t-banheira.jpg" alt="banheira ao ar livre no meio do jardim"><figcaption>banheira ao ar livre no meio do jardim</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/t-cafe.jpg" alt="café da manhã boiando na piscina privativa"><figcaption>café da manhã boiando na piscina privativa</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/t-quarto.jpg" alt="quarto com teto de bambu"><figcaption>quarto com teto de bambu</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/t-piscina.jpg" alt="piscina privativa e fachada azul-petróleo"><figcaption>piscina privativa e fachada azul-petróleo</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/t-drone.jpg" alt="a the leaf vista de cima"><figcaption>a the leaf vista de cima</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">gili air, perto da praia</div>
+    <h3>villa tokay</h3>
+    <p>poucas vilas de bambu e palha que parecem esculpidas à mão: tetos em concha, banheira ao ar livre e piscina privativa em jardim fechado. as bicicletas emprestadas rodam a ilha inteira de pés descalços, e a praia fica perto. para recém-casados, é o trecho da viagem mais descalço e mais íntimo.</p>
+    <div class="vibe"><span class="chip">orgânico</span><span class="chip">artesanal</span><span class="chip">descalço</span><span class="chip">escultural</span><span class="chip">íntimo</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#D8B66A" title="bambu e palha"><i></i><em>bambu e palha</em></span><span class="sw" style="--s:#2F6F73" title="azul-petróleo"><i></i><em>azul-petróleo</em></span><span class="sw" style="--s:#F2EDE3" title="branco cru"><i></i><em>branco cru</em></span><span class="sw" style="--s:#5E8F4F" title="verde de jardim"><i></i><em>verde de jardim</em></span><span class="sw" style="--s:#46B3B0" title="turquesa"><i></i><em>turquesa</em></span></div>
+    <p class="saber"><b>bom saber</b> é uma ilha simples, de barco, sem vida noturna e sem a agitação de seminyak, e esse é justamente o ponto.</p>
+  </div>
+</article>
+    
+  </div>
+</section>
+
+<section class="stop flip" id="komodo" style="--c:var(--magenta)">
+  <div class="wrap">
+    <div class="stophead">
+      <span class="pill">labuan bajo e komodo</span>
+      <h2>labuan bajo e komodo</h2>
+      <p class="lead">duas maneiras de viver komodo, e a gente ainda está estudando qual encaixa melhor.</p>
+    </div>
+    
+<article class="hotel">
+  <div class="gal n5">
+<figure class="big"><img loading="lazy" src="fotos/m-vilas.jpg" alt="as vilas sobre a água no crepúsculo"><figcaption>as vilas sobre a água no crepúsculo</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/m-quarto.jpg" alt="quarto com banheira e varanda para o mar"><figcaption>quarto com banheira e varanda para o mar</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/m-banheira.jpg" alt="banheira solta diante da vista"><figcaption>banheira solta diante da vista</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/m-piscina.jpg" alt="piscina de borda infinita e bar"><figcaption>piscina de borda infinita e bar</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/m-petalas.jpg" alt="banho de pétalas com vista para as vilas"><figcaption>banho de pétalas com vista para as vilas</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">praia de waecicu, labuan bajo</div>
+    <h3>katamaran hotel &amp; resort komodo</h3>
+    <p>a base de quem quer acordar com o mar de flores na janela e sair de barco para as ilhas de komodo. aberto em 2024, tem quartos com banheira e vista para o mar, vilas sobre a água, spa para voltar ao silêncio depois dos passeios e um clube de praia flutuante para ver o sol sumir no horizonte.</p>
+    <div class="vibe"><span class="chip">novo</span><span class="chip">aberto</span><span class="chip">luminoso</span><span class="chip">polido</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#D7C3A3" title="madeira clara"><i></i><em>madeira clara</em></span><span class="sw" style="--s:#F4EFE6" title="branco"><i></i><em>branco</em></span><span class="sw" style="--s:#B65A23" title="laranja queimado"><i></i><em>laranja queimado</em></span><span class="sw" style="--s:#2AA6B3" title="turquesa"><i></i><em>turquesa</em></span><span class="sw" style="--s:#E67AA0" title="rosa de pôr do sol"><i></i><em>rosa de pôr do sol</em></span></div>
+    <p class="saber"><b>bom saber</b> é um resort novo e grande, moderno e polido, não um boutique de poucos quartos.</p>
+  </div>
+</article>
+    
+<div class="barco">
+  <div class="eyebrow">o caminho do barco</div>
+  <h3>dormir a bordo, pelas ilhas</h3>
+  <p>a outra ideia é um barco compartilhado de duas noites: o dia passa por ilhas, praias de areia rosa e águas claras para o snorkel, e termina com o pôr do sol e os morcegos de kalong cruzando o céu. depois, silêncio, mar aberto e uma noite cheia de estrelas. trilha com os dragões e mantas entram conforme a maré e a operadora.</p>
+  <div class="gal n1 barcofotos">
+    <figure class="big"><img loading="lazy" src="fotos/x-snorkel.jpg" alt="aérea de snorkel em águas turquesa"><figcaption>águas claras para o snorkel</figcaption></figure>
+  </div>
+  <p class="saber"><b>onde estamos</b> os barcos menores ainda não liberaram todas as saídas de maio. o nosso parceiro local está desenhando com eles como encaixar o barco no itinerário de vocês. por isso a gente ainda não consegue fechar a ordem das paradas.</p>
+</div>
+  </div>
+</section>
+
+<section class="stop" id="seminyak" style="--c:var(--sol)">
+  <div class="wrap">
+    <div class="stophead">
+      <span class="pill">seminyak</span>
+      <h2>seminyak</h2>
+      <p class="lead">o fim da viagem, com restaurantes, lojas e uma volta para um refúgio só dos dois.</p>
+    </div>
+    
+<article class="hotel">
+  <div class="gal n5">
+<figure class="big"><img loading="lazy" src="fotos/b-patio.jpg" alt="pátio privativo com piscina e deck"><figcaption>pátio privativo com piscina e deck</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/b-suite.jpg" alt="suíte com piscina privativa"><figcaption>suíte com piscina privativa</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/b-quarto.jpg" alt="quarto de madeira com dossel branco"><figcaption>quarto de madeira com dossel branco</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/b-banheiro.jpg" alt="banheiro com pia de pedra e ducha ao ar livre"><figcaption>banheiro com pia de pedra e ducha ao ar livre</figcaption></figure>
+<figure class="sm"><img loading="lazy" src="fotos/b-sala.jpg" alt="sala e cama com tecidos coloridos"><figcaption>sala e cama com tecidos coloridos</figcaption></figure>
+</div>
+  <div class="info">
+    <div class="eyebrow where">seminyak</div>
+    <h3>blue karma dijiwa seminyak</h3>
+    <p>portas de madeira entalhada abrem para um pátio privativo com piscina e deck. as suítes são amplas, com madeira antiga, pia de pedra de rio, dossel branco sobre a cama e ducha ao ar livre, numa decoração cheia de cor e de tecidos locais. tem spa e restaurante no próprio hotel. é a base animada da viagem, com a volta para um refúgio só dos dois.</p>
+    <div class="vibe"><span class="chip">quente</span><span class="chip">rústico</span><span class="chip">colorido</span><span class="chip">boêmio</span></div>
+    <div class="paleta" aria-label="paleta de cores do hotel"><span class="sw" style="--s:#7A5230" title="madeira envelhecida"><i></i><em>madeira envelhecida</em></span><span class="sw" style="--s:#8C8C86" title="pedra"><i></i><em>pedra</em></span><span class="sw" style="--s:#F5F1EA" title="branco"><i></i><em>branco</em></span><span class="sw" style="--s:#A58BC4" title="lilás"><i></i><em>lilás</em></span><span class="sw" style="--s:#C2287B" title="magenta"><i></i><em>magenta</em></span></div>
+    <p class="saber"><b>bom saber</b> a decoração é mais quente e cheia de cor, menos minimalista do que a dos outros.</p>
+  </div>
+</article>
+    
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap">
+    <img class="carimbo" src="img/carimbo.png" alt="carimbo aflora">
+    <h2>o que vem agora</h2>
+    <ul>
+      <li>vocês nos contam quais hotéis mais chamaram atenção.</li>
+      <li>a gente confirma quartos, piscina, café da manhã e disponibilidade para as datas de vocês.</li>
+      <li>vocês recebem uma comparação com valores e condições de cada um.</li>
+      <li>uluwatu ainda está sendo pensada com carinho, e a gente conta em breve.</li>
+      <li>com o barco definido, a gente fecha a ordem das paradas e desenha o dia a dia.</li>
+    </ul>
+    <p style="font-weight:300;margin:0 0 20px">o que não fizer sentido para vocês, a gente troca.</p>
+    <a class="btn" href="https://wa.me/5511947771487">conversa com a gente</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-creme.png" alt="aflora">
+    <small>fotos: sites oficiais de cada hotel.</small>
+    <small>esta página é só para vocês.</small>
+  </div>
+</footer>
+
+</body>
+</html>
