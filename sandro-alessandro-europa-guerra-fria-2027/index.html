@@ -11,52 +11,73 @@
 @font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
 @font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
 @font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
-:root{--bg:#FBF8F2;--bg2:#EFE6DA;--fg:#643517;--soft:#7A5236;--line:#E3D6C4;--accent:#FD963A;--on-accent:#643517;--card:#FFFFFF;--salva:#B7E0DE;--limao:#CBCC00}
+:root{--bg:#FBF8F2;--bg2:#EFE6DA;--fg:#643517;--soft:#7A5236;--line:#E3D6C4;--accent:#FD963A;--on-accent:#643517;--card:#FFFFFF;--salva:#B7E0DE;--limao:#CBCC00;--pad:max(18px,env(safe-area-inset-left,0px))}
 @media (prefers-color-scheme:dark){:root{--bg:#2B1709;--bg2:#3A2010;--fg:#EFE6DA;--soft:#CDB89E;--line:#54361F;--accent:#FD963A;--on-accent:#2B1709;--card:#36200F;color-scheme:dark}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Futura Std","Futura","Avenir Next","Helvetica Neue",system-ui,sans-serif;padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:760px;margin:0 auto}
-h1,h2,h3{text-transform:lowercase;font-family:"Boston Angel","Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 "Futura Std","Futura","Avenir Next","Helvetica Neue",system-ui,sans-serif;padding-bottom:64px}
+.wrap{max-width:780px;margin:0 auto;padding-inline:var(--pad)}
+h1,h2,h3{text-transform:lowercase;font-family:"Boston Angel","Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
 p{margin:0 0 10px}
-.logo-m,.logo-c{display:block;width:120px;height:auto}
-.logo-c{display:none}
-@media (prefers-color-scheme:dark){.logo-m{display:none}.logo-c{display:block}}
-header.top{padding-block:28px 22px}
-header.top h1{font-size:42px;margin-top:24px}
-header.top .tagline{margin:10px 0 0;color:var(--soft);font-size:17px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.chip{display:inline-block;padding:7px 14px;border-radius:99px;background:var(--bg2);font-weight:500;font-size:14px;letter-spacing:.02em}
-.chip.v{background:var(--accent);color:var(--on-accent)}
-nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+img{display:block;max-width:100%}
+
+.hero{position:relative;min-height:min(86vh,720px);display:flex;flex-direction:column;justify-content:space-between;color:#EFE6DA;background:#2B1709 url("fotos/tallinn1.jpg") center 35%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,23,9,.55) 0%,rgba(43,23,9,.15) 38%,rgba(43,23,9,.82) 100%)}
+.hero>*{position:relative}
+.hero .top{max-width:780px;width:100%;margin:0 auto;padding:26px var(--pad) 0}
+.hero .top img{width:112px;height:auto}
+.hero .bottom{max-width:780px;width:100%;margin:0 auto;padding:0 var(--pad) 40px}
+.hero .kicker{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;margin-bottom:12px}
+.hero h1{font-size:clamp(40px,9vw,68px);line-height:1.02}
+.hero .tagline{margin:16px 0 0;font-size:18px;font-weight:300;max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-block;padding:7px 14px;border-radius:99px;background:rgba(239,230,218,.18);border:1px solid rgba(239,230,218,.45);font-weight:500;font-size:14px;letter-spacing:.02em}
+.chip.v{background:var(--accent);border-color:var(--accent);color:#2B1709}
+
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin-inline:calc(-1*var(--pad));padding-inline:var(--pad);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav.tabs a{flex:none;color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;padding:13px 10px;border-bottom:2px solid transparent;margin-bottom:-1px}
 nav.tabs a:hover{color:var(--fg);border-bottom-color:var(--accent)}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-section{padding-top:44px;scroll-margin-top:56px}
-section>h2{font-size:32px;margin-bottom:8px}
-section>.lead{margin:0 0 20px;color:var(--soft);font-size:17px}
+
+section{padding-top:56px;scroll-margin-top:56px}
+section>h2{font-size:38px;margin-bottom:10px}
+section>.lead{margin:0 0 22px;color:var(--soft);font-size:18px}
+.quote{margin:48px 0 0;padding:34px 0;border-block:1px solid var(--line);text-align:center}
+.quote p{font:400 clamp(26px,5.4vw,36px)/1.15 "Boston Angel","Cormorant Garamond",Georgia,serif;text-transform:lowercase;text-wrap:balance;margin:0}
+.quote span{display:block;margin-top:14px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
 .grid{display:grid;gap:12px}
-.box{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.box h3{font-size:22px;margin-bottom:6px}
+.box{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--card)}
+.box h3{font-size:23px;margin-bottom:6px}
 .box p{margin:0;color:var(--soft);font-size:15.5px}
 .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin-bottom:10px;background:var(--bg2);color:var(--fg)}
 .tag.a{background:var(--accent);color:var(--on-accent)}
 .tag.b{background:var(--salva);color:#3B2410}
-.stop{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:18px 0;border-top:1px solid var(--line)}
-.stop:last-of-type{border-bottom:1px solid var(--line)}
-.nn{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
-.nn b{font:400 40px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums}
-.nn i{font-style:normal;font-size:12px;color:var(--soft);margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
-.stop h3{font-size:25px;margin-bottom:2px}
-.when{font-size:13px;color:var(--soft);letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
-.stop p{margin:0 0 8px;color:var(--soft);font-size:15.5px}
-.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.pill{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+
+.stop{margin-top:30px}
+.stop figure{margin:0 0 14px;border-radius:20px;overflow:hidden;position:relative;background:var(--bg2)}
+.stop figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.stop figure .nn{position:absolute;left:14px;bottom:14px;background:rgba(43,23,9,.72);color:#EFE6DA;border-radius:14px;padding:8px 14px;line-height:1;display:flex;align-items:baseline;gap:8px}
+.stop figure .nn b{font:400 34px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums}
+.stop figure .nn i{font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.stop h3{font-size:32px;margin-bottom:2px}
+.when{font-size:13px;color:var(--soft);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.stop p{margin:0 0 8px;color:var(--soft);font-size:16.5px}
+.stop p.big{color:var(--fg);font-size:18px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pill{font-size:13px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
 .pill.t{background:var(--bg2);border-color:var(--bg2)}
-.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 18px}
-.sum div{background:var(--bg2);border-radius:12px;padding:12px 14px}
-.sum b{display:block;font:400 30px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums;line-height:1.05}
+.stop.compact{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:start;padding-top:20px;margin-top:20px;border-top:1px solid var(--line)}
+.stop.compact figure{margin:0;border-radius:16px}
+.stop.compact figure img{aspect-ratio:1/1}
+.stop.compact figure .nn{left:8px;bottom:8px;padding:5px 9px;border-radius:10px}
+.stop.compact figure .nn b{font-size:22px}
+.stop.compact figure .nn i{display:none}
+.stop.compact h3{font-size:27px}
+.stop.compact p{font-size:15.5px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 6px}
+.sum div{background:var(--bg2);border-radius:14px;padding:12px 14px}
+.sum b{display:block;font:400 32px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums;line-height:1.05}
 .sum span{font-size:13.5px;color:var(--soft)}
 table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -64,12 +85,12 @@ th{font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercas
 tr:last-child td{border-bottom:0}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .scroll{overflow-x:auto}
-.leg{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 16px;display:grid;gap:4px}
-.leg .route{font:400 22px "Boston Angel","Cormorant Garamond",Georgia,serif;text-transform:lowercase}
+.leg{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;display:grid;gap:4px}
+.leg .route{font:400 23px "Boston Angel","Cormorant Garamond",Georgia,serif;text-transform:lowercase}
 .leg .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13.5px;color:var(--soft)}
 .leg .meta b{font-weight:500;color:var(--fg)}
 .leg p{margin:2px 0 0;color:var(--soft);font-size:15px}
-.sub{font:500 13px "Futura Std","Futura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin:28px 0 10px}
+.sub{font:500 13px "Futura Std","Futura",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin:30px 0 10px}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .list li{padding-left:18px;position:relative;font-size:15.5px}
 .list li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
@@ -79,29 +100,35 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .todo b{font-weight:600}
 .todo span{display:block;color:var(--soft);font-size:15px;margin-top:2px}
 .note{font-size:14px;color:var(--soft);margin-top:14px}
-.warn{border:1px solid var(--line);border-left:0;border-radius:14px;background:var(--bg2);padding:18px}
-.warn h3{font-size:24px;margin-bottom:8px}
+.warn{border-radius:18px;background:var(--bg2);overflow:hidden}
+.warn figure{margin:0}
+.warn figure img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 18%}
+.warn .in{padding:20px}
+.warn h3{font-size:26px;margin-bottom:8px}
 footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:grid;justify-items:center;gap:12px;text-align:center;color:var(--soft);font-size:13.5px}
 footer .stamp-m,footer .stamp-c{width:64px;height:auto}
 footer .stamp-c{display:none}
 @media (prefers-color-scheme:dark){footer .stamp-m{display:none}footer .stamp-c{display:block}}
-@media (max-width:520px){header.top h1{font-size:34px}.stop{grid-template-columns:52px minmax(0,1fr);gap:10px}.sum b{font-size:25px}}
+@media (max-width:520px){section>h2{font-size:33px}.stop h3{font-size:29px}.sum b{font-size:26px}.stop.compact{grid-template-columns:84px minmax(0,1fr);gap:12px}.hero .tagline{font-size:17px}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<header class="top">
-  <img class="logo-m" src="logo-cacau.png" alt="aflora">
-  <img class="logo-c" src="logo-creme.png" alt="aflora">
-  <h1>sandro e alessandro, europa da guerra fria</h1>
-  <p class="tagline">a primeira versão do macro roteiro, em duas opções, com a logística entre as cidades.</p>
-  <div class="chips">
-    <span class="chip">outubro e novembro de 2027</span>
-    <span class="chip">2 viajantes</span>
-    <span class="chip v">v1 para conversar</span>
+<header class="hero">
+  <div class="top"><img src="logo-creme.png" alt="aflora"></div>
+  <div class="bottom">
+    <div class="kicker">sandro e alessandro · outubro e novembro de 2027</div>
+    <h1>europa da guerra fria</h1>
+    <p class="tagline">vinte dias pelo outro lado do muro: torres góticas, salões dourados, museus de espionagem e cidades que ainda guardam o século vinte no ar.</p>
+    <div class="chips">
+      <span class="chip">20 dias</span>
+      <span class="chip">2 viajantes</span>
+      <span class="chip v">v1 para conversar</span>
+    </div>
   </div>
 </header>
+
+<div class="wrap">
 
 <nav class="tabs" aria-label="seções">
   <a href="#ideia">a ideia</a>
@@ -114,12 +141,16 @@ footer .stamp-c{display:none}
 
 <section id="ideia">
   <h2>a ideia</h2>
-  <p class="lead">poucas bases fixas, com bate-volta para as cidades menores. assim vocês desfazem a mala só uma vez por cidade e o ritmo fica calmo, do jeito que vocês pediram.</p>
-  <div class="grid">
+  <p class="lead">uma viagem lenta, com poucas bases e bate-volta para as cidades menores. vocês desfazem a mala uma vez por cidade, e o dia respira entre um museu, um café e uma noite de música.</p>
+
+  <div class="quote"><p>da atmosfera sombria à música em um salão dourado, tudo no mesmo mapa.</p><span>o espírito do roteiro</span></div>
+
+  <div class="grid" style="margin-top:28px">
     <div class="box"><h3>o que ouvimos de vocês</h3><p>atmosfera bonita e sombria, guerra fria e espionagem, arte e arquitetura, centros históricos e mercados. dois ou três programas por dia, com tempo livre no meio. passeios em grupo com guia são bem-vindos.</p></div>
-    <div class="box"><h3>o que mudou na lista</h3><p>düsseldorf saiu, porque não conversa com o tema. a transilvânia também saiu desta versão para a viagem caber no tempo. tallinn ficou mais curta, porque a cidade velha é compacta. o castelo de bran fica em aberto, veja as perguntas no fim.</p></div>
+    <div class="box"><h3>o que mudou na lista</h3><p>düsseldorf saiu, porque não conversa com o tema. a transilvânia também saiu desta versão para a viagem caber nos 20 dias. tallinn ficou mais curta, porque a cidade velha é compacta. o castelo de bran fica em aberto, veja as perguntas no fim.</p></div>
     <div class="box"><h3>o que é um macro roteiro</h3><p>é a visão logística: quantas noites em cada base e como a gente se move entre elas. o dia a dia, com cada passeio, vem depois que vocês escolherem o desenho.</p></div>
   </div>
+
   <div class="sub">as duas opções lado a lado</div>
   <div class="scroll">
   <table>
@@ -133,83 +164,93 @@ footer .stamp-c{display:none}
     <tr><td><b>total</b></td><td class="n"><b>18 noites</b></td><td class="n"><b>18 noites</b></td></tr>
   </table>
   </div>
-  <p class="note">cerca de 20 a 21 dias porta a porta, contando os voos de ida e volta. se o Alessandro ficar só 15 a 16 dias, a gente faz um recorte: tallinn, berlim, praga e viena.</p>
+  <p class="note">os 20 dias contam os voos de ida e volta.</p>
 </section>
 
 <section id="opcao-a">
   <span class="tag a">opção a</span>
   <h2>com moscou</h2>
-  <p class="lead">segue de norte a sul pela europa central e termina em moscou, o coração da guerra fria.</p>
-  <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>6</b><span>bases</span></div><div><b>20 a 21</b><span>dias porta a porta</span></div></div>
+  <p class="lead">de norte a sul pela europa central, terminando em moscou, o coração da guerra fria.</p>
+  <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>6</b><span>bases</span></div><div><b>20</b><span>dias de viagem</span></div></div>
 
-  <div class="stop"><div class="nn"><b>2</b><i>noites</i></div><div>
+  <article class="stop">
+    <figure><img src="fotos/tallinn1.jpg" alt="telhados vermelhos da cidade velha de tallinn ao entardecer" loading="lazy" style="object-position:center 40%"><div class="nn"><b>2</b><i>noites</i></div></figure>
     <h3>tallinn</h3><div class="when">dias 2 a 4 · chegada pela estônia</div>
-    <p>cidade velha medieval e museu da kgb. é pequena, então duas noites bastam, com calma para andar sem pressa.</p>
+    <p class="big">uma cidade de conto de fadas medieval, com sotaque soviético.</p>
+    <p>telhados vermelhos, torres góticas e vielas de pedra. a poucos passos, o museu da kgb conta o outro lado da história. é pequena, então duas noites bastam para andar sem pressa.</p>
     <div class="pills"><span class="pill">cidade velha</span><span class="pill">museu da kgb</span><span class="pill t">opcional: lahemaa ou tartu</span></div>
-  </div></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>4</b><i>noites</i></div><div>
+  <article class="stop">
+    <figure><img src="fotos/berlim1.jpg" alt="portão de brandemburgo com a quadriga, em berlim" loading="lazy" style="object-position:center 30%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <h3>berlim</h3><div class="when">dias 4 a 8</div>
-    <p>a base mais forte do tema: stasi, o muro e a cidade dividida. dá espaço para um concerto no konzerthaus e uma sessão no cinema histórico.</p>
-    <div class="pills"><span class="pill">museu da stasi</span><span class="pill">konzerthaus</span><span class="pill">cinema histórico</span><span class="pill t">bate-volta: potsdam</span><span class="pill t">bate-volta: dresden</span><span class="pill t">bate-volta: sachsenhausen</span></div>
-  </div></div>
+    <p class="big">a cidade que já foi cortada ao meio e ainda carrega as marcas.</p>
+    <p>uma tarde de stasi, uma noite de konzerthaus: a história pesada e a música no mesmo dia. sobra espaço para uma sessão no cinema histórico e para um bate-volta a potsdam, dresden ou sachsenhausen.</p>
+    <div class="pills"><span class="pill">museu da stasi</span><span class="pill">konzerthaus</span><span class="pill">cinema histórico</span><span class="pill t">potsdam</span><span class="pill t">dresden</span><span class="pill t">sachsenhausen</span></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>4</b><i>noites</i></div><div>
+  <article class="stop">
+    <figure><img src="fotos/praga1.jpg" alt="vista dos telhados de praga ao nascer do sol, com torres góticas ao fundo" loading="lazy" style="object-position:center 42%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <h3>praga</h3><div class="when">dias 8 a 12</div>
-    <p>catedral de são vito, biblioteca, e a noite no hotel que foi mosteiro. museu kafka também fica aqui.</p>
-    <div class="pills"><span class="pill">catedral de são vito</span><span class="pill">biblioteca</span><span class="pill">hotel-mosteiro</span><span class="pill">museu kafka</span><span class="pill t">bate-volta: kutná hora</span><span class="pill t">bate-volta: terezín</span></div>
-  </div></div>
+    <p class="big">torres góticas, telhados cor de telha e uma luz que muda a cada hora.</p>
+    <p>a catedral de são vito domina o horizonte. à noite, o hotel que já foi mosteiro. de dia, uma biblioteca que parece cenário de filme e o museu kafka. kutná hora e terezín ficam a um bate-volta de distância.</p>
+    <div class="pills"><span class="pill">catedral de são vito</span><span class="pill">biblioteca</span><span class="pill">hotel-mosteiro</span><span class="pill">museu kafka</span><span class="pill t">kutná hora</span><span class="pill t">terezín</span></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>3</b><i>noites</i></div><div>
+  <article class="stop">
+    <figure><img src="fotos/viena1.jpg" alt="torres góticas e telhados verdes no centro de viena" loading="lazy" style="object-position:center 40%"><div class="nn"><b>3</b><i>noites</i></div></figure>
     <h3>viena</h3><div class="when">dias 12 a 15</div>
-    <p>o beijo, de klimt, e uma noite de música. um bate-volta a bratislava mostra o lado da cortina de ferro.</p>
-    <div class="pills"><span class="pill">o beijo, de klimt</span><span class="pill">concerto ou ópera</span><span class="pill t">bate-volta: bratislava</span></div>
-  </div></div>
+    <p class="big">o império em forma de cidade.</p>
+    <p>salões dourados, café sem pressa e uma noite de ópera ou concerto. o beijo, de klimt, é o encontro que vale a viagem inteira. um bate-volta a bratislava mostra o lado da cortina de ferro.</p>
+    <div class="pills"><span class="pill">o beijo, de klimt</span><span class="pill">concerto ou ópera</span><span class="pill t">bratislava</span></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>2</b><i>noites</i></div><div>
+  <article class="stop">
+    <figure><img src="fotos/budapeste1.jpg" alt="parlamento húngaro às margens do danúbio, em budapeste" loading="lazy" style="object-position:center 55%"><div class="nn"><b>2</b><i>noites</i></div></figure>
     <h3>budapeste</h3><div class="when">dias 15 a 17</div>
-    <p>uma parada tranquila, sem bate-volta, para o ritmo respirar antes de moscou.</p>
-  </div></div>
+    <p class="big">o danúbio, uma pausa elegante.</p>
+    <p>duas noites tranquilas, sem bate-volta, para o ritmo respirar antes de moscou.</p>
+  </article>
 
-  <div class="stop"><div class="nn"><b>3</b><i>noites</i></div><div>
-    <h3>moscou</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20 a 21</div>
-    <p>museu do gulag, bunker da guerra fria e o metrô. leia a seção "sobre moscou" antes de decidir.</p>
+  <article class="stop">
+    <figure><img src="fotos/moscou1.jpg" alt="cúpulas coloridas da catedral de são basílio, em moscou" loading="lazy" style="object-position:center 22%"><div class="nn"><b>3</b><i>noites</i></div></figure>
+    <h3>moscou</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20</div>
+    <p class="big">o fim da viagem do outro lado do muro.</p>
+    <p>cúpulas coloridas na praça vermelha, o silêncio de um bunker da guerra fria e um metrô que parece palácio. leia a seção "sobre moscou" antes de decidir.</p>
     <div class="pills"><span class="pill">museu do gulag</span><span class="pill">bunker da guerra fria</span><span class="pill">metrô</span><span class="pill t">a confirmar</span></div>
-  </div></div>
+  </article>
 </section>
 
 <section id="opcao-b">
   <span class="tag b">opção b</span>
   <h2>sem moscou</h2>
   <p class="lead">as mesmas cidades, com um dia a mais em berlim e em viena e mais folga em budapeste. a viagem termina em budapeste.</p>
-  <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>5</b><span>bases</span></div><div><b>20 a 21</b><span>dias porta a porta</span></div></div>
+  <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>5</b><span>bases</span></div><div><b>20</b><span>dias de viagem</span></div></div>
 
-  <div class="stop"><div class="nn"><b>2</b><i>noites</i></div><div>
-    <h3>tallinn</h3><div class="when">dias 2 a 4</div>
-    <p>igual à opção a: cidade velha e museu da kgb.</p>
-  </div></div>
+  <article class="stop compact">
+    <figure><img src="fotos/tallinn1.jpg" alt="telhados de tallinn" loading="lazy"><div class="nn"><b>2</b><i>noites</i></div></figure>
+    <div><h3>tallinn</h3><div class="when">dias 2 a 4</div><p>igual à opção a: cidade velha e museu da kgb.</p></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>5</b><i>noites</i></div><div>
-    <h3>berlim</h3><div class="when">dias 4 a 9</div>
-    <p>com o dia extra, dresden e potsdam ficam em dias separados, sem correria.</p>
-    <div class="pills"><span class="pill">museu da stasi</span><span class="pill">konzerthaus</span><span class="pill">cinema histórico</span><span class="pill t">potsdam</span><span class="pill t">dresden</span><span class="pill t">sachsenhausen</span></div>
-  </div></div>
+  <article class="stop compact">
+    <figure><img src="fotos/berlim1.jpg" alt="portão de brandemburgo" loading="lazy"><div class="nn"><b>5</b><i>noites</i></div></figure>
+    <div><h3>berlim</h3><div class="when">dias 4 a 9</div><p>com o dia extra, dresden e potsdam ficam em dias separados, sem correria.</p></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>4</b><i>noites</i></div><div>
-    <h3>praga</h3><div class="when">dias 9 a 13</div>
-    <p>igual à opção a.</p>
-  </div></div>
+  <article class="stop compact">
+    <figure><img src="fotos/praga1.jpg" alt="telhados de praga" loading="lazy" style="object-position:center 42%"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <div><h3>praga</h3><div class="when">dias 9 a 13</div><p>igual à opção a.</p></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>4</b><i>noites</i></div><div>
-    <h3>viena</h3><div class="when">dias 13 a 17</div>
-    <p>com o dia extra, dá para bratislava ou para o vale do wachau, com calma.</p>
-    <div class="pills"><span class="pill">o beijo, de klimt</span><span class="pill">concerto ou ópera</span><span class="pill t">bratislava</span><span class="pill t">wachau</span></div>
-  </div></div>
+  <article class="stop compact">
+    <figure><img src="fotos/viena1.jpg" alt="centro de viena" loading="lazy"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <div><h3>viena</h3><div class="when">dias 13 a 17</div><p>com o dia extra, dá para bratislava ou para o vale do wachau, com calma.</p></div>
+  </article>
 
-  <div class="stop"><div class="nn"><b>3</b><i>noites</i></div><div>
-    <h3>budapeste</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20 a 21</div>
-    <p>três noites para fechar a viagem com calma, e o voo de volta sai daqui.</p>
-  </div></div>
+  <article class="stop compact">
+    <figure><img src="fotos/budapeste1.jpg" alt="parlamento de budapeste" loading="lazy"><div class="nn"><b>3</b><i>noites</i></div></figure>
+    <div><h3>budapeste</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20</div><p>três noites para fechar a viagem com calma, e o voo de volta sai daqui.</p></div>
+  </article>
   <p class="note">se o castelo de bran for essencial para vocês, dá para trocar 2 noites de budapeste por 2 noites em brașov e voltar ao brasil saindo de bucareste.</p>
 </section>
 
@@ -227,7 +268,7 @@ footer .stamp-c{display:none}
       <p>é o único trecho em que o avião ganha do trem. a gente sai de manhã para chegar a berlim com a tarde livre.</p></div>
     <div class="leg"><div class="route">berlim para praga</div>
       <div class="meta"><b>trem</b><span>cerca de 4h</span></div>
-      <p>trem diurno, com assento reservado, passando pelo vale do elba. o trecho mais bonito da viagem de trem, e a mala despachada fica no mesmo vagão.</p></div>
+      <p>trem diurno, com assento reservado, passando pelo vale do elba. um dos trechos de trem mais bonitos da viagem.</p></div>
     <div class="leg"><div class="route">praga para viena</div>
       <div class="meta"><b>trem</b><span>cerca de 4h</span></div>
       <p>trem diurno, com assento reservado. uma boa hora para ler sobre a cidade que vem pela frente.</p></div>
@@ -266,6 +307,8 @@ footer .stamp-c{display:none}
   <h2>sobre moscou</h2>
   <p class="lead">dá para incluir, mas é uma decisão que pede mais cuidado do que as outras cidades. por isso ela só aparece na opção a.</p>
   <div class="warn">
+    <figure><img src="fotos/moscou1.jpg" alt="catedral de são basílio, em moscou" loading="lazy"></figure>
+    <div class="in">
     <h3>o que a gente já sabe</h3>
     <ul class="list">
       <li><b>visto:</b> segundo as informações que levantamos, brasileiros com passaporte comum estão isentos para turismo, por até 90 dias a cada 180. a gente confirma na fonte oficial antes de qualquer reserva.</li>
@@ -276,6 +319,7 @@ footer .stamp-c{display:none}
       <li><b>cautela:</b> o itamaraty recomenda grau moderado de cautela. o cenário pode mudar até outubro de 2027.</li>
       <li><b>situação profissional:</b> vale cada um checar se o seu trabalho pede alguma comunicação ou autorização para viajar ao país.</li>
     </ul>
+    </div>
   </div>
   <p class="note">a opção b não depende de nada disso. se vocês preferirem, moscou pode ficar para uma outra viagem.</p>
 </section>
@@ -284,11 +328,10 @@ footer .stamp-c{display:none}
   <h2>o que falta decidir</h2>
   <p class="lead">com essas respostas, a gente fecha o desenho e começa a pesquisar voos e hotéis.</p>
   <ol class="todo">
-    <li><div class="n">1</div><div><b>quantos dias cada um consegue ficar</b><span>15 ou 20 dias, e se voltam juntos ou separados.</span></div></li>
-    <li><div class="n">2</div><div><b>moscou entra ou não</b><span>opção a ou opção b, depois de ler a seção acima.</span></div></li>
-    <li><div class="n">3</div><div><b>castelo de bran</b><span>vale manter com 2 noites em brașov, no lugar de parte de budapeste?</span></div></li>
-    <li><div class="n">4</div><div><b>chegada por tallinn</b><span>topam começar a viagem pela estônia, com um voo próprio para lá?</span></div></li>
-    <li><div class="n">5</div><div><b>mês da viagem</b><span>outubro ou novembro. o clima e a luz mudam bastante, e isso ajuda a escolher a ordem das cidades.</span></div></li>
+    <li><div class="n">1</div><div><b>moscou entra ou não</b><span>opção a ou opção b, depois de ler a seção acima.</span></div></li>
+    <li><div class="n">2</div><div><b>castelo de bran</b><span>vale manter com 2 noites em brașov, no lugar de parte de budapeste?</span></div></li>
+    <li><div class="n">3</div><div><b>chegada por tallinn</b><span>topam começar a viagem pela estônia, com um voo próprio para lá?</span></div></li>
+    <li><div class="n">4</div><div><b>mês da viagem</b><span>outubro ou novembro. o clima e a luz mudam bastante, e isso ajuda a escolher a ordem das cidades.</span></div></li>
   </ol>
   <p class="note">próximo passo da aflora: pesquisar voos para outubro e novembro de 2027, confirmar os trens e voltar com a v2 já com datas.</p>
 </section>
@@ -296,7 +339,7 @@ footer .stamp-c{display:none}
 <footer>
   <img class="stamp-m" src="carimbo-01.png" alt="">
   <img class="stamp-c" src="carimbo-01-creme.png" alt="">
-  <span>aflora travel design · rotas, tempos e condições sujeitos à confirmação até a reserva.</span>
+  <span>aflora travel design · rotas, tempos e condições sujeitos à confirmação até a reserva. fotos: pexels.</span>
 </footer>
 
 </div>
