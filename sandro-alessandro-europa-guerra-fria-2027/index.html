@@ -22,7 +22,7 @@ h1,h2,h3{text-transform:lowercase;font-family:"Boston Angel","Cormorant Garamond
 p{margin:0 0 10px}
 img{display:block;max-width:100%}
 
-.hero{position:relative;min-height:min(86vh,720px);display:flex;flex-direction:column;justify-content:space-between;color:#EFE6DA;background:#2B1709 url("fotos/tallinn1.jpg") center 35%/cover no-repeat}
+.hero{position:relative;min-height:min(86vh,720px);display:flex;flex-direction:column;justify-content:space-between;color:#EFE6DA;background:#2B1709 url("fotos/tallinn-hero.jpg") center 40%/cover no-repeat}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,23,9,.55) 0%,rgba(43,23,9,.15) 38%,rgba(43,23,9,.82) 100%)}
 .hero>*{position:relative}
 .hero .top{max-width:780px;width:100%;margin:0 auto;padding:26px var(--pad) 0}
@@ -46,6 +46,9 @@ section>.lead{margin:0 0 22px;color:var(--soft);font-size:18px}
 .quote{margin:48px 0 0;padding:34px 0;border-block:1px solid var(--line);text-align:center}
 .quote p{font:400 clamp(26px,5.4vw,36px)/1.15 "Boston Angel","Cormorant Garamond",Georgia,serif;text-transform:lowercase;text-wrap:balance;margin:0}
 .quote span{display:block;margin-top:14px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:28px}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.strip+.cap{font-size:13px;color:var(--soft);letter-spacing:.06em;text-transform:uppercase;margin:10px 0 0;text-align:center}
 .grid{display:grid;gap:12px}
 .box{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--card)}
 .box h3{font-size:23px;margin-bottom:6px}
@@ -102,7 +105,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .note{font-size:14px;color:var(--soft);margin-top:14px}
 .warn{border-radius:18px;background:var(--bg2);overflow:hidden}
 .warn figure{margin:0}
-.warn figure img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 18%}
+.warn figure img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 55%}
 .warn .in{padding:20px}
 .warn h3{font-size:26px;margin-bottom:8px}
 footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:grid;justify-items:center;gap:12px;text-align:center;color:var(--soft);font-size:13.5px}
@@ -145,6 +148,13 @@ footer .stamp-c{display:none}
 
   <div class="quote"><p>da atmosfera sombria à música em um salão dourado, tudo no mesmo mapa.</p><span>o espírito do roteiro</span></div>
 
+  <div class="strip">
+    <img src="fotos/atm1.jpg" alt="torre de tv de berlim sob nuvens pesadas" loading="lazy" style="object-position:center 30%">
+    <img src="fotos/atm2.jpg" alt="fachada de concreto brutalista com janelas escuras" loading="lazy">
+    <img src="fotos/atm3.jpg" alt="ponte carlos em praga, à noite, com neblina e lampiões" loading="lazy" style="object-position:center 60%">
+  </div>
+  <p class="cap">atmosfera sombria, concreto e névoa</p>
+
   <div class="grid" style="margin-top:28px">
     <div class="box"><h3>o que ouvimos de vocês</h3><p>atmosfera bonita e sombria, guerra fria e espionagem, arte e arquitetura, centros históricos e mercados. dois ou três programas por dia, com tempo livre no meio. passeios em grupo com guia são bem-vindos.</p></div>
     <div class="box"><h3>o que mudou na lista</h3><p>düsseldorf saiu, porque não conversa com o tema. a transilvânia também saiu desta versão para a viagem caber nos 20 dias. tallinn ficou mais curta, porque a cidade velha é compacta. o castelo de bran fica em aberto, veja as perguntas no fim.</p></div>
@@ -174,7 +184,7 @@ footer .stamp-c{display:none}
   <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>6</b><span>bases</span></div><div><b>20</b><span>dias de viagem</span></div></div>
 
   <article class="stop">
-    <figure><img src="fotos/tallinn1.jpg" alt="telhados vermelhos da cidade velha de tallinn ao entardecer" loading="lazy" style="object-position:center 40%"><div class="nn"><b>2</b><i>noites</i></div></figure>
+    <figure><img src="fotos/tallinn.jpg" alt="cidade velha de tallinn no outono, vista do alto, com torres e telhados vermelhos" loading="lazy" style="object-position:center 38%"><div class="nn"><b>2</b><i>noites</i></div></figure>
     <h3>tallinn</h3><div class="when">dias 2 a 4 · chegada pela estônia</div>
     <p class="big">uma cidade de conto de fadas medieval, com sotaque soviético.</p>
     <p>telhados vermelhos, torres góticas e vielas de pedra. a poucos passos, o museu da kgb conta o outro lado da história. é pequena, então duas noites bastam para andar sem pressa.</p>
@@ -182,7 +192,7 @@ footer .stamp-c{display:none}
   </article>
 
   <article class="stop">
-    <figure><img src="fotos/berlim1.jpg" alt="portão de brandemburgo com a quadriga, em berlim" loading="lazy" style="object-position:center 30%"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <figure><img src="fotos/berlim.jpg" alt="mural do beijo fraterno no muro de berlim, na east side gallery" loading="lazy" style="object-position:center 40%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <h3>berlim</h3><div class="when">dias 4 a 8</div>
     <p class="big">a cidade que já foi cortada ao meio e ainda carrega as marcas.</p>
     <p>uma tarde de stasi, uma noite de konzerthaus: a história pesada e a música no mesmo dia. sobra espaço para uma sessão no cinema histórico e para um bate-volta a potsdam, dresden ou sachsenhausen.</p>
@@ -190,7 +200,7 @@ footer .stamp-c{display:none}
   </article>
 
   <article class="stop">
-    <figure><img src="fotos/praga1.jpg" alt="vista dos telhados de praga ao nascer do sol, com torres góticas ao fundo" loading="lazy" style="object-position:center 42%"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <figure><img src="fotos/praga.jpg" alt="torres góticas de praga emergindo da névoa" loading="lazy" style="object-position:center 22%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <h3>praga</h3><div class="when">dias 8 a 12</div>
     <p class="big">torres góticas, telhados cor de telha e uma luz que muda a cada hora.</p>
     <p>a catedral de são vito domina o horizonte. à noite, o hotel que já foi mosteiro. de dia, uma biblioteca que parece cenário de filme e o museu kafka. kutná hora e terezín ficam a um bate-volta de distância.</p>
@@ -198,7 +208,7 @@ footer .stamp-c{display:none}
   </article>
 
   <article class="stop">
-    <figure><img src="fotos/viena1.jpg" alt="torres góticas e telhados verdes no centro de viena" loading="lazy" style="object-position:center 40%"><div class="nn"><b>3</b><i>noites</i></div></figure>
+    <figure><img src="fotos/viena.jpg" alt="ópera estatal de viena iluminada ao anoitecer" loading="lazy" style="object-position:center 50%"><div class="nn"><b>3</b><i>noites</i></div></figure>
     <h3>viena</h3><div class="when">dias 12 a 15</div>
     <p class="big">o império em forma de cidade.</p>
     <p>salões dourados, café sem pressa e uma noite de ópera ou concerto. o beijo, de klimt, é o encontro que vale a viagem inteira. um bate-volta a bratislava mostra o lado da cortina de ferro.</p>
@@ -206,14 +216,14 @@ footer .stamp-c{display:none}
   </article>
 
   <article class="stop">
-    <figure><img src="fotos/budapeste1.jpg" alt="parlamento húngaro às margens do danúbio, em budapeste" loading="lazy" style="object-position:center 55%"><div class="nn"><b>2</b><i>noites</i></div></figure>
+    <figure><img src="fotos/budapeste.jpg" alt="ponte das correntes e castelo iluminados à noite, em budapeste" loading="lazy" style="object-position:center 50%"><div class="nn"><b>2</b><i>noites</i></div></figure>
     <h3>budapeste</h3><div class="when">dias 15 a 17</div>
     <p class="big">o danúbio, uma pausa elegante.</p>
     <p>duas noites tranquilas, sem bate-volta, para o ritmo respirar antes de moscou.</p>
   </article>
 
   <article class="stop">
-    <figure><img src="fotos/moscou1.jpg" alt="cúpulas coloridas da catedral de são basílio, em moscou" loading="lazy" style="object-position:center 22%"><div class="nn"><b>3</b><i>noites</i></div></figure>
+    <figure><img src="fotos/moscou.jpg" alt="catedral de são basílio iluminada à noite, na praça vermelha" loading="lazy" style="object-position:center 40%"><div class="nn"><b>3</b><i>noites</i></div></figure>
     <h3>moscou</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20</div>
     <p class="big">o fim da viagem do outro lado do muro.</p>
     <p>cúpulas coloridas na praça vermelha, o silêncio de um bunker da guerra fria e um metrô que parece palácio. leia a seção "sobre moscou" antes de decidir.</p>
@@ -228,27 +238,27 @@ footer .stamp-c{display:none}
   <div class="sum"><div><b>18</b><span>noites de hotel</span></div><div><b>5</b><span>bases</span></div><div><b>20</b><span>dias de viagem</span></div></div>
 
   <article class="stop compact">
-    <figure><img src="fotos/tallinn1.jpg" alt="telhados de tallinn" loading="lazy"><div class="nn"><b>2</b><i>noites</i></div></figure>
+    <figure><img src="fotos/tallinn.jpg" alt="cidade velha de tallinn" loading="lazy" style="object-position:center 40%"><div class="nn"><b>2</b><i>noites</i></div></figure>
     <div><h3>tallinn</h3><div class="when">dias 2 a 4</div><p>igual à opção a: cidade velha e museu da kgb.</p></div>
   </article>
 
   <article class="stop compact">
-    <figure><img src="fotos/berlim1.jpg" alt="portão de brandemburgo" loading="lazy"><div class="nn"><b>5</b><i>noites</i></div></figure>
+    <figure><img src="fotos/berlim.jpg" alt="muro de berlim" loading="lazy" style="object-position:35% 40%"><div class="nn"><b>5</b><i>noites</i></div></figure>
     <div><h3>berlim</h3><div class="when">dias 4 a 9</div><p>com o dia extra, dresden e potsdam ficam em dias separados, sem correria.</p></div>
   </article>
 
   <article class="stop compact">
-    <figure><img src="fotos/praga1.jpg" alt="telhados de praga" loading="lazy" style="object-position:center 42%"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <figure><img src="fotos/praga.jpg" alt="praga na névoa" loading="lazy" style="object-position:center 22%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <div><h3>praga</h3><div class="when">dias 9 a 13</div><p>igual à opção a.</p></div>
   </article>
 
   <article class="stop compact">
-    <figure><img src="fotos/viena1.jpg" alt="centro de viena" loading="lazy"><div class="nn"><b>4</b><i>noites</i></div></figure>
+    <figure><img src="fotos/viena.jpg" alt="ópera de viena" loading="lazy" style="object-position:center 50%"><div class="nn"><b>4</b><i>noites</i></div></figure>
     <div><h3>viena</h3><div class="when">dias 13 a 17</div><p>com o dia extra, dá para bratislava ou para o vale do wachau, com calma.</p></div>
   </article>
 
   <article class="stop compact">
-    <figure><img src="fotos/budapeste1.jpg" alt="parlamento de budapeste" loading="lazy"><div class="nn"><b>3</b><i>noites</i></div></figure>
+    <figure><img src="fotos/budapeste.jpg" alt="ponte das correntes, em budapeste" loading="lazy" style="object-position:55% 50%"><div class="nn"><b>3</b><i>noites</i></div></figure>
     <div><h3>budapeste</h3><div class="when">dias 17 a 20 · volta ao brasil no dia 20</div><p>três noites para fechar a viagem com calma, e o voo de volta sai daqui.</p></div>
   </article>
   <p class="note">se o castelo de bran for essencial para vocês, dá para trocar 2 noites de budapeste por 2 noites em brașov e voltar ao brasil saindo de bucareste.</p>
@@ -307,7 +317,7 @@ footer .stamp-c{display:none}
   <h2>sobre moscou</h2>
   <p class="lead">dá para incluir, mas é uma decisão que pede mais cuidado do que as outras cidades. por isso ela só aparece na opção a.</p>
   <div class="warn">
-    <figure><img src="fotos/moscou1.jpg" alt="catedral de são basílio, em moscou" loading="lazy"></figure>
+    <figure><img src="fotos/moscou-metro.jpg" alt="estação de metrô de moscou, com lustres e arcos de mármore" loading="lazy"></figure>
     <div class="in">
     <h3>o que a gente já sabe</h3>
     <ul class="list">
