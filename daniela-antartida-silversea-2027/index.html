@@ -128,6 +128,37 @@ details[open] summary::after{content:" −"}
 .out li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:12px}
 .band h3{color:var(--creme);font-size:1.7rem;margin:34px 0 6px}
 .canc td.v{white-space:nowrap}
+
+.ext{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;margin-bottom:16px}
+.ext img{width:100%;aspect-ratio:16/7;object-fit:cover;border-radius:18px;display:block}
+.ship .sh{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:18px 0 8px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{position:relative;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--creme);text-align:left;font:inherit;color:#fff}
+.tile img{width:100%;height:170px;object-fit:cover;display:block;transition:transform .4s}
+.tile:hover img{transform:scale(1.04)}
+.tl{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(180deg,transparent,rgba(60,30,12,.85));font-size:.78rem;font-weight:300;line-height:1.3}
+.tl b{display:block;font-family:var(--display);font-weight:400;font-size:1.35rem;text-transform:lowercase}
+.tl em{display:inline-block;margin-top:6px;font-style:normal;font-weight:500;font-size:.72rem;letter-spacing:.06em;background:var(--limao);color:var(--cacau);padding:3px 9px;border-radius:999px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.th{padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:var(--creme)}
+.th img{width:100%;height:96px;object-fit:cover;display:block}
+.all,.btn2{display:block;margin-top:10px;width:100%;background:transparent;border:1px solid var(--cacau);color:var(--cacau);border-radius:999px;padding:12px 16px;font:500 .88rem var(--body);cursor:pointer;text-align:center}
+.all:hover,.btn2:hover{background:var(--cacau);color:var(--creme)}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(28,14,5,.96);display:none;flex-direction:column;color:var(--creme)}
+#lb.on{display:flex}
+#lb .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:12px}
+#lb .cnt{font-size:.85rem;font-weight:300}
+#lb .x{background:none;border:1px solid rgba(239,230,218,.5);color:var(--creme);border-radius:999px;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
+#lb .trk{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+#lb .trk::-webkit-scrollbar{display:none}
+#lb .sl{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:0 8px}
+#lb .sl img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;border-radius:8px}
+#lb .cap{min-height:52px;text-align:center;padding:10px 16px 18px;font-size:.95rem;font-weight:300}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);background:rgba(239,230,218,.14);border:0;color:var(--creme);width:48px;height:48px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+#lb .pv{left:12px}
+#lb .nx{right:12px}
+@media(max-width:700px){#lb .nv{display:none}.tile img{height:140px}.th img{height:80px}}
+body.nolb{overflow:hidden}
 </style>
 </head>
 <body>
@@ -168,6 +199,7 @@ details[open] summary::after{content:" −"}
 <div class="pr"><span class="n">Suíte Residence<small>41 a 48 m², sala separada e varanda, meio do navio</small><small>US$ 25.400 por pessoa <span class="was">US$ 27.900</span></small></span><span class="v">US$ 50.800<small> o casal</small></span></div>
 <div class="pr"><span class="n">Suíte Villa<small>55 a 122 m², a maior suíte, sala ampla e varanda</small><small>US$ 28.600 por pessoa <span class="was">US$ 31.100</span></small></span><span class="v">US$ 57.200<small> o casal</small></span></div>
 </div>
+<button class="btn2" type="button" data-g="wind-suites" data-i="0">ver fotos das suítes</button>
 <a class="btn" href="https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-puerto-williams-wi271025010.html" target="_blank" rel="noopener">ver a saída no site da Silversea</a>
 </div></article>
 <article class="card" id="wi271104009">
@@ -184,6 +216,7 @@ details[open] summary::after{content:" −"}
 <div class="pr"><span class="n">Suíte Residence<small>41 a 48 m², sala separada e varanda, meio do navio</small><small>US$ 30.700 por pessoa <span class="was">US$ 32.200</span></small></span><span class="v">US$ 61.400<small> o casal</small></span></div>
 <div class="pr"><span class="n">Suíte Villa<small>55 a 122 m², a maior suíte, sala ampla e varanda</small><small>US$ 34.300 por pessoa <span class="was">US$ 35.800</span></small></span><span class="v">US$ 68.600<small> o casal</small></span></div>
 </div>
+<button class="btn2" type="button" data-g="wind-suites" data-i="0">ver fotos das suítes</button>
 <a class="btn" href="https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-king-george-island-wi271104009.html" target="_blank" rel="noopener">ver a saída no site da Silversea</a>
 </div></article>
 <article class="card" id="wi271122009">
@@ -200,6 +233,7 @@ details[open] summary::after{content:" −"}
 <div class="pr"><span class="n">Suíte Residence<small>41 a 48 m², sala separada e varanda, meio do navio</small><small>US$ 26.500 por pessoa <span class="was">US$ 29.000</span></small></span><span class="v">US$ 53.000<small> o casal</small></span></div>
 <div class="pr"><span class="n">Suíte Villa<small>55 a 122 m², a maior suíte, sala ampla e varanda</small><small>US$ 29.600 por pessoa <span class="was">US$ 32.100</span></small></span><span class="v">US$ 59.200<small> o casal</small></span></div>
 </div>
+<button class="btn2" type="button" data-g="wind-suites" data-i="0">ver fotos das suítes</button>
 <a class="btn" href="https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-king-george-island-wi271122009.html" target="_blank" rel="noopener">ver a saída no site da Silversea</a>
 </div></article>
 <article class="card" id="ev271029009">
@@ -215,6 +249,7 @@ details[open] summary::after{content:" −"}
 <div class="pr"><span class="n">Suíte Residence<small>50 a 67 m², sala separada e varanda, deck 8</small><small>US$ 30.300 por pessoa <span class="was">US$ 31.800</span></small></span><span class="v">US$ 60.600<small> o casal</small></span></div>
 <div class="pr"><span class="n">Suíte Villa<small>108 a 188 m², as maiores suítes do navio</small><small>US$ 49.000 por pessoa <span class="was">US$ 50.500</span></small></span><span class="v">US$ 98.000<small> o casal</small></span></div>
 </div>
+<button class="btn2" type="button" data-g="end-suites" data-i="0">ver fotos das suítes</button>
 <a class="btn" href="https://www.silversea.com/destinations/antarctica-cruise/king-george-island-to-puerto-williams-ev271029009.html" target="_blank" rel="noopener">ver a saída no site da Silversea</a>
 </div></article>
 <article class="card" id="ev271016013">
@@ -230,6 +265,7 @@ details[open] summary::after{content:" −"}
 <div class="pr"><span class="n">Suíte Residence<small>50 a 67 m², sala separada e varanda, deck 8</small><small>US$ 31.000 por pessoa <span class="was">US$ 34.500</span></small></span><span class="v">US$ 62.000<small> o casal</small></span></div>
 <div class="pr"><span class="n">Suíte Villa<small>108 a 188 m², as maiores suítes do navio</small><small>US$ 53.100 por pessoa <span class="was">US$ 56.600</span></small></span><span class="v">US$ 106.200<small> o casal</small></span></div>
 </div>
+<button class="btn2" type="button" data-g="end-suites" data-i="0">ver fotos das suítes</button>
 <a class="btn" href="https://www.silversea.com/destinations/antarctica-cruise/puerto-williams-to-king-george-island-ev271016013.html" target="_blank" rel="noopener">ver a saída no site da Silversea</a>
 </div></article>
     </div>
@@ -264,30 +300,28 @@ details[open] summary::after{content:" −"}
     <h2>silver wind ou silver endeavour</h2>
     <p class="intro">Os dois são pequenos, só de suítes e com mordomo. A diferença está na idade e no espaço.</p>
     <div class="ships">
-      <div class="ship">
+      <div class="ship" id="silver-wind">
+        <button class="ext" type="button" data-g="wind-ext" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/81c07cba4e3ebf97207fcda808a7bb22fc623c5a-4785x3190.jpg?w=1400&q=72&auto=format" alt="Silver Wind nos fiordes da Patagônia"></button>
         <h3>silver wind</h3>
         <p>Clássico, elegante, reformado em 2018 e com casco reforçado para o gelo em 2021. Saídas de 25 de outubro, 4 e 22 de novembro.</p>
         <ul class="facts"><li>274 hóspedes</li><li>239 tripulantes</li><li>24 Zodiacs</li><li>4 restaurantes</li></ul>
-        <div class="gal">
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/0a6527c5887ea2d6c2f02f190f3fd4c92b2bcdf5-2048x1365.jpg?w=900&q=72&auto=format" alt="Suíte Oceanview do Silver Wind"><figcaption>suíte Oceanview (Vista)</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/664e55a17228f6d14c4912c478035f90246e8f36-2048x1365.jpg?w=900&q=72&auto=format" alt="Suíte Veranda do Silver Wind"><figcaption>suíte Veranda</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/511268d443fa841194a2b62dc74462baf6cb382b-4961x3307.jpg?w=900&q=72&auto=format" alt="Panorama Lounge do Silver Wind"><figcaption>Panorama Lounge</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/f7a05d57cb10cfbe15c808b4b446b370b5ffac14-1200x791.jpg?w=900&q=72&auto=format" alt="Restaurante La Terrazza do Silver Wind"><figcaption>La Terrazza, cozinha italiana</figcaption></figure>
-        </div>
+        <p class="sh">as suítes</p>
+        <div class="tiles"><button class="tile" type="button" data-g="wind-oceanview" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/0a6527c5887ea2d6c2f02f190f3fd4c92b2bcdf5-2048x1365.jpg?w=700&q=72&auto=format" alt="Suíte Oceanview (Vista Suite)"><span class="tl"><b>Oceanview</b>22 m², janela panorâmica<em>ampliar</em></span></button><button class="tile" type="button" data-g="wind-veranda" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/664e55a17228f6d14c4912c478035f90246e8f36-2048x1365.jpg?w=700&q=72&auto=format" alt="Suíte Veranda (Classic e Deluxe Veranda)"><span class="tl"><b>Veranda</b>27 m², varanda privativa<em>ampliar</em></span></button><button class="tile" type="button" data-g="wind-residence" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/524785d359ef3a1326a792dbf22b374ea52a4d2f-6672x4448.jpg?w=700&q=72&auto=format" alt="Silver Suite"><span class="tl"><b>Residence</b>41 a 48 m², sala separada<em>ver 2 fotos</em></span></button><button class="tile" type="button" data-g="wind-villa" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/7df1405f6c1d7ddddc0fe66edfd9d7bbe461d0fb-2048x1306.jpg?w=700&q=72&auto=format" alt="Royal Suite"><span class="tl"><b>Villa</b>55 a 122 m², as maiores<em>ver 3 fotos</em></span></button></div>
+        <p class="sh">o navio por dentro</p>
+        <div class="strip"><button class="th" type="button" data-g="wind-spaces" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/511268d443fa841194a2b62dc74462baf6cb382b-4961x3307.jpg?w=500&q=72&auto=format" alt="Panorama Lounge"></button><button class="th" type="button" data-g="wind-spaces" data-i="1"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/24187194ffea0e00cfb9ee1f2405c23af3c6b031-3800x1500.jpg?w=500&q=72&auto=format" alt="The Restaurant"></button><button class="th" type="button" data-g="wind-spaces" data-i="2"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/f7a05d57cb10cfbe15c808b4b446b370b5ffac14-1200x791.jpg?w=500&q=72&auto=format" alt="La Terrazza, cozinha italiana"></button><button class="th" type="button" data-g="wind-spaces" data-i="3"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/e396396f86cf58fd434d1b8d426be845aca5971e-3800x1500.jpg?w=500&q=72&auto=format" alt="La Dame"></button><button class="th" type="button" data-g="wind-spaces" data-i="4"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/0b46d300d24f05ff9fe1a8910f69a2e97e241789-4961x3307.tif?w=500&q=72&auto=format" alt="The Grill"></button><button class="th" type="button" data-g="wind-spaces" data-i="5"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/afd0b12a60aed12f268075f72d79da8eaa3ac42f-4961x3307.jpg?w=500&q=72&auto=format" alt="Pool Deck"></button></div><button class="all" type="button" data-g="wind-spaces" data-i="0">ver todas as 15 fotos dos espaços</button>
       </div>
-      <div class="ship">
+      <div class="ship" id="silver-endeavour">
+        <button class="ext" type="button" data-g="end-ext" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/34b651504e0087c7ab7c139eeeda2fa55f50349e-10500x6169.jpg?w=1400&q=72&auto=format" alt="Silver Endeavour na Península Antártica"></button>
         <h3>silver endeavour</h3>
         <p>O navio de expedição mais novo da Silversea, de 2021, com classe polar e praticamente um tripulante por hóspede. Todas as suítes têm varanda. Saídas de 16 e 29 de outubro.</p>
         <ul class="facts"><li>220 hóspedes</li><li>207 tripulantes</li><li>classe polar PC6</li><li>5 restaurantes</li></ul>
-        <div class="gal">
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/f2928263098238d178e2e157eee693109d8472c9-8247x5498.jpg?w=900&q=72&auto=format" alt="Suíte Deluxe Veranda do Silver Endeavour"><figcaption>suíte Veranda</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/dec0c07b2dcc7f5abc44d0422b32f82936139a4a-8256x5504.jpg?w=900&q=72&auto=format" alt="Signature Suite do Silver Endeavour"><figcaption>suíte Residence (Signature)</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/a0ed43da476c916f44fdbc6c09dae3a37a87cbd2-8256x6192.jpg?w=900&q=72&auto=format" alt="Observation Lounge do Silver Endeavour"><figcaption>Observation Lounge</figcaption></figure>
-          <figure><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/a22d6b9b65977fd7b61b63ba771ba92e692c984c-8217x6192.jpg?w=900&q=72&auto=format" alt="Mud Room do Silver Endeavour"><figcaption>Mud Room, onde a expedição começa</figcaption></figure>
-        </div>
+        <p class="sh">as suítes</p>
+        <div class="tiles"><button class="tile" type="button" data-g="end-veranda" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/f2928263098238d178e2e157eee693109d8472c9-8247x5498.jpg?w=700&q=72&auto=format" alt="Deluxe Veranda Suite"><span class="tl"><b>Veranda</b>33 m², varanda privativa<em>ver 4 fotos</em></span></button><button class="tile" type="button" data-g="end-residence" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/dec0c07b2dcc7f5abc44d0422b32f82936139a4a-8256x5504.jpg?w=700&q=72&auto=format" alt="Signature Suite"><span class="tl"><b>Residence</b>50 a 67 m², sala separada<em>ver 2 fotos</em></span></button><button class="tile" type="button" data-g="end-villa" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/b46ec3d7d81eb3589e04fc348cffed5f8d6a58d8-6720x4480.jpg?w=700&q=72&auto=format" alt="Master Suite"><span class="tl"><b>Villa</b>108 a 188 m², as maiores<em>ver 3 fotos</em></span></button></div>
+        <p class="sh">o navio por dentro</p>
+        <div class="strip"><button class="th" type="button" data-g="end-spaces" data-i="0"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/a0ed43da476c916f44fdbc6c09dae3a37a87cbd2-8256x6192.jpg?w=500&q=72&auto=format" alt="Observation Lounge"></button><button class="th" type="button" data-g="end-spaces" data-i="1"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/a22d6b9b65977fd7b61b63ba771ba92e692c984c-8217x6192.jpg?w=500&q=72&auto=format" alt="Mud Room, onde a expedição começa"></button><button class="th" type="button" data-g="end-spaces" data-i="2"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/269892a37501603cc06f35e930087f4a222be0a2-8256x6192.jpg?w=500&q=72&auto=format" alt="Explorer Lounge, palestras e briefings"></button><button class="th" type="button" data-g="end-spaces" data-i="3"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/88962207ae21e054f82e337c3fc44d26a98f3205-3800x1500.jpg?w=500&q=72&auto=format" alt="The Restaurant"></button><button class="th" type="button" data-g="end-spaces" data-i="4"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/f39a364cc36326469bf0da0f246741706200b9d5-3800x1500.png?w=500&q=72&auto=format" alt="Il Terrazzino, cozinha italiana"></button><button class="th" type="button" data-g="end-spaces" data-i="5"><img loading="lazy" src="https://cdn.sanity.io/images/rd0y3pad/production/06ebb2ef1a12291cde66c7cb4e7bc3b46c2f3639-3800x1500.jpg?w=500&q=72&auto=format" alt="The Grill"></button></div><button class="all" type="button" data-g="end-spaces" data-i="0">ver todas as 14 fotos dos espaços</button>
       </div>
     </div>
-    <p class="fine">Fotos: Silversea. As imagens das suítes são ilustrativas, e o layout muda um pouco de suíte para suíte.</p>
+    <p class="fine">Fotos: Silversea. Toque em qualquer foto para abrir a galeria. Em cada categoria aparecem as suítes que a Silversea mostra para ela, e o layout muda um pouco de suíte para suíte.</p>
   </div>
 </section>
 
@@ -351,5 +385,40 @@ details[open] summary::after{content:" −"}
   <p class="f">com carinho, leticia · aflora travel</p>
   <p>Qualquer dúvida, é só me chamar no WhatsApp.</p>
 </footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Galeria de fotos">
+  <div class="bar"><span class="cnt"></span><button class="x" type="button" aria-label="Fechar">×</button></div>
+  <div class="trk"></div>
+  <p class="cap"></p>
+  <button class="nv pv" type="button" aria-label="Foto anterior">‹</button>
+  <button class="nv nx" type="button" aria-label="Próxima foto">›</button>
+</div>
+<script>
+{
+const G={"wind-ext": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/81c07cba4e3ebf97207fcda808a7bb22fc623c5a-4785x3190.jpg?w=1600&q=72&auto=format", "c": "Silver Wind nos fiordes da Patagônia"}], "wind-oceanview": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/0a6527c5887ea2d6c2f02f190f3fd4c92b2bcdf5-2048x1365.jpg?w=1600&q=72&auto=format", "c": "Suíte Oceanview (Vista Suite)"}], "wind-veranda": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/664e55a17228f6d14c4912c478035f90246e8f36-2048x1365.jpg?w=1600&q=72&auto=format", "c": "Suíte Veranda (Classic e Deluxe Veranda)"}], "wind-residence": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/524785d359ef3a1326a792dbf22b374ea52a4d2f-6672x4448.jpg?w=1600&q=72&auto=format", "c": "Silver Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/9727d43ceb0066361a97839b8dd8e861643fecb5-1200x800.jpg?w=1600&q=72&auto=format", "c": "Medallion Suite"}], "wind-villa": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/7df1405f6c1d7ddddc0fe66edfd9d7bbe461d0fb-2048x1306.jpg?w=1600&q=72&auto=format", "c": "Royal Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2b05c31086ced3e6a78a87576e46b6a1e65ab02c-2048x1376.jpg?w=1600&q=72&auto=format", "c": "Grand Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/6c5414892ddb973bd40ac6557a0da908211e610e-2048x1350.jpg?w=1600&q=72&auto=format", "c": "Owner's Suite"}], "wind-spaces": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/511268d443fa841194a2b62dc74462baf6cb382b-4961x3307.jpg?w=1600&q=72&auto=format", "c": "Panorama Lounge"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/24187194ffea0e00cfb9ee1f2405c23af3c6b031-3800x1500.jpg?w=1600&q=72&auto=format", "c": "The Restaurant"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/f7a05d57cb10cfbe15c808b4b446b370b5ffac14-1200x791.jpg?w=1600&q=72&auto=format", "c": "La Terrazza, cozinha italiana"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/e396396f86cf58fd434d1b8d426be845aca5971e-3800x1500.jpg?w=1600&q=72&auto=format", "c": "La Dame"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/0b46d300d24f05ff9fe1a8910f69a2e97e241789-4961x3307.tif?w=1600&q=72&auto=format", "c": "The Grill"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/afd0b12a60aed12f268075f72d79da8eaa3ac42f-4961x3307.jpg?w=1600&q=72&auto=format", "c": "Pool Deck"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/cba61c83351474253a84aedf57ce1326feee2fca-1200x800.jpg?w=1600&q=72&auto=format", "c": "Observation Library"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2ff92c40a7c9ea17daf6a700fa9e79039f8a1e0d-4961x3307.jpg?w=1600&q=72&auto=format", "c": "The Show Lounge"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/64611c0406bab6b9a36990cdc9de037cae1c6f5d-1200x800.jpg?w=1600&q=72&auto=format", "c": "Dolce Vita"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2fad1b62d9d4e0101781b40e415b5f7cd87a5dde-6570x4380.jpg?w=1600&q=72&auto=format", "c": "Connoisseur's Corner"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2f0e23c72eff23f502f652b86ab823f574edc189-6720x4480.jpg?w=1600&q=72&auto=format", "c": "Zagara Spa"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/be0abeee87f8c8e126e69dca5d6e162abc038c7c-1200x800.jpg?w=1600&q=72&auto=format", "c": "Academia"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/861e290d9b4da48f1f41aae3aa66b0e53174075d-4961x3307.jpg?w=1600&q=72&auto=format", "c": "Recepção"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/5c78801eebbedbe46b0c2e71a4312cc5186b6c66-4961x3271.jpg?w=1600&q=72&auto=format", "c": "Boutique"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/042c7651b8bcdb9a0f150acde87165af11cd29f0-3000x2000.jpg?w=1600&q=72&auto=format", "c": "Photo Studio"}], "end-ext": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/34b651504e0087c7ab7c139eeeda2fa55f50349e-10500x6169.jpg?w=1600&q=72&auto=format", "c": "Silver Endeavour na Península Antártica"}], "end-veranda": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/f2928263098238d178e2e157eee693109d8472c9-8247x5498.jpg?w=1600&q=72&auto=format", "c": "Deluxe Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/1521f84894787932a7eb14d96d974244e996580b-6720x4480.jpg?w=1600&q=72&auto=format", "c": "Classic Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/c3d9fe2e821c4f733ab13be4d0aeeb21f5c63a39-8192x6144.jpg?w=1600&q=72&auto=format", "c": "Superior Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/4cb2c2dceab84bf1c7ac173fb21bf7793206ac72-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Premium Veranda Suite"}], "end-residence": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/dec0c07b2dcc7f5abc44d0422b32f82936139a4a-8256x5504.jpg?w=1600&q=72&auto=format", "c": "Signature Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/8fda8453ef1ad7f6638279ef7e9d73048ff7ba4f-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Silver Suite"}], "end-villa": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/b46ec3d7d81eb3589e04fc348cffed5f8d6a58d8-6720x4480.jpg?w=1600&q=72&auto=format", "c": "Master Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/0d703f9e51eed187b4a7e52bdbb3ec7a1198d266-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Grand Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/120117c86184108afb12b25a1d530d72ec7fd086-6511x4802.jpg?w=1600&q=72&auto=format", "c": "Owner's Suite"}], "end-spaces": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/a0ed43da476c916f44fdbc6c09dae3a37a87cbd2-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Observation Lounge"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/a22d6b9b65977fd7b61b63ba771ba92e692c984c-8217x6192.jpg?w=1600&q=72&auto=format", "c": "Mud Room, onde a expedição começa"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/269892a37501603cc06f35e930087f4a222be0a2-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Explorer Lounge, palestras e briefings"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/88962207ae21e054f82e337c3fc44d26a98f3205-3800x1500.jpg?w=1600&q=72&auto=format", "c": "The Restaurant"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/f39a364cc36326469bf0da0f246741706200b9d5-3800x1500.png?w=1600&q=72&auto=format", "c": "Il Terrazzino, cozinha italiana"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/06ebb2ef1a12291cde66c7cb4e7bc3b46c2f3639-3800x1500.jpg?w=1600&q=72&auto=format", "c": "The Grill"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/134aa7ebe396dca7db3f3c5b2139696d1b760e8c-3800x1500.png?w=1600&q=72&auto=format", "c": "La Dame"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2a01cbb3f34778a5dcdfffb70c020b9e8b542402-3800x1500.png?w=1600&q=72&auto=format", "c": "Arts Café"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/d82e0f3267e13e43b6d578040e378158e7d62778-6192x6416.jpg?w=1600&q=72&auto=format", "c": "Pool Deck envidraçado"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/4cd02d658ba1c34409a4f1653bf9e8c042e837ef-8017x5960.jpg?w=1600&q=72&auto=format", "c": "Otium Spa"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/5005a67040ff4c3b1845c2e80cbfb975a5331d8b-5984x3367.jpg?w=1600&q=72&auto=format", "c": "Biblioteca"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/e052e9d6a5802eaa8032e359df7444fba2db1d02-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Connoisseur's Corner"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/9552c395a731269fe91f44830b9a58b0782dbbfe-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Academia"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/6418c9127f7d29cfb032d3c700c36ef6e398f3ed-6951x4583.jpg?w=1600&q=72&auto=format", "c": "Boutique"}], "wind-suites": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/0a6527c5887ea2d6c2f02f190f3fd4c92b2bcdf5-2048x1365.jpg?w=1600&q=72&auto=format", "c": "Suíte Oceanview (Vista Suite)"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/664e55a17228f6d14c4912c478035f90246e8f36-2048x1365.jpg?w=1600&q=72&auto=format", "c": "Suíte Veranda (Classic e Deluxe Veranda)"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/524785d359ef3a1326a792dbf22b374ea52a4d2f-6672x4448.jpg?w=1600&q=72&auto=format", "c": "Silver Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/9727d43ceb0066361a97839b8dd8e861643fecb5-1200x800.jpg?w=1600&q=72&auto=format", "c": "Medallion Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/7df1405f6c1d7ddddc0fe66edfd9d7bbe461d0fb-2048x1306.jpg?w=1600&q=72&auto=format", "c": "Royal Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/2b05c31086ced3e6a78a87576e46b6a1e65ab02c-2048x1376.jpg?w=1600&q=72&auto=format", "c": "Grand Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/6c5414892ddb973bd40ac6557a0da908211e610e-2048x1350.jpg?w=1600&q=72&auto=format", "c": "Owner's Suite"}], "end-suites": [{"s": "https://cdn.sanity.io/images/rd0y3pad/production/f2928263098238d178e2e157eee693109d8472c9-8247x5498.jpg?w=1600&q=72&auto=format", "c": "Deluxe Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/1521f84894787932a7eb14d96d974244e996580b-6720x4480.jpg?w=1600&q=72&auto=format", "c": "Classic Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/c3d9fe2e821c4f733ab13be4d0aeeb21f5c63a39-8192x6144.jpg?w=1600&q=72&auto=format", "c": "Superior Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/4cb2c2dceab84bf1c7ac173fb21bf7793206ac72-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Premium Veranda Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/dec0c07b2dcc7f5abc44d0422b32f82936139a4a-8256x5504.jpg?w=1600&q=72&auto=format", "c": "Signature Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/8fda8453ef1ad7f6638279ef7e9d73048ff7ba4f-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Silver Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/b46ec3d7d81eb3589e04fc348cffed5f8d6a58d8-6720x4480.jpg?w=1600&q=72&auto=format", "c": "Master Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/0d703f9e51eed187b4a7e52bdbb3ec7a1198d266-8256x6192.jpg?w=1600&q=72&auto=format", "c": "Grand Suite"}, {"s": "https://cdn.sanity.io/images/rd0y3pad/production/120117c86184108afb12b25a1d530d72ec7fd086-6511x4802.jpg?w=1600&q=72&auto=format", "c": "Owner's Suite"}]};
+const lb=document.getElementById('lb'),trk=lb.querySelector('.trk'),cap=lb.querySelector('.cap'),cnt=lb.querySelector('.cnt');
+let cur=[],idx=0;
+function show(){cnt.textContent=(idx+1)+' de '+cur.length;cap.textContent=cur[idx]?cur[idx].c:'';}
+function openG(key,i){
+  cur=G[key]||[];
+  if(!cur.length)return;
+  trk.innerHTML='';
+  cur.forEach(function(p){const d=document.createElement('div');d.className='sl';const im=document.createElement('img');im.src=p.s;im.alt=p.c;d.appendChild(im);trk.appendChild(d);});
+  lb.classList.add('on');document.body.classList.add('nolb');
+  idx=Math.min(i||0,cur.length-1);
+  requestAnimationFrame(function(){trk.scrollLeft=idx*trk.clientWidth;show();});
+  lb.querySelector('.x').focus();
+}
+function closeG(){lb.classList.remove('on');document.body.classList.remove('nolb');trk.innerHTML='';}
+function go(d){idx=Math.max(0,Math.min(cur.length-1,idx+d));trk.scrollTo({left:idx*trk.clientWidth,behavior:'smooth'});show();}
+trk.addEventListener('scroll',function(){const n=Math.round(trk.scrollLeft/Math.max(1,trk.clientWidth));if(n!==idx&&n>=0&&n<cur.length){idx=n;show();}},{passive:true});
+lb.querySelector('.x').addEventListener('click',closeG);
+lb.querySelector('.pv').addEventListener('click',function(){go(-1);});
+lb.querySelector('.nx').addEventListener('click',function(){go(1);});
+trk.addEventListener('click',function(e){if(e.target===trk||e.target.classList.contains('sl'))closeG();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeG();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+document.querySelectorAll('[data-g]').forEach(function(b){b.addEventListener('click',function(){openG(b.dataset.g,parseInt(b.dataset.i,10)||0);});});
+}
+</script>
 </body>
 </html>
