@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>carol e henrique no japão, um jantar especial por cidade</title>
+<style>
+@font-face{font-family:"Boston Angel";src:url("../fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("../fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("../fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("../fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("../fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--bg:#FBF8F2;--bg2:#EFE6DA;--fg:#643517;--soft:#7A5236;--line:#E3D6C4;--accent:#FD963A;--on-accent:#643517;--card:#FFFFFF;--salva:#B7E0DE;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#2B1709;--bg2:#3A2010;--fg:#EFE6DA;--soft:#CDB89E;--line:#54361F;--on-accent:#2B1709;--card:#36200F;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.55 "Futura Std","Futura","Avenir Next","Helvetica Neue",system-ui,sans-serif;padding:0 max(16px,env(safe-area-inset-left,0px)) 64px}
+.wrap{max-width:1000px;margin:0 auto}
+h1,h2,h3{text-transform:lowercase;font-family:"Boston Angel","Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+.logo-m,.logo-c{display:block;width:120px;height:auto}
+.logo-c{display:none}
+@media (prefers-color-scheme:dark){.logo-m{display:none}.logo-c{display:block}}
+header{padding-block:28px 10px}
+header h1{font-size:40px;margin-top:24px}
+header p{margin:10px 0 0;color:var(--soft);font-size:17px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-block;padding:7px 14px;border-radius:99px;background:var(--bg2);font-weight:500;font-size:14px}
+.how{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:22px 0 6px}
+.how div{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px;font-size:14.5px;color:var(--soft)}
+.how b{display:block;color:var(--fg);font-weight:500;margin-bottom:2px}
+h2.city{font-size:28px;margin:34px 0 10px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+th{font:500 12.5px "Futura Std",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);text-align:left;padding:11px 14px;background:var(--bg2)}
+td{padding:14px;vertical-align:top;border-top:1px solid var(--line);font-size:15px}
+td b{font-weight:500}
+td small{display:block;color:var(--soft);font-size:13.5px;margin-top:3px}
+.day{font:500 26px "Boston Angel","Cormorant Garamond",Georgia,serif;line-height:1;white-space:nowrap}
+.day i{display:block;font:400 12px "Futura Std",system-ui,sans-serif;font-style:normal;letter-spacing:.05em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+.meal{display:inline-block;font:700 11px "Futura Std",system-ui,sans-serif;font-style:normal;letter-spacing:.07em;text-transform:uppercase;background:var(--bg2);color:var(--fg);padding:3px 9px;border-radius:99px;margin-top:8px;white-space:nowrap}
+td a{color:var(--fg);font-weight:500;text-underline-offset:3px}
+.st{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.s-ok{background:var(--salva);color:#3B2410}
+.s-ped{background:var(--accent);color:var(--on-accent)}
+.s-abre{background:var(--bg2);color:var(--fg)}
+.val{font:500 19px "Boston Angel","Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums}
+.val small{font:400 13px "Futura Std",system-ui,sans-serif}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+footer{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);display:grid;justify-items:center;gap:10px;text-align:center;color:var(--soft);font-size:13.5px}
+footer img{width:64px;height:auto}
+.stamp-c{display:none}
+@media (prefers-color-scheme:dark){.stamp-m{display:none}.stamp-c{display:block}}
+@media (max-width:720px){
+ header h1{font-size:34px}
+ thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ table{border:0;background:none}
+ tr{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;padding:6px 0;overflow:hidden}
+ td{border:0;padding:6px 14px}
+ td[data-l]::before{content:attr(data-l);display:block;font:500 11.5px "Futura Std",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin-bottom:2px}
+}
+
+.sum{margin:22px 0 4px}
+.card{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:20px 22px;margin-bottom:14px}
+.card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.card h3{font-size:27px;margin-top:12px}
+.card .when{color:var(--soft);font-size:15px;margin-top:6px}
+.card .price{text-align:right}
+.card .price .val{font-size:30px;line-height:1.05}
+.card .price small{display:block;color:var(--soft);font-size:13.5px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:8px 16px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+dt{font-weight:500}
+dd{margin:0;color:var(--soft)}
+dd a{color:var(--fg);font-weight:500;text-underline-offset:3px}
+td.num{white-space:nowrap}
+@media (max-width:720px){.card{padding:18px 16px}.card .price{text-align:left}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}td.num{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img class="logo-m" src="../logo-cacau.png" alt="Aflora Travel"><img class="logo-c" src="../logo-creme.png" alt="Aflora Travel">
+<h1>um jantar especial por cidade</h1>
+<p>Carol e Henrique, março de 2027. Os três restaurantes acima de US$ 100 por pessoa que propomos, um em Tóquio, um em Kyoto e um em Osaka. Atualizado em 22 de dezembro de 2026.</p>
+</header>
+<div class="sum">
+<table>
+<thead><tr><th>Data</th><th>Onde</th><th>Situação</th><th>Por pessoa</th><th>Para os dois</th></tr></thead>
+<tbody>
+<tr><td data-l="Data">15/03, 18h</td><td data-l="Onde"><b>Tempura Uchitsu</b><small>Tóquio</small></td><td data-l="Situação"><span class="st s-ok">Confirmado</span></td><td class="num" data-l="Por pessoa">¥49.500</td><td class="num" data-l="Para os dois">R$ 4.200</td></tr>
+<tr><td data-l="Data">18/03</td><td data-l="Onde"><b>Monk</b><small>Kyoto</small></td><td data-l="Situação"><span class="st s-abre">Abre em janeiro</span></td><td class="num" data-l="Por pessoa">¥16.940</td><td class="num" data-l="Para os dois">cerca de R$ 1.190</td></tr>
+<tr><td data-l="Data">23/03</td><td data-l="Onde"><b>Sushiroku</b><small>Osaka</small></td><td data-l="Situação"><span class="st s-abre">Ainda não pedido</span></td><td class="num" data-l="Por pessoa">¥31.000</td><td class="num" data-l="Para os dois">cerca de R$ 2.180</td></tr>
+</tbody>
+</table>
+<p class="note">Somando os três, cerca de R$ 7.600 para o casal. Kyoto e Osaka estão convertidos pelo câmbio de 22/12, antes de IOF e taxa do cartão. Bebidas pedidas à parte são pagas no restaurante.</p>
+</div>
+<h2 class="city">tóquio</h2>
+<article class="card">
+<div class="top"><div><span class="st s-ok">Confirmado</span><h3>tempura uchitsu</h3><div class="when">Segunda, 15/03, jantar às 18h. Hiroo, Shibuya.</div></div>
+<div class="price"><span class="val">¥49.500</span><small>por pessoa</small><small>US$ 305. Os dois: R$ 4.200, já cobrado</small></div></div>
+<dl><dt>O que é</dt><dd>Menu omakase de tempurá da casa.</dd><dt>Em nome de</dt><dd>Leticia Viotti. É só dizer esse nome na chegada.</dd><dt>Restrições</dt><dd>Avisadas. O restaurante confirmou que se adapta.</dd><dt>Pagamento</dt><dd>Já pago no nosso cartão, taxa de reserva incluída. Vocês nos passam os R$ 4.200 por Pix, em duas partes: dezembro e janeiro.</dd><dt>Cancelamento</dt><dd>A taxa de reserva (¥8.000 por pessoa) não volta. Do restante: 100% até 1/03, 50% depois disso, 30% depois de 8/03 e nada nas últimas 48 horas.</dd><dt>No dia</dt><dd>Atraso de mais de 30 minutos conta como não comparecimento, com cobrança de 100%. Sem perfume. Para o Henrique, traje esporte fino.</dd><dt>Endereço</dt><dd>5-25-4 Hiroo, Shibuya, prédio Takara, térreo. Telefone +81 3 6408 9591.</dd></dl>
+</article>
+<h2 class="city">kyoto</h2>
+<article class="card">
+<div class="top"><div><span class="st s-abre">Abre por volta de 18/01</span><h3>monk</h3><div class="when">Quinta, 18/03, jantar, horário a escolher.</div></div>
+<div class="price"><span class="val">¥16.940</span><small>por pessoa</small><small>US$ 105, cerca de R$ 595</small></div></div>
+<dl><dt>O que é</dt><dd>Cozinha de forno a lenha e legumes da estação, o que a Carol amou.</dd><dt>Quem reserva</dt><dd>Nós, pelo TableCheck.</dd><dt>Restrições</dt><dd>Aceitam quem come peixe e não come carne. Precisa informar na reserva, porque não dá para mudar depois.</dd><dt>Pagamento</dt><dd>Nada é cobrado antes, o cartão fica só de garantia.</dd><dt>Cancelamento</dt><dd>Com menos de 36 horas, cobram 100%.</dd><dt>Se preferirem sushi</dt><dd>A troca é o <a href="https://omakase.in/en/r/qg559453" target="_blank" rel="noopener">Sushi Saeki</a>, sexta 19/03: ¥33.000 a 48.400 (US$ 205 a 300), reserva feita por vocês, abre em 1/01 às 2h de Brasília. Cancelamento: 30% com 7 dias, 50% com 3 dias, 100% na véspera.</dd></dl>
+</article>
+<h2 class="city">osaka</h2>
+<article class="card">
+<div class="top"><div><span class="st s-abre">Ainda não pedido</span><h3>sushiroku</h3><div class="when">Terça, 23/03, jantar às 18h ou 20h. Nishitenma, perto da estação de Osaka.</div></div>
+<div class="price"><span class="val">¥31.000</span><small>por pessoa</small><small>US$ 190, cerca de R$ 1.090</small></div></div>
+<dl><dt>O que é</dt><dd>Balcão de sushi com 8 lugares, conhecido pela degustação de ouriço. <a href="https://www.tableall.com/restaurant/399" target="_blank" rel="noopener">Ver o restaurante</a></dd><dt>Quem reserva</dt><dd>Nós, pelo TableAll. É um pedido: o restaurante responde se tem lugar.</dd><dt>Restrições</dt><dd>O menu costuma ter camarão e vôngole. Pedimos a troca e só seguimos se aceitarem.</dd><dt>Pagamento</dt><dd>Cobrado no nosso cartão quando o restaurante confirma, taxa de reserva incluída. Vocês reembolsam por Pix.</dd><dt>Cancelamento</dt><dd>A taxa de reserva não volta. Os prazos para o restante vamos confirmar antes de pedir.</dd></dl>
+</article>
+
+<p class="note">No Fuji, em 17/03, o jantar já vem na diária do Gora Kadan. O Sushi Fukuzuka (Tóquio, 16/03, ¥41.800, reserva feita por vocês) sai da lista para ficar um só por cidade. Se quiserem manter, é só falar.</p>
+<footer><img class="stamp-m" src="../carimbo-01.png" alt=""><img class="stamp-c" src="../carimbo-01-creme.png" alt=""><span>Aflora Travel</span></footer>
+</div>
+</body>
+</html>
