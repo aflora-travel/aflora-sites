@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>aflora</title>
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="icon" href="icone.png">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:#E9DCC3;color:#643517;font:18px/1.5 Futura,sans-serif;text-align:center;padding:24px}img{width:140px;border-radius:32px}a{color:#4A1412;border:1.5px solid #643517;border-radius:99px;padding:12px 24px;text-decoration:none}</style>
+</head>
+<body>
+<img src="icone.png" alt="aflora">
+<p>Toque em compartilhar e em "Agregar a Inicio".</p>
+<a id="go" href="https://claude.ai/artifact/KjEF9NxR39rvtRFnvEDnjA">abrir o dashboard</a>
+<script>
+/* 1a visita: fica na página para você criar o atalho. Pelo atalho (URL com ?abrir): vai direto ao painel. */
+if(location.search==="?abrir")location.replace(document.getElementById("go").href);
+else history.replaceState(null,"","?abrir");
+</script>
+</body>
+</html>
