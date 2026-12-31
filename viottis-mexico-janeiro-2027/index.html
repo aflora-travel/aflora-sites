@@ -60,6 +60,12 @@ h3{font-size:clamp(26px,4.4vw,34px);margin:40px 0 14px}
 .st{display:inline-flex;align-items:center;gap:7px;font:500 13px/1.3 var(--ff-body);white-space:nowrap}
 .st::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
 .ok{--c:var(--salva)}.conf{--c:var(--coral)}.def{--c:var(--limao)}.livre{--c:var(--sol)}
+.mt{display:block;margin-top:6px;padding:6px 10px;border-left:3px solid var(--c);background:var(--bg-alt);border-radius:0 8px 8px 0;font:400 14px/1.45 var(--ff-body)}
+.mt.ja{--c:#FF2E86}.mt.ate{--c:var(--salva)}.mt.dep{--c:var(--coral)}.mt.nc{--c:var(--muted)}
+.mt strong{font-weight:700}
+.multas h3{margin:0 0 4px}.multas h4{font:700 15px var(--ff-body);margin:16px 0 6px}
+.tv .chk{display:block;font:700 13px var(--ff-body)}
+.tv tr.aberto td{background:var(--bg-alt)}.tv tr.aberto td:first-child{padding-left:8px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0 0;padding:0;list-style:none}
 
 /* dia a dia */
@@ -182,10 +188,26 @@ footer small{display:block;font-size:13px}
     <li class="st livre">livre</li>
   </ul>
 
+  <div class="box multas">
+    <h3>o que já tem multa</h3>
+    <p>Situação em 31 de dezembro, no horário local do México.</p>
+    <span class="mt ja"><strong>Já tem multa:</strong> Casa Gilardi, Museu Frida Kahlo e Anahuacalli, o sinal do barco e os quartos de Letícia e de Luciana e Dudu no Alila.</span>
+    <h4>Próximos prazos para cancelar sem multa</h4>
+    <ul>
+      <li>2/1, 17h59: Hotel Dama</li>
+      <li>3/1, 13h: Contramar</li>
+      <li>5/1, 20h: El Tigre Silencioso</li>
+      <li>6/1, 15h: Museu de Antropologia</li>
+      <li>7/1, 18h30: Malix</li>
+      <li>7/1, 23h58: Alila, quartos de Valéria e Cássio e de Rodrigo e Vitor</li>
+    </ul>
+    <p>Com a Sol (transfers, centro histórico e cenotes) é caso a caso. Nos voos, a regra das tarifas ainda não foi conferida.</p>
+  </div>
+
   <article class="day">
     <header><span>segunda, 4 de janeiro</span><h3>véspera em são paulo</h3></header>
     <ul class="rows">
-      <li><time>18h25</time><div><b>Voo GOL 1487, Belo Horizonte para São Paulo</b><p>Valéria, Cássio, Rodrigo e Vitor. Chega às 19h45.</p></div><span class="st ok">reservado</span></li>
+      <li><time>18h25</time><div><b>Voo GOL 1487, Belo Horizonte para São Paulo</b><p>Valéria, Cássio, Rodrigo e Vitor. Chega às 19h45.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
       <li><time>noite</time><div><b>Hotel em São Paulo</b><p>Para a família da Valéria.</p></div><span class="st def">a definir</span></li>
     </ul>
   </article>
@@ -193,19 +215,20 @@ footer small{display:block;font-size:13px}
   <article class="day">
     <header><span>terça, 5 de janeiro</span><h3>chegada na cidade do méxico</h3></header>
     <ul class="rows">
-      <li><time>12h00</time><div><b>Voo Aeroméxico AM 15, São Paulo para Cidade do México</b><p>Os sete. Pousa às 18h35.</p></div><span class="st ok">reservado</span></li>
-      <li><time>18h35</time><div><b>Transfer do aeroporto ao Hotel Dama</b><p>Com a Sol.</p></div><span class="st conf">em confirmação</span></li>
-      <li><time>21h00</time><div><b>Jantar no Lardo</b><p>Agustín Melgar 6, Condesa. Mesa para 7, reserva 444481, tolerância de 15 minutos. Plano B: Tacos de Ciudad.</p></div><span class="st ok">reservado</span></li>
+      <li><time>12h00</time><div><b>Voo Aeroméxico AM 15, São Paulo para Cidade do México</b><p>Os sete. Pousa às 18h35.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
+      <li><time>18h35</time><div><b>Transfer do aeroporto ao Hotel Dama</b><p>Com a Sol.</p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
+      <li><time>noite</time><div><b>Check-in no Hotel Dama</b><p>3 quartos, 5 noites.</p><span class="mt ate"><strong>Sem multa até 2/1, 17h59.</strong> Depois, 100% da estadia.</span></div><span class="st ok">reservado</span></li>
+      <li><time>21h00</time><div><b>Jantar no Lardo</b><p>Agustín Melgar 6, Condesa. Mesa para 7, reserva 444481, tolerância de 15 minutos. Plano B: Tacos de Ciudad.</p><span class="mt ate">Sem multa informada na reserva.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
   <article class="day">
     <header><span>quarta, 6 de janeiro</span><h3>centro histórico</h3></header>
     <ul class="rows">
-      <li><time>manhã</time><div><b>Passeio guiado pelo centro histórico</b><p>Zócalo, Palácio Nacional, Templo Mayor e Catedral. <label class="go" for="t-sol">Ver na aba Sol</label></p></div><span class="st conf">em confirmação</span></li>
+      <li><time>manhã</time><div><b>Passeio guiado pelo centro histórico</b><p>Zócalo, Palácio Nacional, Templo Mayor e Catedral. <label class="go" for="t-sol">Ver na aba Sol</label></p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
       <li><time>almoço</time><div><b>Sugestão: El Cardenal, na Calle Palma</b><p>Sem reserva.</p></div><span class="st livre">livre</span></li>
       <li><time>tarde</time><div><b>Mercado de la Ciudadela</b><p>Com o carro da Sol à disposição.</p></div><span class="st conf">em confirmação</span></li>
-      <li><time>20h00</time><div><b>Jantar no El Tigre Silencioso</b></div><span class="st ok">reservado</span></li>
+      <li><time>20h00</time><div><b>Jantar no El Tigre Silencioso</b><span class="mt ate"><strong>Sem multa até 5/1, 20h.</strong> Depois perde o sinal, MXN 500 por pessoa.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
@@ -213,11 +236,12 @@ footer small{display:block;font-size:13px}
     <header><span>quinta, 7 de janeiro</span><h3>casa gilardi e roma norte</h3></header>
     <ul class="rows">
       <li><time>8h30</time><div><b>Saída do hotel</b></div></li>
-      <li><time>9h00</time><div><b>Casa Gilardi</b><p>7 ingressos, em duas reservas: Leticia Viotti (4) e Leticia Rocha (3). Tolerância de 10 minutos. Apresentem o e-mail de confirmação na entrada.</p><a class="tk" href="casa-gilardi.html" target="_blank" rel="noopener">abrir confirmações</a></div><span class="st ok">reservado</span></li>
+      <li><time>9h00</time><div><b>Casa Gilardi</b><p>7 ingressos, em duas reservas: Leticia Viotti (4) e Leticia Rocha (3). Tolerância de 10 minutos. Apresentem o e-mail de confirmação na entrada.</p><a class="tk" href="casa-gilardi.html" target="_blank" rel="noopener">abrir confirmações</a><span class="mt ja"><strong>Já tem multa:</strong> pago e sem reembolso.</span></div><span class="st ok">reservado</span></li>
       <li><time>depois</time><div><b>Bosque de Chapultepec</b></div><span class="st livre">livre</span></li>
       <li><time>se der</time><div><b>Museu de Arte Moderno</b><p>Uma sugestão, a gente decide na hora. É onde mora Las dos Fridas, dentro do próprio bosque: uma pausa de arte entre a Casa Gilardi e o almoço. De terça a domingo, a partir das 10h15.</p></div><span class="st livre">livre</span></li>
-      <li><time>13h00</time><div><b>Almoço no Contramar</b><p>Durango 200, Roma. Mesa para 7, reserva 213020.</p></div><span class="st ok">reservado</span></li>
-      <li><time>15h00</time><div><b>Museu de Antropologia, visita guiada privada</b><p>Para os sete, pela Viator, reserva BR-1476142123.</p></div><span class="st ok">reservado</span></li>
+      <li><time>13h00</time><div><b>Almoço no Contramar</b><p>Durango 200, Roma. Mesa para 7, reserva 213020.</p><span class="mt ate"><strong>Sem multa até 3/1, 13h.</strong> Depois, MXN 750 por pessoa que cancelar ou faltar.</span></div><span class="st ok">reservado</span></li>
+      <li><time>15h00</time><div><b>Museu de Antropologia, visita guiada privada</b><p>Para os sete, pela Viator, reserva BR-1476142123.</p><span class="mt ate"><strong>Sem multa até 6/1, 15h.</strong></span></div><span class="st ok">reservado</span></li>
+      <li><time>20h30</time><div><b>Jantar no Malix</b><p>General Prim 66, Juárez. Mesa para 7.</p><span class="mt ate"><strong>Sem multa até 7/1, 18h30.</strong> Depois, MXN 500 por pessoa.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
@@ -226,28 +250,28 @@ footer small{display:block;font-size:13px}
     <ul class="rows">
       <li><time>9h45</time><div><b>Letícia: arquitetura orgânica de Javier Senosiain</b><p>Torres de Satélite, Casa Orgánica e Casa Flor, em grupo compartilhado, até umas 14h15. Pedido enviado à Sol.</p></div><span class="st conf">em confirmação</span></li>
       <li><time>manhã</time><div><b>Para os demais</b><p>Sem programação.</p></div><span class="st livre">livre</span></li>
-      <li><time>14h30</time><div><b>Almoço no Chuí</b></div><span class="st ok">reservado</span></li>
+      <li><time>14h30</time><div><b>Almoço no Chuí</b><span class="mt ate">Sem multa informada na reserva.</span></div><span class="st ok">reservado</span></li>
       <li><time>a ver</time><div><b>Casa de los Leones</b><p>A casa da Clase Azul em Polanco. A gente decide na véspera.</p></div><span class="st def">a definir</span></li>
-      <li><time>18h00</time><div><b>Salón Palomilla</b><p>Mesa compartilhada, tolerância de 15 minutos.</p></div><span class="st ok">reservado</span></li>
+      <li><time>18h00</time><div><b>Salón Palomilla</b><p>Mesa compartilhada, tolerância de 15 minutos.</p><span class="mt dep">Mudanças só até 6/1, 18h (48h antes). Multa não informada.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
   <article class="day">
     <header><span>sábado, 9 de janeiro</span><h3>casa azul</h3></header>
     <ul class="rows">
-      <li><time>11h30</time><div><b>Museu Frida Kahlo e Museu Anahuacalli</b><p>6 ingressos, com guia digital. Levem o ingresso no celular e documento com foto.</p><a class="tk" href="https://www.viator.com/MptUrl?p=AO6uBjM5SjXbUM%2BMHFmUszQ2PD5YhLD8k8Jys00M7UM9J5AxiKgkZH%2F%2FXnDb4yh3H0TLokq3xQGo4nUdvn0uPABQHnFnoRX%2BfQfrqwJ1wXcDE7ZzrInGqMImo%2FdnIpYRpBs%2BRJrHh2gs4caNo5196514RbrO5jjfIIa9%2BLfEhEIc12IawP5JC8RRluTH%2B49XQDQFipeL0yZ9o9cRZcxwlXeTTyQi7%2BmXEH7t4h%2Fhg%2Bh1dxZO6kCt2DPF3M8VcI9%2F2zo3lve6uN%2FJGkBDvKB8oLRPHg6XVvVVrDdG90DCbLaSrxfWk9Dq6EA1cf9VljIfwdoGNGTma1Kf%2Fo3%2Bem%2FpWUofhyN%2FYghI3qin4xlqIhOLefmhP52E5cljUlYJ9WhunwIq9JS2HbtTmtJdY1h9J6ZKqyLa992cTWgb%2BtFfGM76l9hk8fB5YAKgGkUDoKra0g%3D%3D" target="_blank" rel="noopener">abrir ingresso</a></div><span class="st ok">reservado</span></li>
-      <li><time>14h15</time><div><b>Almoço na La Docena, Roma</b></div><span class="st ok">reservado</span></li>
-      <li><time>20h30</time><div><b>Jantar no Archivo</b><p>Mesa para 7. Última noite no Hotel Dama.</p></div><span class="st ok">reservado</span></li>
+      <li><time>11h30</time><div><b>Museu Frida Kahlo e Museu Anahuacalli</b><p>6 ingressos, com guia digital. Levem o ingresso no celular e documento com foto.</p><a class="tk" href="https://www.viator.com/MptUrl?p=AO6uBjM5SjXbUM%2BMHFmUszQ2PD5YhLD8k8Jys00M7UM9J5AxiKgkZH%2F%2FXnDb4yh3H0TLokq3xQGo4nUdvn0uPABQHnFnoRX%2BfQfrqwJ1wXcDE7ZzrInGqMImo%2FdnIpYRpBs%2BRJrHh2gs4caNo5196514RbrO5jjfIIa9%2BLfEhEIc12IawP5JC8RRluTH%2B49XQDQFipeL0yZ9o9cRZcxwlXeTTyQi7%2BmXEH7t4h%2Fhg%2Bh1dxZO6kCt2DPF3M8VcI9%2F2zo3lve6uN%2FJGkBDvKB8oLRPHg6XVvVVrDdG90DCbLaSrxfWk9Dq6EA1cf9VljIfwdoGNGTma1Kf%2Fo3%2Bem%2FpWUofhyN%2FYghI3qin4xlqIhOLefmhP52E5cljUlYJ9WhunwIq9JS2HbtTmtJdY1h9J6ZKqyLa992cTWgb%2BtFfGM76l9hk8fB5YAKgGkUDoKra0g%3D%3D" target="_blank" rel="noopener">abrir ingresso</a><span class="mt ja"><strong>Já tem multa:</strong> ingresso sem reembolso.</span></div><span class="st ok">reservado</span></li>
+      <li><time>14h15</time><div><b>Almoço na La Docena, Roma</b><span class="mt ate">Sem multa informada na reserva.</span></div><span class="st ok">reservado</span></li>
+      <li><time>20h30</time><div><b>Jantar no Archivo</b><p>Mesa para 7. Última noite no Hotel Dama.</p><span class="mt ate">Sem multa informada na reserva.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
   <article class="day">
     <header><span>domingo, 10 de janeiro</span><h3>para a riviera maya</h3></header>
     <ul class="rows">
-      <li><time>cedo</time><div><b>Check-out e transfer ao aeroporto</b><p>Com a Sol. O horário sai quando o serviço for confirmado.</p></div><span class="st conf">em confirmação</span></li>
-      <li><time>10h30</time><div><b>Voo Viva VB 1022, Cidade do México para Cancún</b><p>Os sete. Chega às 13h35.</p></div><span class="st ok">reservado</span></li>
-      <li><time>13h35</time><div><b>Transfer de Cancún ao Alila Mayakoba</b><p>Com a Sol.</p></div><span class="st conf">em confirmação</span></li>
-      <li><time>15h00</time><div><b>Check-in no Alila Mayakoba</b></div><span class="st ok">reservado</span></li>
+      <li><time>cedo</time><div><b>Check-out e transfer ao aeroporto</b><p>Com a Sol. O horário sai quando o serviço for confirmado.</p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
+      <li><time>10h30</time><div><b>Voo Viva VB 1022, Cidade do México para Cancún</b><p>Os sete. Chega às 13h35.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
+      <li><time>13h35</time><div><b>Transfer de Cancún ao Alila Mayakoba</b><p>Com a Sol.</p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
+      <li><time>15h00</time><div><b>Check-in no Alila Mayakoba</b><span class="mt ja"><strong>Já tem multa</strong> nos quartos de Letícia e de Luciana e Dudu: 100% da estadia.</span><span class="mt ate">Quartos de Valéria e Cássio e de Rodrigo e Vitor: <strong>sem multa até 7/1, 23h58.</strong> Depois, uma diária.</span></div><span class="st ok">reservado</span></li>
       <li><time>19h30</time><div><b>Jantar no Casa Amate</b><p>No Alila, mesa para 7. Pedido enviado ao hotel; falta saber se o restaurante abre neste dia.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
@@ -256,7 +280,7 @@ footer small{display:block;font-size:13px}
     <header><span>segunda, 11 de janeiro</span><h3>o dia do barco</h3></header>
     <ul class="rows">
       <li><time>8h10</time><div><b>Transfer do Alila à marina</b><p>Estejam prontos às 8h.</p></div><span class="st ok">reservado</span></li>
-      <li><time>9h00</time><div><b>Iate privado, 5 horas</b><p>Os sete. <label class="go" for="t-barco">Ver o barco</label></p></div><span class="st ok">reservado</span></li>
+      <li><time>9h00</time><div><b>Iate privado, 5 horas</b><p>Os sete. <label class="go" for="t-barco">Ver o barco</label></p><span class="mt ja"><strong>Já tem multa:</strong> o sinal não volta. Se o porto fechar e não houver outra data, a empresa devolve.</span></div><span class="st ok">reservado</span></li>
       <li><time>19h30</time><div><b>Jantar no Saffron</b><p>Em Mayakoba, mesa para 7. Pedido enviado ao Alila; falta saber se o restaurante recebe hóspedes do hotel.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
@@ -272,7 +296,7 @@ footer small{display:block;font-size:13px}
   <article class="day">
     <header><span>quarta, 13 de janeiro</span><h3>cenotes</h3></header>
     <ul class="rows">
-      <li><time>dia</time><div><b>Cenotes Nohoch e Xaxkin</b><p>Passeio privado para os sete. <label class="go" for="t-sol">Ver na aba Sol</label></p></div><span class="st conf">em confirmação</span></li>
+      <li><time>dia</time><div><b>Cenotes Nohoch e Xaxkin</b><p>Passeio privado para os sete. <label class="go" for="t-sol">Ver na aba Sol</label></p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
       <li><time>19h30</time><div><b>Jantar no Alisio Beach Club</b><p>No Alila, depois dos cenotes, mesa para 7. Pedido enviado ao hotel.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
@@ -280,7 +304,7 @@ footer small{display:block;font-size:13px}
   <article class="day">
     <header><span>quinta, 14 e sexta, 15 de janeiro</span><h3>mergulho e jantares</h3></header>
     <ul class="rows">
-      <li><time>14 ou 15</time><div><b>Mergulho em Cozumel, Letícia e Dudu</b><p>Saída à tarde. <label class="go" for="t-mergulho">Ver o mergulho</label></p></div><span class="st def">dia a definir</span></li>
+      <li><time>14 ou 15</time><div><b>Mergulho em Cozumel, Letícia e Dudu</b><p>Saída à tarde. <label class="go" for="t-mergulho">Ver o mergulho</label></p><span class="mt nc">Sinal ainda não pago. Regra de cancelamento ainda não informada.</span></div><span class="st def">dia a definir</span></li>
       <li><time>2 dias</time><div><b>Alila Mayakoba</b><p>Para os demais, dias sem programação até o jantar.</p></div><span class="st livre">livre</span></li>
       <li><time>19h30</time><div><b>Quinta, 14: jantar no Na Cocina Local</b><p>No Alila, mesa para 7. Pedido enviado ao hotel.</p></div><span class="st conf">em confirmação</span></li>
       <li><time>19h30</time><div><b>Sexta, 15: jantar no Punta Bonita</b><p>No Rosewood Mayakoba, mesa para 7. Última noite. Pedido enviado ao Alila; falta saber se o restaurante recebe hóspedes do hotel.</p></div><span class="st conf">em confirmação</span></li>
@@ -290,10 +314,10 @@ footer small{display:block;font-size:13px}
   <article class="day">
     <header><span>sábado, 16 de janeiro</span><h3>volta</h3></header>
     <ul class="rows">
-      <li><time>manhã</time><div><b>Check-out e transfer ao aeroporto de Cancún</b><p>Um transfer só para os sete, com a Sol.</p></div><span class="st conf">em confirmação</span></li>
-      <li><time>13h05</time><div><b>Voo Aeroméxico AM 426, Cancún para Miami</b><p>Valéria, Cássio e Rodrigo. Chega às 14h49.</p></div><span class="st ok">reservado</span></li>
-      <li><time>14h45</time><div><b>Voo Viva VB 1023, Cancún para Cidade do México</b><p>Letícia, Luciana e Dudu. Chega às 16h10.</p></div><span class="st ok">reservado</span></li>
-      <li><time>20h55</time><div><b>Voo Aeroméxico AM 14, Cidade do México para São Paulo</b><p>Letícia, Luciana e Dudu. Chega no domingo, 17, às 9h55.</p></div><span class="st ok">reservado</span></li>
+      <li><time>manhã</time><div><b>Check-out e transfer ao aeroporto de Cancún</b><p>Um transfer só para os sete, com a Sol.</p><span class="mt dep">Com a Sol: cancelamento avaliado caso a caso, pode chegar a 100%.</span></div><span class="st conf">em confirmação</span></li>
+      <li><time>13h05</time><div><b>Voo Aeroméxico AM 426, Cancún para Miami</b><p>Valéria, Cássio e Rodrigo. Chega às 14h49.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
+      <li><time>14h45</time><div><b>Voo Viva VB 1023, Cancún para Cidade do México</b><p>Letícia, Luciana e Dudu. Chega às 16h10.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
+      <li><time>20h55</time><div><b>Voo Aeroméxico AM 14, Cidade do México para São Paulo</b><p>Letícia, Luciana e Dudu. Chega no domingo, 17, às 9h55.</p><span class="mt nc">Multa: regra da tarifa ainda não conferida.</span></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
@@ -340,6 +364,12 @@ footer small{display:block;font-size:13px}
     <h3>contramar</h3>
     <p>Gabriela Cámara faz do pescado do dia o centro de tudo, num salão claro e sem pose. É almoço de ficar, e a tostada de atum não pode faltar.</p>
     <p class="note">Durango 200, Roma<br><a href="https://www.instagram.com/contramarmx/" target="_blank" rel="noopener">Instagram: @contramarmx</a></p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quinta, 7, 20h30</span><span class="st ok">reservado</span></div>
+    <h3>malix</h3>
+    <p>Alonso Madrigal, que já cozinhou com o pessoal do Noma e do Rosetta, faz uma cozinha mexicana contemporânea guiada pela estação e por quem produz. A carta muda sempre, e o mole verde vale o pedido.</p>
+    <p class="note">General Prim 66, Juárez<br><a href="https://www.instagram.com/malix_resto/" target="_blank" rel="noopener">Instagram: @malix_resto</a></p>
   </div>
   <div class="box">
     <div class="meta"><span>sexta, 8, 14h30</span><span class="st ok">reservado</span></div>
@@ -645,8 +675,8 @@ footer small{display:block;font-size:13px}
 <!-- ===================== VALORES ===================== -->
 <div class="panel" id="p-valores">
 <div class="wrap">
-  <h2>valores em aberto</h2>
-  <p class="lead">O que cada família ainda precisa acertar, atualizado em 27 de dezembro.</p>
+  <h2>valores</h2>
+  <p class="lead">O que já foi pago e o que falta acertar, atualizado em 31 de dezembro.</p>
 
   <div class="box">
     <h3>família da valéria</h3>
@@ -654,14 +684,15 @@ footer small{display:block;font-size:13px}
     <table class="tv">
       <thead><tr><th scope="col">Item</th><th scope="col">US$</th><th scope="col">R$</th></tr></thead>
       <tbody>
-        <tr><td>Sol<small>passeios e transfers</small></td><td>3.266,00</td><td></td></tr>
-        <tr><td>Barco<small>11/jan</small></td><td>1.644,00</td><td></td></tr>
-        <tr><td>Casa Gilardi<small>7/jan</small></td><td></td><td>870,00</td></tr>
-        <tr><td>Casa Azul<small>9/jan</small></td><td></td><td>1.400,00</td></tr>
-        <tr><td>Tigre Silencioso<small>depósito, 6/jan</small></td><td></td><td>938,86</td></tr>
-        <tr><td>Contramar<small>depósito, 7/jan</small></td><td></td><td>1.057,14</td></tr>
+        <tr><td>Sol<small>passeios e transfers</small><span class="chk">✓ pago</span></td><td>3.266,00</td><td></td></tr>
+        <tr><td>Barco<small>11/jan</small><span class="chk">✓ pago</span></td><td>1.644,00</td><td></td></tr>
+        <tr><td>Casa Gilardi<small>7/jan</small><span class="chk">✓ pago</span></td><td></td><td>870,00</td></tr>
+        <tr><td>Casa Azul<small>9/jan</small><span class="chk">✓ pago</span></td><td></td><td>1.400,00</td></tr>
+        <tr><td>Tigre Silencioso<small>depósito, 6/jan</small><span class="chk">✓ pago</span></td><td></td><td>938,86</td></tr>
+        <tr><td>Contramar<small>depósito, 7/jan</small><span class="chk">✓ pago</span></td><td></td><td>1.057,14</td></tr>
+        <tr class="aberto"><td>Museu de Antropologia<small>visita guiada, 7/jan, 4 pessoas</small><span class="chk">em aberto</span></td><td></td><td>676,04</td></tr>
       </tbody>
-      <tfoot><tr><td>Total</td><td>4.910,00</td><td>4.266,00</td></tr></tfoot>
+      <tfoot><tr><td>Já pago</td><td>4.910,00</td><td>4.266,00</td></tr><tr><td>Em aberto</td><td></td><td>676,04</td></tr></tfoot>
     </table>
   </div>
 
@@ -671,14 +702,15 @@ footer small{display:block;font-size:13px}
     <table class="tv">
       <thead><tr><th scope="col">Item</th><th scope="col">US$</th><th scope="col">R$</th></tr></thead>
       <tbody>
-        <tr><td>Sol<small>passeios e transfers</small></td><td>2.449,50</td><td></td></tr>
-        <tr><td>Barco<small>11/jan</small></td><td>1.210,50</td><td></td></tr>
-        <tr><td>Casa Gilardi<small>7/jan</small></td><td></td><td>652,50</td></tr>
-        <tr><td>Casa Azul<small>9/jan, 2 ingressos</small></td><td></td><td>700,00</td></tr>
-        <tr><td>Tigre Silencioso<small>depósito, 6/jan</small></td><td></td><td>704,14</td></tr>
-        <tr><td>Contramar<small>depósito, 7/jan</small></td><td></td><td>792,86</td></tr>
+        <tr><td>Sol<small>passeios e transfers</small><span class="chk">✓ pago</span></td><td>2.449,50</td><td></td></tr>
+        <tr><td>Barco<small>11/jan</small><span class="chk">✓ pago</span></td><td>1.210,50</td><td></td></tr>
+        <tr><td>Casa Gilardi<small>7/jan</small><span class="chk">✓ pago</span></td><td></td><td>652,50</td></tr>
+        <tr><td>Casa Azul<small>9/jan, 2 ingressos</small><span class="chk">✓ pago</span></td><td></td><td>700,00</td></tr>
+        <tr><td>Tigre Silencioso<small>depósito, 6/jan</small><span class="chk">✓ pago</span></td><td></td><td>704,14</td></tr>
+        <tr><td>Contramar<small>depósito, 7/jan</small><span class="chk">✓ pago</span></td><td></td><td>792,86</td></tr>
+        <tr class="aberto"><td>Museu de Antropologia<small>visita guiada, 7/jan, 3 pessoas</small><span class="chk">em aberto</span></td><td></td><td>507,03</td></tr>
       </tbody>
-      <tfoot><tr><td>Total</td><td>3.660,00</td><td>2.849,50</td></tr></tfoot>
+      <tfoot><tr><td>Já pago</td><td>3.660,00</td><td>2.849,50</td></tr><tr><td>Em aberto</td><td></td><td>507,03</td></tr></tfoot>
     </table>
     <p class="note">O mergulho em Cozumel, MXN 6.800 para Letícia e Dudu, é pago direto à Magdalena.</p>
   </div>
