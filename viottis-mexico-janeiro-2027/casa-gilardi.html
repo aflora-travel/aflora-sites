@@ -1,0 +1,129 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>casa gilardi, confirmações</title><style>
+@font-face{font-family:"Boston Angel";src:url("fonts/Boston_Angel_Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Light.otf") format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Book.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Futura Std";src:url("fonts/FuturaStd-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{
+  --cacau:#643517; --creme:#EFE6DA; --creme-50:#FBF8F2; --limao:#CBCC00; --coral:#FD963A; --salva:#B7E0DE; --sol:#FAFA68;
+  --bg:var(--creme-50); --bg-alt:var(--creme); --fg:var(--cacau); --muted:#8A5A3A; --line:rgba(100,53,23,.16); --card:#FFFFFF;
+  --ff-display:"Boston Angel","Cormorant Garamond",Georgia,serif;
+  --ff-body:"Futura Std","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --r:12px; --r-lg:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#3B1F0D;--bg-alt:#4A2710;--fg:#EFE6DA;--muted:#D6BFA6;--line:rgba(239,230,218,.18);--card:#4A2710;color-scheme:dark}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 var(--ff-body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:var(--ff-display);font-weight:400;text-transform:lowercase;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 12px}
+
+.hero{position:relative;min-height:56svh;display:flex;flex-direction:column;justify-content:space-between;color:var(--creme);
+  background:#4A2710 url("https://images.unsplash.com/photo-1719941463960-f3310fe64e46?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,39,16,.55),rgba(74,39,16,.3) 35%,rgba(74,39,16,.92))}
+.hero>*{position:relative}
+.hero .wrap{width:100%}
+.hero .logo{width:120px;margin-top:24px}
+.hero .bottom{padding-block:48px 32px}
+.hero h1{font-size:clamp(44px,9vw,88px);color:var(--creme);margin-bottom:12px}
+.hero p{margin:0;font-weight:300;font-size:19px;max-width:38ch}
+
+/* abas */
+.tabr{position:absolute;opacity:0;pointer-events:none}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;justify-content:space-between;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.tabs label{flex:none;cursor:pointer;padding:16px 7px 13px;font:500 15px var(--ff-body);color:var(--muted);border-bottom:3px solid transparent}
+nav.tabs label:hover{color:var(--fg)}
+.panel{display:none;padding-block:40px 72px}
+#t-dia:checked~main #p-dia,#t-rest:checked~main #p-rest,#t-sol:checked~main #p-sol,#t-barco:checked~main #p-barco,#t-mergulho:checked~main #p-mergulho,#t-reservas:checked~main #p-reservas,#t-valores:checked~main #p-valores{display:block}
+#t-dia:checked~nav label[for=t-dia],#t-rest:checked~nav label[for=t-rest],#t-sol:checked~nav label[for=t-sol],#t-barco:checked~nav label[for=t-barco],#t-mergulho:checked~nav label[for=t-mergulho],#t-reservas:checked~nav label[for=t-reservas],#t-valores:checked~nav label[for=t-valores]{color:var(--fg);border-bottom-color:var(--coral)}
+#t-dia:focus-visible~nav label[for=t-dia],#t-rest:focus-visible~nav label[for=t-rest],#t-sol:focus-visible~nav label[for=t-sol],#t-barco:focus-visible~nav label[for=t-barco],#t-mergulho:focus-visible~nav label[for=t-mergulho],#t-reservas:focus-visible~nav label[for=t-reservas],#t-valores:focus-visible~nav label[for=t-valores]{outline:2px solid var(--coral);outline-offset:-4px}
+
+h2{font-size:clamp(34px,6vw,52px);margin-bottom:14px}
+h3{font-size:clamp(26px,4.4vw,34px);margin:40px 0 14px}
+.lead{font-weight:300;font-size:19px;max-width:62ch}
+
+/* status */
+.st{display:inline-flex;align-items:center;gap:7px;font:500 13px/1.3 var(--ff-body);white-space:nowrap}
+.st::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.ok{--c:var(--salva)}.conf{--c:var(--coral)}.def{--c:var(--limao)}.livre{--c:var(--sol)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0 0;padding:0;list-style:none}
+
+/* dia a dia */
+.day{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px 20px 8px}
+.day header{margin-bottom:8px}
+.day header span{display:block;font-size:14px;color:var(--muted)}
+.day h3{margin:2px 0 0;font-size:clamp(26px,4.4vw,32px)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:64px 1fr auto;gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.rows time{font:500 14px/1.6 var(--ff-body);font-variant-numeric:tabular-nums}
+.rows b{display:block;font-weight:500}
+.rows p{margin:2px 0 0;font-size:15px;font-weight:300;color:var(--muted)}
+.go{cursor:pointer;text-decoration:underline;text-underline-offset:3px;color:var(--fg);font-weight:400;white-space:nowrap}
+@media(max-width:600px){.rows li{grid-template-columns:56px 1fr}.rows .st{grid-column:2}}
+
+/* blocos */
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;margin-top:16px}
+.box h3{margin:0 0 8px}
+.box ul{margin:0;padding-left:18px;font-weight:300}
+.box li{margin-bottom:6px}
+.box p{font-weight:300}
+.box p:last-child{margin-bottom:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-bottom:8px;font-size:15px;color:var(--muted)}
+.photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);margin-bottom:14px}
+.duo{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-bottom:14px}
+.duo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.facts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-top:20px}
+.facts div{background:var(--bg-alt);border-radius:var(--r);padding:14px 16px}
+.facts b{display:block;font:500 13px var(--ff-body);color:var(--muted)}
+.facts span{font-size:16px}
+.cols{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.cols{grid-template-columns:1fr 1fr}}
+.cols .box{margin-top:0}
+
+/* valores */
+.fam{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:16px}
+.fam div{background:var(--cacau);color:var(--creme);border-radius:var(--r-lg);padding:20px 22px}
+.fam b{display:block;font:400 25px/1.15 var(--ff-display);text-transform:lowercase}
+.fam .v{display:block;font:400 42px/1.1 var(--ff-display);color:var(--sol);margin:8px 0 6px;font-variant-numeric:tabular-nums}
+.fam small{display:block;font-size:14px;font-weight:300}
+.total{margin:14px 0 0;font-weight:300}
+.note{font-size:15px;color:var(--muted);font-weight:300;margin-top:10px;max-width:68ch}
+
+/* reservas */
+.bcard h4,.fl h4{font:400 30px/1.1 var(--ff-display);text-transform:lowercase;margin:0 0 4px}
+.rooms{list-style:none;margin:14px 0 0;padding:0}
+.rooms li{padding:12px 0;border-top:1px solid var(--line);font-weight:300}
+.rooms strong{display:block;font-weight:500}
+.code{display:inline-block;font:700 14px var(--ff-body);letter-spacing:.06em;background:var(--bg-alt);border-radius:8px;padding:2px 9px;margin-top:4px}
+.fl{margin-top:12px}
+.fl .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.fl .top b{font-weight:700}
+.fl .top span,.fl .time{color:var(--muted);font-size:15px}
+.fl .time{font-variant-numeric:tabular-nums;margin:2px 0 6px}
+.codes{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px}
+.codes em{font-style:normal}
+
+.tv{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+.tv th{font:500 13px var(--ff-body);color:var(--muted);text-align:right;padding:0 0 8px}
+.tv th:first-child{text-align:left}
+.tv td{padding:11px 0;border-top:1px solid var(--line);vertical-align:baseline;font-weight:300;font-size:16px}
+.tv th+th,.tv td+td{text-align:right;padding-left:10px;white-space:nowrap;width:1%}
+.tv td:first-child{padding-right:4px}
+.tv td+td{font-weight:500}
+.tv tfoot td{border-top:2px solid var(--fg);font-weight:700}
+@media(max-width:480px){#p-valores .box{padding-inline:14px}.tv td{font-size:15px}}
+.tv small{display:block;font-size:14px;color:var(--muted)}
+@media(max-width:480px){nav.tabs .wrap{padding-inline:12px}nav.tabs label{padding:16px 4px 13px;font-size:14px}}
+
+footer{background:var(--cacau);color:var(--creme);padding:48px 0 calc(32px + env(safe-area-inset-bottom,0px));text-align:center}
+footer .carimbo{width:80px;margin:0 auto 20px;background:var(--creme);border-radius:var(--r-lg);padding:10px}
+footer .logo{width:104px;margin:0 auto 12px}
+footer small{display:block;font-size:13px}
+.tk{display:inline-block;margin-top:10px;padding:9px 16px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;font:500 13px/1.2 var(--ff-body)}
+</style></head><body><main style="max-width:560px;margin:0 auto;padding:28px 20px"><h2>casa gilardi</h2><p>Confirmação de reserva. Dados copiados dos e-mails da Casa Gilardi de 13 de dezembro.</p><div class="box" style="margin:0 0 14px"><h3>Casa Gilardi</h3><p><b>Nombre:</b> leticia viotti<br><b>Número de personas:</b> 4<br><b>Fecha y hora:</b> 7 enero, 2027 9:00 AM<br><b>Dirección:</b> General León #82, Colonia San Miguel Chapultepec</p></div><div class="box" style="margin:0 0 14px"><h3>Casa Gilardi</h3><p><b>Nombre:</b> Leticia Rocha<br><b>Número de personas:</b> 3<br><b>Fecha y hora:</b> 7 enero, 2027 9:00 AM<br><b>Dirección:</b> General León #82, Colonia San Miguel Chapultepec</p></div><p>Tolerância de 10 minutos. Toquem a campainha uma vez só.</p></main></body></html>
