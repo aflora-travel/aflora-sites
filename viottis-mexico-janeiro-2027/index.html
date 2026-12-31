@@ -48,9 +48,9 @@ nav.tabs .wrap{display:flex;justify-content:space-between;gap:4px;overflow-x:aut
 nav.tabs label{flex:none;cursor:pointer;padding:16px 7px 13px;font:500 15px var(--ff-body);color:var(--muted);border-bottom:3px solid transparent}
 nav.tabs label:hover{color:var(--fg)}
 .panel{display:none;padding-block:40px 72px}
-#t-dia:checked~main #p-dia,#t-sol:checked~main #p-sol,#t-barco:checked~main #p-barco,#t-mergulho:checked~main #p-mergulho,#t-reservas:checked~main #p-reservas,#t-valores:checked~main #p-valores{display:block}
-#t-dia:checked~nav label[for=t-dia],#t-sol:checked~nav label[for=t-sol],#t-barco:checked~nav label[for=t-barco],#t-mergulho:checked~nav label[for=t-mergulho],#t-reservas:checked~nav label[for=t-reservas],#t-valores:checked~nav label[for=t-valores]{color:var(--fg);border-bottom-color:var(--coral)}
-#t-dia:focus-visible~nav label[for=t-dia],#t-sol:focus-visible~nav label[for=t-sol],#t-barco:focus-visible~nav label[for=t-barco],#t-mergulho:focus-visible~nav label[for=t-mergulho],#t-reservas:focus-visible~nav label[for=t-reservas],#t-valores:focus-visible~nav label[for=t-valores]{outline:2px solid var(--coral);outline-offset:-4px}
+#t-dia:checked~main #p-dia,#t-rest:checked~main #p-rest,#t-sol:checked~main #p-sol,#t-barco:checked~main #p-barco,#t-mergulho:checked~main #p-mergulho,#t-reservas:checked~main #p-reservas,#t-valores:checked~main #p-valores{display:block}
+#t-dia:checked~nav label[for=t-dia],#t-rest:checked~nav label[for=t-rest],#t-sol:checked~nav label[for=t-sol],#t-barco:checked~nav label[for=t-barco],#t-mergulho:checked~nav label[for=t-mergulho],#t-reservas:checked~nav label[for=t-reservas],#t-valores:checked~nav label[for=t-valores]{color:var(--fg);border-bottom-color:var(--coral)}
+#t-dia:focus-visible~nav label[for=t-dia],#t-rest:focus-visible~nav label[for=t-rest],#t-sol:focus-visible~nav label[for=t-sol],#t-barco:focus-visible~nav label[for=t-barco],#t-mergulho:focus-visible~nav label[for=t-mergulho],#t-reservas:focus-visible~nav label[for=t-reservas],#t-valores:focus-visible~nav label[for=t-valores]{outline:2px solid var(--coral);outline-offset:-4px}
 
 h2{font-size:clamp(34px,6vw,52px);margin-bottom:14px}
 h3{font-size:clamp(26px,4.4vw,34px);margin:40px 0 14px}
@@ -146,6 +146,7 @@ footer small{display:block;font-size:13px}
 </header>
 
 <input class="tabr" type="radio" name="tab" id="t-dia" checked aria-label="dia a dia">
+<input class="tabr" type="radio" name="tab" id="t-rest" aria-label="restaurantes">
 <input class="tabr" type="radio" name="tab" id="t-sol" aria-label="Sol">
 <input class="tabr" type="radio" name="tab" id="t-barco" aria-label="barco">
 <input class="tabr" type="radio" name="tab" id="t-mergulho" aria-label="mergulho">
@@ -155,6 +156,7 @@ footer small{display:block;font-size:13px}
 <nav class="tabs" aria-label="abas">
   <div class="wrap">
     <label for="t-dia">dia a dia</label>
+    <label for="t-rest">restaurantes</label>
     <label for="t-sol">Sol</label>
     <label for="t-barco">barco</label>
     <label for="t-mergulho">mergulho</label>
@@ -170,6 +172,7 @@ footer small{display:block;font-size:13px}
 <div class="wrap">
   <h2>dia a dia</h2>
   <p class="lead">Duas famílias: Valéria, Cássio, Rodrigo e Vitor, e Letícia, Luciana e Dudu. Cinco noites na Cidade do México e seis na Riviera Maya, em Playa del Carmen.</p>
+  <p class="note">Atualizado em 31 de dezembro. Horários, disponibilidade e preços podem mudar, e a gente vai avisando.</p>
   <ul class="legend">
     <li class="st ok">reservado</li>
     <li class="st conf">em confirmação</li>
@@ -211,15 +214,17 @@ footer small{display:block;font-size:13px}
       <li><time>9h00</time><div><b>Casa Gilardi</b><p>7 ingressos, em duas reservas: Leticia Viotti (4) e Leticia Rocha (3). Tolerância de 10 minutos. Apresentem o e-mail de confirmação na entrada.</p></div><span class="st ok">reservado</span></li>
       <li><time>depois</time><div><b>Bosque de Chapultepec</b></div><span class="st livre">livre</span></li>
       <li><time>13h00</time><div><b>Almoço no Contramar</b><p>Durango 200, Roma. Mesa para 7, reserva 213020.</p></div><span class="st ok">reservado</span></li>
-      <li><time>tarde</time><div><b>Museu de Antropologia</b><p>Ainda sem ingresso.</p></div><span class="st def">a definir</span></li>
+      <li><time>15h30</time><div><b>Museu de Antropologia, visita guiada</b><p>2 horas pelos destaques do museu, a partir das 15h30. Pedido enviado à Sol.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
 
   <article class="day">
-    <header><span>sexta, 8 de janeiro</span><h3>parque quetzalcóatl</h3></header>
+    <header><span>sexta, 8 de janeiro</span><h3>dia leve na cidade</h3></header>
     <ul class="rows">
-      <li><time>manhã</time><div><b>Visita guiada ao Parque Quetzalcóatl</b><p>2 horas, entre 10h e 13h. <label class="go" for="t-sol">Ver na aba Sol</label></p></div><span class="st conf">em confirmação</span></li>
+      <li><time>9h45</time><div><b>Letícia: arquitetura orgânica de Javier Senosiain</b><p>Torres de Satélite, Casa Orgánica e Casa Flor, em grupo compartilhado, até umas 14h15. Pedido enviado à Sol.</p></div><span class="st conf">em confirmação</span></li>
+      <li><time>manhã</time><div><b>Para os demais</b><p>Sem programação.</p></div><span class="st livre">livre</span></li>
       <li><time>14h00</time><div><b>Almoço no Chuí</b></div><span class="st ok">reservado</span></li>
+      <li><time>a ver</time><div><b>Casa de los Leones</b><p>A casa da Clase Azul em Polanco. A gente decide na véspera.</p></div><span class="st def">a definir</span></li>
       <li><time>18h00</time><div><b>Salón Palomilla</b><p>Mesa compartilhada, tolerância de 15 minutos.</p></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
@@ -229,7 +234,7 @@ footer small{display:block;font-size:13px}
     <ul class="rows">
       <li><time>11h30</time><div><b>Museu Frida Kahlo e Museu Anahuacalli</b><p>6 ingressos, com guia digital. Levem o ingresso no celular e documento com foto.</p></div><span class="st ok">reservado</span></li>
       <li><time>14h15</time><div><b>Almoço na La Docena, Roma</b></div><span class="st ok">reservado</span></li>
-      <li><time>19h30</time><div><b>Jantar no Antolina</b><p>Falta confirmar. Última noite no Hotel Dama.</p></div><span class="st def">a definir</span></li>
+      <li><time>19h30</time><div><b>Jantar no Archivo</b><p>Mesa para 7. Última noite no Hotel Dama.</p></div><span class="st ok">reservado</span></li>
     </ul>
   </article>
 
@@ -240,6 +245,7 @@ footer small{display:block;font-size:13px}
       <li><time>10h30</time><div><b>Voo Viva VB 1022, Cidade do México para Cancún</b><p>Os sete. Chega às 13h35.</p></div><span class="st ok">reservado</span></li>
       <li><time>13h35</time><div><b>Transfer de Cancún ao Alila Mayakoba</b><p>Com a Sol.</p></div><span class="st conf">em confirmação</span></li>
       <li><time>15h00</time><div><b>Check-in no Alila Mayakoba</b></div><span class="st ok">reservado</span></li>
+      <li><time>19h30</time><div><b>Jantar no Casa Amate</b><p>No Alila, mesa para 7. Pedido enviado ao hotel; falta saber se o restaurante abre neste dia.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
 
@@ -248,26 +254,33 @@ footer small{display:block;font-size:13px}
     <ul class="rows">
       <li><time>8h10</time><div><b>Transfer do Alila à marina</b><p>Estejam prontos às 8h.</p></div><span class="st ok">reservado</span></li>
       <li><time>9h00</time><div><b>Iate privado, 5 horas</b><p>Os sete. <label class="go" for="t-barco">Ver o barco</label></p></div><span class="st ok">reservado</span></li>
+      <li><time>19h30</time><div><b>Jantar no Saffron</b><p>Em Mayakoba, mesa para 7. Pedido enviado ao Alila; falta saber se o restaurante recebe hóspedes do hotel.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
 
   <article class="day">
-    <header><span>terça, 12 de janeiro</span><h3>praia sem horário</h3></header>
-    <ul class="rows"><li><time>dia</time><div><b>Alila Mayakoba</b></div><span class="st livre">livre</span></li></ul>
+    <header><span>terça, 12 de janeiro</span><h3>almoço em playa del carmen</h3></header>
+    <ul class="rows">
+      <li><time>13h30</time><div><b>Almoço no Axiote</b><p>Playa del Carmen, mesa para 7. Pedido enviado ao Alila.</p></div><span class="st conf">em confirmação</span></li>
+      <li><time>depois</time><div><b>Alila Mayakoba</b></div><span class="st livre">livre</span></li>
+    </ul>
   </article>
 
   <article class="day">
     <header><span>quarta, 13 de janeiro</span><h3>cenotes</h3></header>
     <ul class="rows">
       <li><time>dia</time><div><b>Cenotes Nohoch e Xaxkin</b><p>Passeio privado para os sete. <label class="go" for="t-sol">Ver na aba Sol</label></p></div><span class="st conf">em confirmação</span></li>
+      <li><time>19h30</time><div><b>Jantar no Alisio Beach Club</b><p>No Alila, depois dos cenotes, mesa para 7. Pedido enviado ao hotel.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
 
   <article class="day">
-    <header><span>quinta, 14 e sexta, 15 de janeiro</span><h3>dias livres e mergulho</h3></header>
+    <header><span>quinta, 14 e sexta, 15 de janeiro</span><h3>mergulho e jantares</h3></header>
     <ul class="rows">
       <li><time>14 ou 15</time><div><b>Mergulho em Cozumel, Letícia e Dudu</b><p>Saída à tarde. <label class="go" for="t-mergulho">Ver o mergulho</label></p></div><span class="st def">dia a definir</span></li>
-      <li><time>2 dias</time><div><b>Alila Mayakoba</b><p>Para os demais, sem programação. Dia 15 é a última noite.</p></div><span class="st livre">livre</span></li>
+      <li><time>2 dias</time><div><b>Alila Mayakoba</b><p>Para os demais, dias sem programação até o jantar.</p></div><span class="st livre">livre</span></li>
+      <li><time>19h30</time><div><b>Quinta, 14: jantar no Na Cocina Local</b><p>No Alila, mesa para 7. Pedido enviado ao hotel.</p></div><span class="st conf">em confirmação</span></li>
+      <li><time>19h30</time><div><b>Sexta, 15: jantar no Punta Bonita</b><p>No Rosewood Mayakoba, mesa para 7. Última noite. Pedido enviado ao Alila; falta saber se o restaurante recebe hóspedes do hotel.</p></div><span class="st conf">em confirmação</span></li>
     </ul>
   </article>
 
@@ -286,12 +299,108 @@ footer small{display:block;font-size:13px}
     <ul>
       <li>Hotel em São Paulo no dia 4, para a família da Valéria.</li>
       <li>Hotel em Miami de 16 a 20, para Valéria, Cássio e Rodrigo.</li>
-      <li>Jantar no Antolina, no dia 9.</li>
-      <li>Ingressos do Museu de Antropologia, no dia 7.</li>
-      <li>Jantar no Rosewood Mayakoba: o dia e o restaurante (Agave Azul, Punta Bonita ou La Ceiba).</li>
+      <li>Visita guiada ao Museu de Antropologia, no dia 7.</li>
+      <li>Casa de los Leones no dia 8, a decidir na véspera.</li>
+      <li>Resposta do Alila sobre os restaurantes de 10 a 15.</li>
       <li>Dia do mergulho, 14 ou 15.</li>
       <li>Horários dos passeios e transfers da Sol.</li>
     </ul>
+  </div>
+</div>
+</div>
+
+<!-- ===================== RESTAURANTES ===================== -->
+<div class="panel" id="p-rest">
+<div class="wrap">
+  <h2>onde a gente vai comer</h2>
+  <p class="lead">Mesas para os sete, com o porquê de cada uma. Horários e disponibilidade podem mudar.</p>
+  <h3>cidade do méxico</h3>
+  <div class="box">
+    <div class="meta"><span>terça, 5, 21h</span><span class="st ok">reservado</span></div>
+    <h3>lardo</h3>
+    <p>É a Elena Reygadas, do Rosetta, em clima de bairro: ingrediente bom, prato simples para dividir e forno a lenha à vista. Perfeito para a primeira noite, sem cerimônia.</p>
+    <p class="note">Agustín Melgar 6, Condesa</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quarta, 6, almoço</span><span class="st livre">sugestão, sem reserva</span></div>
+    <h3>el cardenal</h3>
+    <p>Casa de família desde 1969, que trata a cozinha popular mexicana como patrimônio. Pão, chocolate e nata são feitos por eles!</p>
+    <p class="note">Calle Palma, Centro Histórico</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quarta, 6, 20h</span><span class="st ok">reservado</span></div>
+    <h3>el tigre silencioso</h3>
+    <p>Uma cantina do norte do México relida pelo chef David Castro Hussong, com coquetéis e pratos para dividir. Para uma mesa que se estica sem pressa.</p>
+    <p class="note">Colima 159, Roma Norte</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quinta, 7, 13h</span><span class="st ok">reservado</span></div>
+    <h3>contramar</h3>
+    <p>Gabriela Cámara faz do pescado do dia o centro de tudo, num salão claro e sem pose. É almoço de ficar, e a tostada de atum não pode faltar.</p>
+    <p class="note">Durango 200, Roma</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>sexta, 8, 14h</span><span class="st ok">reservado</span></div>
+    <h3>chuí</h3>
+    <p>Um jardim escondido atrás de um muro grafitado, com cozinha aberta e só pratos vegetarianos. Um lado argentino que vai muito além da carne, com pão feito ali.</p>
+    <p class="note">Orizaba 34, Roma Norte</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>sexta, 8, 18h</span><span class="st ok">reservado</span></div>
+    <h3>salón palomilla</h3>
+    <p>Um segundo andar escondido, onde se chega pela taqueria de baixo: penumbra, plantas, móveis que não combinam (de propósito) e música boa.</p>
+    <p class="note">Roma Norte</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>sábado, 9, 14h15</span><span class="st ok">reservado</span></div>
+    <h3>la docena</h3>
+    <p>Bar de ostras do chef Tomás Bermúdez com sotaque de Nova Orleans: informal, com barulho bom. É chegar com fome e ir pedindo.</p>
+    <p class="note">Av. Álvaro Obregón 31, Roma Norte</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>sábado, 9, 19h30</span><span class="st ok">reservado</span></div>
+    <h3>archivo</h3>
+    <p>Paola Sepúlveda cozinha a memória: clássicos dos anos 80 e 90 revisitados, coquetéis de sempre e vinhos naturais. Um último jantar na cidade com gosto de nostalgia.</p>
+    <p class="note">Tonalá 171, Roma</p>
+  </div>
+  <p class="note">Plano B da primeira noite: Tacos de Ciudad.</p>
+  <h3>riviera maya</h3>
+  <p class="note">Os pedidos de 10 a 15 foram enviados ao Alila e esperam resposta.</p>
+  <div class="box">
+    <div class="meta"><span>domingo, 10, 19h30</span><span class="st conf">em confirmação</span></div>
+    <h3>casa amate</h3>
+    <p>Uma casa à beira da lagoa, com cozinha latino-americana e vinhos mexicanos. A primeira noite na praia sem precisar sair do hotel.</p>
+    <p class="note">No Alila Mayakoba</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>segunda, 11, 19h30</span><span class="st conf">em confirmação</span></div>
+    <h3>saffron</h3>
+    <p>Tailandês contemporâneo em decks sobre a água, de frente para o mangue. Uma mudança de ares no meio dos dias de México.</p>
+    <p class="note">No Banyan Tree Mayakoba</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>terça, 12, 13h30</span><span class="st conf">em confirmação</span></div>
+    <h3>axiote</h3>
+    <p>O chef Xavier Perez Stone leva para a praia a cozinha mexicana de raiz, com receitas resgatadas e produtores locais. Um respiro fora do resort.</p>
+    <p class="note">Playa del Carmen</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quarta, 13, 19h30</span><span class="st conf">em confirmação</span></div>
+    <h3>alisio beach club</h3>
+    <p>Pé na areia com sotaque mediterrâneo: crudo de atum, orzo cremoso e mezcalita de aguachile. Do jeito que a gente quer voltar dos cenotes.</p>
+    <p class="note">No Alila Mayakoba</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>quinta, 14, 19h30</span><span class="st conf">em confirmação</span></div>
+    <h3>na cocina local</h3>
+    <p>Yucatán em cozinha aberta, com moles profundos e um bar de mezcal ao lado. Boa noite para provar mais de um e entender a diferença.</p>
+    <p class="note">No Alila Mayakoba</p>
+  </div>
+  <div class="box">
+    <div class="meta"><span>sexta, 15, 19h30</span><span class="st conf">em confirmação</span></div>
+    <h3>punta bonita</h3>
+    <p>De frente para o Caribe, onde a costa do México encontra o Mediterrâneo: ceviches, peixe em crosta de sal para dividir e mezcal. Para fechar a viagem olhando o mar.</p>
+    <p class="note">No Rosewood Mayakoba</p>
   </div>
 </div>
 </div>
@@ -300,7 +409,7 @@ footer small{display:block;font-size:13px}
 <div class="panel" id="p-sol">
 <div class="wrap">
   <h2>passeios e transfers com a sol</h2>
-  <p class="lead">A Sol Travel é a nossa parceira local. Ela cuida dos transfers, do centro histórico, do Parque Quetzalcóatl e dos cenotes, para os sete.</p>
+  <p class="lead">A Sol Travel é a nossa parceira local. Ela cuida dos transfers, do centro histórico e dos cenotes, para os sete.</p>
   <p class="st conf">em confirmação</p>
   <p class="note">A disponibilidade é reconfirmada depois do pagamento, e os horários saem em seguida.</p>
 
@@ -323,24 +432,16 @@ footer small{display:block;font-size:13px}
   </div>
 
   <div class="box">
-    <div class="duo">
-      <img loading="lazy" src="img/quetzalcoatl-1.jpg" alt="Parque Quetzalcóatl visto de cima, uma construção em forma de serpente colorida no meio da mata">
-      <img loading="lazy" src="img/quetzalcoatl-2.jpg" alt="túnel de vitrais coloridos com vasos de cactos dentro do parque">
-    </div>
     <div class="meta"><span>sexta, 8 de janeiro</span></div>
     <h3>parque quetzalcóatl</h3>
-    <p>Projeto do arquiteto mexicano Javier Senosiain e do estúdio Arquitectura Orgánica, em desenvolvimento desde 2007. A visita guiada dura 2 horas, em grupo de até 8 pessoas, sem garantia de ser só o nosso. Há água e frutas no meio do caminho.</p>
-    <ul>
-      <li>Levem água, protetor solar, tênis e roupa confortável.</li>
-      <li>O parque pede uma doação por pessoa, paga à parte.</li>
-    </ul>
+    <p>O parque não tem vaga antes de fevereiro, então ele fica para uma próxima viagem. O ajuste do valor está sendo combinado com a Sol.</p>
   </div>
 
   <div class="box">
     <img class="photo" loading="lazy" src="https://images.unsplash.com/photo-1520974822564-9b91874afe9c?w=1400&q=80&auto=format&fit=crop" alt="pessoa boiando na água azul de um cenote, dentro de uma caverna">
     <div class="meta"><span>quarta, 13 de janeiro</span></div>
     <h3>cenotes nohoch e xaxkin</h3>
-    <p>Passeio privado para os sete, com guia em inglês, para nadar e fazer snorkel nos dois cenotes. Transporte e ingressos incluídos.</p>
+    <p>Passeio privado para os sete, para nadar e fazer snorkel nos dois cenotes. Transporte e ingressos incluídos.</p>
   </div>
 
   <h3>o que entra</h3>
@@ -359,7 +460,6 @@ footer small{display:block;font-size:13px}
       <ul>
         <li>Refeições e bebidas fora da lista</li>
         <li>Gorjetas, que são opcionais</li>
-        <li>A doação no Parque Quetzalcóatl</li>
       </ul>
     </div>
   </div>
@@ -371,6 +471,7 @@ footer small{display:block;font-size:13px}
     <div><b>família da letícia</b><span class="v">US$ 2.449,50</span><small>Letícia, Luciana e Dudu<br>3 pessoas, US$ 816,50 cada</small></div>
   </div>
   <p class="total">Total dos serviços da Sol: <b>US$ 5.715,50</b>.</p>
+  <p class="note">O total ainda inclui o Parque Quetzalcóatl. O ajuste está sendo combinado com a Sol.</p>
 </div>
 </div>
 
@@ -580,6 +681,7 @@ footer small{display:block;font-size:13px}
     <p class="note">O mergulho em Cozumel, MXN 6.800 para Letícia e Dudu, é pago direto à Magdalena.</p>
   </div>
 
+  <p class="note">O valor da Sol ainda inclui o Parque Quetzalcóatl, que não vai acontecer. O ajuste está sendo combinado.</p>
   <p class="note">Os depósitos do Tigre Silencioso e do Contramar são abatidos da conta no restaurante.</p>
 </div>
 </div>
@@ -590,13 +692,13 @@ footer small{display:block;font-size:13px}
   <div class="wrap">
     <img class="carimbo" src="img/carimbo.png" alt="">
     <img class="logo" src="img/logo-creme.png" alt="aflora">
-    <small>Fotos: Unsplash e imagens do Parque Quetzalcóatl. Esta página é só para vocês.</small>
+    <small>Fotos: Unsplash. Esta página é só para vocês.</small>
   </div>
 </footer>
 
 <script>
 (function(){
-  var ids=["dia","sol","barco","mergulho","reservas","valores"],nav=document.querySelector("nav.tabs");
+  var ids=["dia","rest","sol","barco","mergulho","reservas","valores"],nav=document.querySelector("nav.tabs");
   function fromHash(){var h=location.hash.slice(1);if(ids.indexOf(h)>-1)document.getElementById("t-"+h).checked=true}
   ids.forEach(function(id){
     document.getElementById("t-"+id).addEventListener("change",function(){
